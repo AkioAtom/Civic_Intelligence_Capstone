@@ -1,0 +1,732 @@
+{
+  "phase": "F2.3a",
+  "phase_name": "Training and validation-based model selection",
+  "freeze_timestamp_utc": "2027-01-01T07:14:45+00:00",
+  "selection_metric": "validation ward-day mean Poisson deviance",
+  "test_evaluation_performed": false,
+  "test_targets_loaded": false,
+  "n_candidate_rows": 60,
+  "n_successful_candidate_rows": 60,
+  "n_failed_candidate_rows": 0,
+  "n_selected_model_metric_rows": 64,
+  "n_selected_configurations_frozen": 12,
+  "n_selected_model_artifacts": 12,
+  "selected_artifacts": {
+    "alias_applied/B/poisson_glm": {
+      "path": "models/f2/selection/selected_models/B_alias_applied_poisson_glm.joblib",
+      "sha256": "da4267291121f0f06daa3a76ed9438265e5dbada8c97d7fb2d90bb45dcb6b4ce"
+    },
+    "alias_applied/B/hgb_poisson": {
+      "path": "models/f2/selection/selected_models/B_alias_applied_hgb_poisson.joblib",
+      "sha256": "cd808f34038906390d9eb8892f10477a39d3e10f26d15df4574383e5418ba930"
+    },
+    "alias_applied/C/poisson_glm": {
+      "path": "models/f2/selection/selected_models/C_alias_applied_poisson_glm.joblib",
+      "sha256": "5f0b172fa663123ff7bc4046e94f536c6a7f6e123275530be353cd3830c52d62"
+    },
+    "alias_applied/C/hgb_poisson": {
+      "path": "models/f2/selection/selected_models/C_alias_applied_hgb_poisson.joblib",
+      "sha256": "20f07639f3c4c61e90168f7c2b9aede01675570b00e224e835caedfe6da993bd"
+    },
+    "alias_applied/D/poisson_glm": {
+      "path": "models/f2/selection/selected_models/D_alias_applied_poisson_glm.joblib",
+      "sha256": "9b744ca2663ca419fc23dab8198e863ca0e98d98c22e2f726e903870638810bc"
+    },
+    "alias_applied/D/hgb_poisson": {
+      "path": "models/f2/selection/selected_models/D_alias_applied_hgb_poisson.joblib",
+      "sha256": "151a1abc319def87ba5b09dbc6a6c0e43ba41ac0e2e42fc43e2041c5b4aa7a9e"
+    },
+    "alias_withheld/B/poisson_glm": {
+      "path": "models/f2/selection/selected_models/B_alias_withheld_poisson_glm.joblib",
+      "sha256": "2cc9a4e46ec4816b02ff9900395e197928d5ddb9f23b2755e0d6587087320db4"
+    },
+    "alias_withheld/B/hgb_poisson": {
+      "path": "models/f2/selection/selected_models/B_alias_withheld_hgb_poisson.joblib",
+      "sha256": "a01b77f7137a606b2c95905f3da5cbad213cfde4067fcd57ad17819213aa1308"
+    },
+    "alias_withheld/C/poisson_glm": {
+      "path": "models/f2/selection/selected_models/C_alias_withheld_poisson_glm.joblib",
+      "sha256": "8149791b93d59280e35f4af2b11229af55ac1d8db2d778a2e3cc1e1a7c1cc9ce"
+    },
+    "alias_withheld/C/hgb_poisson": {
+      "path": "models/f2/selection/selected_models/C_alias_withheld_hgb_poisson.joblib",
+      "sha256": "7555f1c27630f17b0874e42bc5b079ddaa4bc3a62a4de119df10b181b7242094"
+    },
+    "alias_withheld/D/poisson_glm": {
+      "path": "models/f2/selection/selected_models/D_alias_withheld_poisson_glm.joblib",
+      "sha256": "615d273aa2c360deabb29f3546ea84fbf0a6b095595db7fd6642388a36727da6"
+    },
+    "alias_withheld/D/hgb_poisson": {
+      "path": "models/f2/selection/selected_models/D_alias_withheld_hgb_poisson.joblib",
+      "sha256": "399516cb9dbda26b539601a68aa27dda2d320ac61010f685a86c9a7d00b18470"
+    }
+  },
+  "selected_configurations": {
+    "alias_applied": {
+      "B": {
+        "poisson_glm": {
+          "candidate_id": "alpha_0.01",
+          "params": {
+            "alpha": 0.01,
+            "max_iter": 1000,
+            "tol": 1e-06
+          },
+          "validation_ward_day": {
+            "n_units": 72468,
+            "actual_sum": 207016.0,
+            "pred_sum": 180561.77444738132,
+            "mean_actual": 2.8566539714080696,
+            "mean_prediction": 2.4916069775263745,
+            "MAE": 1.5582715797521638,
+            "RMSE": 2.6698992034052385,
+            "WAPE": 0.5454883914358301,
+            "poisson_deviance": 1.801252279591327,
+            "bias_mean": -0.3650469938816948
+          },
+          "artifact": {
+            "path": "models/f2/selection/selected_models/B_alias_applied_poisson_glm.joblib",
+            "sha256": "da4267291121f0f06daa3a76ed9438265e5dbada8c97d7fb2d90bb45dcb6b4ce"
+          }
+        },
+        "hgb_poisson": {
+          "candidate_id": "lr03_it500",
+          "params": {
+            "learning_rate": 0.03,
+            "max_iter": 500,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0
+          },
+          "validation_ward_day": {
+            "n_units": 72468,
+            "actual_sum": 207016.0,
+            "pred_sum": 170731.49578995764,
+            "mean_actual": 2.8566539714080696,
+            "mean_prediction": 2.3559570540094614,
+            "MAE": 1.5606984105472703,
+            "RMSE": 2.7273957105938087,
+            "WAPE": 0.5463379275782528,
+            "poisson_deviance": 1.8302821358922914,
+            "bias_mean": -0.5006969173986083
+          },
+          "artifact": {
+            "path": "models/f2/selection/selected_models/B_alias_applied_hgb_poisson.joblib",
+            "sha256": "cd808f34038906390d9eb8892f10477a39d3e10f26d15df4574383e5418ba930"
+          }
+        }
+      },
+      "C": {
+        "poisson_glm": {
+          "candidate_id": "alpha_0.01",
+          "params": {
+            "alpha": 0.01,
+            "max_iter": 1000,
+            "tol": 1e-06
+          },
+          "validation_ward_day": {
+            "n_units": 72468,
+            "actual_sum": 207016.0,
+            "pred_sum": 209484.48437542922,
+            "mean_actual": 2.8566539714080696,
+            "mean_prediction": 2.8907170665042394,
+            "MAE": 1.6266815123700478,
+            "RMSE": 2.7768111175508263,
+            "WAPE": 0.5694359655216631,
+            "poisson_deviance": 1.7732995826031595,
+            "bias_mean": 0.03406309509616949
+          },
+          "artifact": {
+            "path": "models/f2/selection/selected_models/C_alias_applied_poisson_glm.joblib",
+            "sha256": "5f0b172fa663123ff7bc4046e94f536c6a7f6e123275530be353cd3830c52d62"
+          }
+        },
+        "hgb_poisson": {
+          "candidate_id": "base",
+          "params": {
+            "learning_rate": 0.05,
+            "max_iter": 300,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0
+          },
+          "validation_ward_day": {
+            "n_units": 72468,
+            "actual_sum": 207016.0,
+            "pred_sum": 197175.99420829193,
+            "mean_actual": 2.8566539714080696,
+            "mean_prediction": 2.720869821276866,
+            "MAE": 1.5767593439002243,
+            "RMSE": 2.6625881064353027,
+            "WAPE": 0.5519602162816472,
+            "poisson_deviance": 1.741861726721297,
+            "bias_mean": -0.1357841501312039
+          },
+          "artifact": {
+            "path": "models/f2/selection/selected_models/C_alias_applied_hgb_poisson.joblib",
+            "sha256": "20f07639f3c4c61e90168f7c2b9aede01675570b00e224e835caedfe6da993bd"
+          }
+        }
+      },
+      "D": {
+        "poisson_glm": {
+          "candidate_id": "alpha_0.01",
+          "params": {
+            "alpha": 0.01,
+            "max_iter": 1000,
+            "tol": 1e-06
+          },
+          "validation_ward_day": {
+            "n_units": 72468,
+            "actual_sum": 207016.0,
+            "pred_sum": 182546.5420763402,
+            "mean_actual": 2.8566539714080696,
+            "mean_prediction": 2.518995171335489,
+            "MAE": 1.5560943979416368,
+            "RMSE": 2.66083623488031,
+            "WAPE": 0.5447262473916729,
+            "poisson_deviance": 1.785710161932205,
+            "bias_mean": -0.337658800072581
+          },
+          "artifact": {
+            "path": "models/f2/selection/selected_models/D_alias_applied_poisson_glm.joblib",
+            "sha256": "9b744ca2663ca419fc23dab8198e863ca0e98d98c22e2f726e903870638810bc"
+          }
+        },
+        "hgb_poisson": {
+          "candidate_id": "lr03_it500",
+          "params": {
+            "learning_rate": 0.03,
+            "max_iter": 500,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0
+          },
+          "validation_ward_day": {
+            "n_units": 72468,
+            "actual_sum": 207016.0,
+            "pred_sum": 175007.3278469243,
+            "mean_actual": 2.8566539714080696,
+            "mean_prediction": 2.4149600906182633,
+            "MAE": 1.5541830290539402,
+            "RMSE": 2.693808985018907,
+            "WAPE": 0.5440571537923684,
+            "poisson_deviance": 1.7894647130131571,
+            "bias_mean": -0.44169388078980676
+          },
+          "artifact": {
+            "path": "models/f2/selection/selected_models/D_alias_applied_hgb_poisson.joblib",
+            "sha256": "151a1abc319def87ba5b09dbc6a6c0e43ba41ac0e2e42fc43e2041c5b4aa7a9e"
+          }
+        }
+      }
+    },
+    "alias_withheld": {
+      "B": {
+        "poisson_glm": {
+          "candidate_id": "alpha_0.01",
+          "params": {
+            "alpha": 0.01,
+            "max_iter": 1000,
+            "tol": 1e-06
+          },
+          "validation_ward_day": {
+            "n_units": 72468,
+            "actual_sum": 203632.0,
+            "pred_sum": 182310.208719217,
+            "mean_actual": 2.8099574984820888,
+            "mean_prediction": 2.5157339614618452,
+            "MAE": 1.546409920898626,
+            "RMSE": 2.647768397894512,
+            "WAPE": 0.5503321390924886,
+            "poisson_deviance": 1.7781789431572426,
+            "bias_mean": -0.2942235370202438
+          },
+          "artifact": {
+            "path": "models/f2/selection/selected_models/B_alias_withheld_poisson_glm.joblib",
+            "sha256": "2cc9a4e46ec4816b02ff9900395e197928d5ddb9f23b2755e0d6587087320db4"
+          }
+        },
+        "hgb_poisson": {
+          "candidate_id": "base",
+          "params": {
+            "learning_rate": 0.05,
+            "max_iter": 300,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0
+          },
+          "validation_ward_day": {
+            "n_units": 72468,
+            "actual_sum": 203632.0,
+            "pred_sum": 167203.430329817,
+            "mean_actual": 2.8099574984820888,
+            "mean_prediction": 2.307272593831995,
+            "MAE": 1.540551003858924,
+            "RMSE": 2.705829489934049,
+            "WAPE": 0.5482470836982818,
+            "poisson_deviance": 1.8108536076964217,
+            "bias_mean": -0.5026849046500939
+          },
+          "artifact": {
+            "path": "models/f2/selection/selected_models/B_alias_withheld_hgb_poisson.joblib",
+            "sha256": "a01b77f7137a606b2c95905f3da5cbad213cfde4067fcd57ad17819213aa1308"
+          }
+        }
+      },
+      "C": {
+        "poisson_glm": {
+          "candidate_id": "alpha_0.01",
+          "params": {
+            "alpha": 0.01,
+            "max_iter": 1000,
+            "tol": 1e-06
+          },
+          "validation_ward_day": {
+            "n_units": 72468,
+            "actual_sum": 203632.0,
+            "pred_sum": 206384.40636150472,
+            "mean_actual": 2.8099574984820888,
+            "mean_prediction": 2.847938488181055,
+            "MAE": 1.6102878978863562,
+            "RMSE": 2.7639696207383593,
+            "WAPE": 0.5730648590792629,
+            "poisson_deviance": 1.7631617054402842,
+            "bias_mean": 0.03798098969896665
+          },
+          "artifact": {
+            "path": "models/f2/selection/selected_models/C_alias_withheld_poisson_glm.joblib",
+            "sha256": "8149791b93d59280e35f4af2b11229af55ac1d8db2d778a2e3cc1e1a7c1cc9ce"
+          }
+        },
+        "hgb_poisson": {
+          "candidate_id": "lr03_it500",
+          "params": {
+            "learning_rate": 0.03,
+            "max_iter": 500,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0
+          },
+          "validation_ward_day": {
+            "n_units": 72468,
+            "actual_sum": 203632.0,
+            "pred_sum": 193378.72489061026,
+            "mean_actual": 2.8099574984820888,
+            "mean_prediction": 2.6684705648094367,
+            "MAE": 1.5523551728871836,
+            "RMSE": 2.6370285085810936,
+            "WAPE": 0.552447919132496,
+            "poisson_deviance": 1.7184977085989244,
+            "bias_mean": -0.14148693367265217
+          },
+          "artifact": {
+            "path": "models/f2/selection/selected_models/C_alias_withheld_hgb_poisson.joblib",
+            "sha256": "7555f1c27630f17b0874e42bc5b079ddaa4bc3a62a4de119df10b181b7242094"
+          }
+        }
+      },
+      "D": {
+        "poisson_glm": {
+          "candidate_id": "alpha_0.01",
+          "params": {
+            "alpha": 0.01,
+            "max_iter": 1000,
+            "tol": 1e-06
+          },
+          "validation_ward_day": {
+            "n_units": 72468,
+            "actual_sum": 203632.0,
+            "pred_sum": 184246.414582657,
+            "mean_actual": 2.8099574984820888,
+            "mean_prediction": 2.542452042041411,
+            "MAE": 1.5450591708698385,
+            "RMSE": 2.6408847187586897,
+            "WAPE": 0.549851437861414,
+            "poisson_deviance": 1.7645696467878524,
+            "bias_mean": -0.2675054564406777
+          },
+          "artifact": {
+            "path": "models/f2/selection/selected_models/D_alias_withheld_poisson_glm.joblib",
+            "sha256": "615d273aa2c360deabb29f3546ea84fbf0a6b095595db7fd6642388a36727da6"
+          }
+        },
+        "hgb_poisson": {
+          "candidate_id": "base",
+          "params": {
+            "learning_rate": 0.05,
+            "max_iter": 300,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0
+          },
+          "validation_ward_day": {
+            "n_units": 72468,
+            "actual_sum": 203632.0,
+            "pred_sum": 172556.23368008784,
+            "mean_actual": 2.8099574984820888,
+            "mean_prediction": 2.381136966386375,
+            "MAE": 1.5321853629995117,
+            "RMSE": 2.665562447186523,
+            "WAPE": 0.545269942277484,
+            "poisson_deviance": 1.7666900460402022,
+            "bias_mean": -0.42882053209571375
+          },
+          "artifact": {
+            "path": "models/f2/selection/selected_models/D_alias_withheld_hgb_poisson.joblib",
+            "sha256": "399516cb9dbda26b539601a68aa27dda2d320ac61010f685a86c9a7d00b18470"
+          }
+        }
+      }
+    }
+  },
+  "experiment_A_reference": {
+    "source": "saved F1 validation metrics and model config",
+    "metrics_file": "reports/forecasting/metrics_overall.csv",
+    "model_config_file": "models/baseline/model_config.json",
+    "compatible_with_F2_validation_rows": true,
+    "retrained": false,
+    "selected_configs": {
+      "alias_applied": {
+        "poisson_glm": {
+          "selected_candidate_id": "alpha_0.01",
+          "selected_params": {
+            "alpha": 0.01,
+            "max_iter": 1000,
+            "tol": 1e-06
+          },
+          "selection_metric": "validation ward-day mean Poisson deviance",
+          "selection_rationale": "Saved F1 validation-selected configuration, reused unchanged; F1 was not retrained or re-selected in F2.3a.",
+          "f1_model_config_artifact": "models/baseline/poisson_alias_applied.joblib",
+          "f1_model_config_path": "models/baseline/model_config.json",
+          "f1_validation_metrics_source": "reports/forecasting/metrics_overall.csv",
+          "f1_feature_columns": [
+            "lag_1",
+            "lag_7",
+            "lag_14",
+            "lag_28",
+            "roll_mean_7",
+            "roll_mean_14",
+            "roll_mean_28",
+            "roll_max_7",
+            "day_of_week",
+            "month",
+            "is_weekend"
+          ],
+          "saved_f1_validation_metrics_all_levels": {
+            "ward_day": {
+              "n_units": 72468,
+              "actual_sum": 207016.0,
+              "pred_sum": 207594.62717009702,
+              "mean_actual": 2.8566539714080696,
+              "mean_prediction": 2.8646385600554316,
+              "MAE": 1.6248537110404384,
+              "RMSE": 2.774249092311118,
+              "WAPE": 0.5687961255732817,
+              "poisson_deviance": 1.780206490903025,
+              "bias_mean": 0.007984588647362107
+            },
+            "city_day": {
+              "n_units": 366,
+              "actual_sum": 207016.0,
+              "pred_sum": 207594.62717009702,
+              "mean_actual": 565.6174863387978,
+              "mean_prediction": 567.1984348909755,
+              "MAE": 92.98133062851205,
+              "RMSE": 144.02874396772128,
+              "WAPE": 0.1643890665940575,
+              "poisson_deviance": 36.890866815792954,
+              "bias_mean": 1.5809485521777027
+            },
+            "city_month": {
+              "n_units": 12,
+              "actual_sum": 207016.0,
+              "pred_sum": 207594.62717009705,
+              "mean_actual": 17251.333333333332,
+              "mean_prediction": 17299.552264174756,
+              "MAE": 918.0523201243544,
+              "RMSE": 1329.8123721942984,
+              "WAPE": 0.053216311016985415,
+              "poisson_deviance": 86.89519745096743,
+              "bias_mean": 48.21893084142024
+            },
+            "ward_month": {
+              "n_units": 2376,
+              "actual_sum": 207016.0,
+              "pred_sum": 207594.62717009702,
+              "mean_actual": 87.12794612794613,
+              "mean_prediction": 87.37147608169067,
+              "MAE": 12.772161579763608,
+              "RMSE": 27.01338388794435,
+              "WAPE": 0.1465908717853612,
+              "poisson_deviance": 3.0566575812367343,
+              "bias_mean": 0.2435299537445445
+            }
+          }
+        },
+        "hgb_poisson": {
+          "selected_candidate_id": "lr03_it500",
+          "selected_params": {
+            "learning_rate": 0.03,
+            "max_iter": 500,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0
+          },
+          "selection_metric": "validation ward-day mean Poisson deviance",
+          "selection_rationale": "Saved F1 validation-selected configuration, reused unchanged; F1 was not retrained or re-selected in F2.3a.",
+          "f1_model_config_artifact": "models/baseline/hgb_alias_applied.joblib",
+          "f1_model_config_path": "models/baseline/model_config.json",
+          "f1_validation_metrics_source": "reports/forecasting/metrics_overall.csv",
+          "f1_feature_columns": [
+            "lag_1",
+            "lag_7",
+            "lag_14",
+            "lag_28",
+            "roll_mean_7",
+            "roll_mean_14",
+            "roll_mean_28",
+            "roll_max_7",
+            "day_of_week",
+            "month",
+            "is_weekend"
+          ],
+          "saved_f1_validation_metrics_all_levels": {
+            "ward_day": {
+              "n_units": 72468,
+              "actual_sum": 207016.0,
+              "pred_sum": 195239.39217384366,
+              "mean_actual": 2.8566539714080696,
+              "mean_prediction": 2.6941462738566493,
+              "MAE": 1.581702022695802,
+              "RMSE": 2.6949705933830512,
+              "WAPE": 0.5536904499203896,
+              "poisson_deviance": 1.7590543121447604,
+              "bias_mean": -0.16250769755142047
+            },
+            "city_day": {
+              "n_units": 366,
+              "actual_sum": 207016.0,
+              "pred_sum": 195239.3921738437,
+              "mean_actual": 565.6174863387978,
+              "mean_prediction": 533.4409622236167,
+              "MAE": 89.28057080264558,
+              "RMSE": 141.91064970658744,
+              "WAPE": 0.15784619987715096,
+              "poisson_deviance": 36.450842001855705,
+              "bias_mean": -32.17652411518125
+            },
+            "city_month": {
+              "n_units": 12,
+              "actual_sum": 207016.0,
+              "pred_sum": 195239.3921738437,
+              "mean_actual": 17251.333333333332,
+              "mean_prediction": 16269.949347820308,
+              "MAE": 1085.9716689147438,
+              "RMSE": 1346.991887906297,
+              "WAPE": 0.06295001365583784,
+              "poisson_deviance": 97.69853851148282,
+              "bias_mean": -981.3839855130282
+            },
+            "ward_month": {
+              "n_units": 2376,
+              "actual_sum": 207016.0,
+              "pred_sum": 195239.39217384366,
+              "mean_actual": 87.12794612794613,
+              "mean_prediction": 82.1714613526278,
+              "MAE": 9.756785723079597,
+              "RMSE": 20.42174684179703,
+              "WAPE": 0.11198227614308616,
+              "poisson_deviance": 2.100138804209856,
+              "bias_mean": -4.956484775318324
+            }
+          }
+        }
+      },
+      "alias_withheld": {
+        "poisson_glm": {
+          "selected_candidate_id": "alpha_0.01",
+          "selected_params": {
+            "alpha": 0.01,
+            "max_iter": 1000,
+            "tol": 1e-06
+          },
+          "selection_metric": "validation ward-day mean Poisson deviance",
+          "selection_rationale": "Saved F1 validation-selected configuration, reused unchanged; F1 was not retrained or re-selected in F2.3a.",
+          "f1_model_config_artifact": "models/baseline/poisson_alias_withheld.joblib",
+          "f1_model_config_path": "models/baseline/model_config.json",
+          "f1_validation_metrics_source": "reports/forecasting/metrics_overall.csv",
+          "f1_feature_columns": [
+            "lag_1",
+            "lag_7",
+            "lag_14",
+            "lag_28",
+            "roll_mean_7",
+            "roll_mean_14",
+            "roll_mean_28",
+            "roll_max_7",
+            "day_of_week",
+            "month",
+            "is_weekend"
+          ],
+          "saved_f1_validation_metrics_all_levels": {
+            "ward_day": {
+              "n_units": 72468,
+              "actual_sum": 203632.0,
+              "pred_sum": 204538.85187230847,
+              "mean_actual": 2.8099574984820888,
+              "mean_prediction": 2.8224713235125636,
+              "MAE": 1.608458212498211,
+              "RMSE": 2.760920331720986,
+              "WAPE": 0.5724137156405691,
+              "poisson_deviance": 1.7699004288095939,
+              "bias_mean": 0.012513825030475092
+            },
+            "city_day": {
+              "n_units": 366,
+              "actual_sum": 203632.0,
+              "pred_sum": 204538.85187230847,
+              "mean_actual": 556.3715846994536,
+              "mean_prediction": 558.8493220554876,
+              "MAE": 92.29922084490761,
+              "RMSE": 142.36255339478072,
+              "WAPE": 0.16589492235619246,
+              "poisson_deviance": 36.62307757772297,
+              "bias_mean": 2.4777373560340683
+            },
+            "city_month": {
+              "n_units": 12,
+              "actual_sum": 203632.0,
+              "pred_sum": 204538.85187230847,
+              "mean_actual": 16969.333333333332,
+              "mean_prediction": 17044.90432269237,
+              "MAE": 916.0255919397468,
+              "RMSE": 1331.3284936911,
+              "WAPE": 0.05398123626579792,
+              "poisson_deviance": 88.56424629205804,
+              "bias_mean": 75.57098935903953
+            },
+            "ward_month": {
+              "n_units": 2376,
+              "actual_sum": 203632.0,
+              "pred_sum": 204538.85187230847,
+              "mean_actual": 85.70370370370371,
+              "mean_prediction": 86.0853753671332,
+              "MAE": 12.897900928516554,
+              "RMSE": 27.475240506837707,
+              "WAPE": 0.1504940903500203,
+              "poisson_deviance": 3.31216772662846,
+              "bias_mean": 0.38167166342949005
+            }
+          }
+        },
+        "hgb_poisson": {
+          "selected_candidate_id": "lr03_it500",
+          "selected_params": {
+            "learning_rate": 0.03,
+            "max_iter": 500,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0
+          },
+          "selection_metric": "validation ward-day mean Poisson deviance",
+          "selection_rationale": "Saved F1 validation-selected configuration, reused unchanged; F1 was not retrained or re-selected in F2.3a.",
+          "f1_model_config_artifact": "models/baseline/hgb_alias_withheld.joblib",
+          "f1_model_config_path": "models/baseline/model_config.json",
+          "f1_validation_metrics_source": "reports/forecasting/metrics_overall.csv",
+          "f1_feature_columns": [
+            "lag_1",
+            "lag_7",
+            "lag_14",
+            "lag_28",
+            "roll_mean_7",
+            "roll_mean_14",
+            "roll_mean_28",
+            "roll_max_7",
+            "day_of_week",
+            "month",
+            "is_weekend"
+          ],
+          "saved_f1_validation_metrics_all_levels": {
+            "ward_day": {
+              "n_units": 72468,
+              "actual_sum": 203632.0,
+              "pred_sum": 191812.51500659215,
+              "mean_actual": 2.8099574984820888,
+              "mean_prediction": 2.646858130576146,
+              "MAE": 1.559553252314528,
+              "RMSE": 2.6698075831266403,
+              "WAPE": 0.5550095519796948,
+              "poisson_deviance": 1.7379877366476082,
+              "bias_mean": -0.1630993679059427
+            },
+            "city_day": {
+              "n_units": 366,
+              "actual_sum": 203632.0,
+              "pred_sum": 191812.51500659215,
+              "mean_actual": 556.3715846994536,
+              "mean_prediction": 524.0779098540769,
+              "MAE": 88.19662265800403,
+              "RMSE": 140.5716618724559,
+              "WAPE": 0.15852107671107427,
+              "poisson_deviance": 36.270579579261266,
+              "bias_mean": -32.29367484537666
+            },
+            "city_month": {
+              "n_units": 12,
+              "actual_sum": 203632.0,
+              "pred_sum": 191812.51500659218,
+              "mean_actual": 16969.333333333332,
+              "mean_prediction": 15984.376250549349,
+              "MAE": 1079.0922851252774,
+              "RMSE": 1334.6297325293228,
+              "WAPE": 0.06359072946051371,
+              "poisson_deviance": 97.43111215129251,
+              "bias_mean": -984.9570827839875
+            },
+            "ward_month": {
+              "n_units": 2376,
+              "actual_sum": 203632.0,
+              "pred_sum": 191812.51500659215,
+              "mean_actual": 85.70370370370371,
+              "mean_prediction": 80.72917298257245,
+              "MAE": 9.72261875523304,
+              "RMSE": 20.47156540567953,
+              "WAPE": 0.11344455764532932,
+              "poisson_deviance": 2.112837846314206,
+              "bias_mean": -4.974530721131252
+            }
+          }
+        }
+      }
+    }
+  },
+  "fixed_config_sensitivity": {
+    "rows": 48,
+    "poisson_glm": {
+      "config_id": "poisson_alpha_0.01",
+      "alpha": 0.01
+    },
+    "hgb_poisson": {
+      "config_id": "lr03_it500",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 500,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 50,
+        "l2_regularization": 1.0
+      }
+    }
+  },
+  "outputs": {
+    "selected_configs": "models/f2/selection/selected_configs.json",
+    "training_metadata": "models/f2/selection/training_metadata.json",
+    "model_selection_summary": "models/f2/selection/model_selection_summary.json",
+    "selected_models_dir": "models/f2/selection/selected_models/",
+    "candidate_validation_metrics": "reports/forecasting/phase_f2_candidate_validation_metrics.csv",
+    "selected_model_metrics": "reports/forecasting/phase_f2_selected_model_metrics.csv",
+    "fixed_config_sensitivity": "reports/forecasting/phase_f2_fixed_config_sensitivity.csv",
+    "experiment_comparison": "reports/forecasting/phase_f2_experiment_comparison.csv"
+  },
+  "failed_candidates": [],
+  "warnings": []
+}
