@@ -1,0 +1,52 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Virtual environments and packaging artifacts
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.secret
+*.pem
+*.key
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE and editor temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+.#*
+\#*#
+
+# OS-generated temporary files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
