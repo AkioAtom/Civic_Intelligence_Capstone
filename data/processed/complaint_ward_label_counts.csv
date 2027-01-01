@@ -1,0 +1,200 @@
+complaint_ward_label,total_rows,min_date,max_date,mapping_status,alias_applied,mapped_ward_no_alias_applied,mapped_kml_ward_name,assigned_ward_no_alias_withheld
+Horamavu,17437,2020-02-08,2025-06-19,exact_normalized,False,25,Horamavu,25
+Rajarajeshwari Nagar,17047,2020-02-08,2025-06-19,exact_normalized,False,160,Rajarajeshwari Nagar,160
+Begur,16353,2020-02-08,2025-06-19,exact_normalized,False,192,Begur,192
+Thanisandra,14846,2020-02-08,2025-06-19,exact_normalized,False,6,Thanisandra,6
+Hemmigepura,14396,2020-02-08,2025-06-19,exact_normalized,False,198,Hemmigepura,198
+Uttarahalli,12114,2020-02-08,2025-06-19,exact_normalized,False,184,Uttarahalli,184
+Ramamurthy Nagar,10929,2020-02-08,2025-06-19,exact_normalized,False,26,Ramamurthy Nagar,26
+Ullalu,10821,2020-02-08,2025-06-19,exact_normalized,False,130,Ullalu,130
+HSR Layout,10050,2020-02-08,2025-06-19,exact_normalized,False,174,HSR Layout,174
+Vidyaranyapura,9949,2020-02-09,2025-06-19,exact_normalized,False,9,Vidyaranyapura,9
+Gottigere,9472,2020-02-08,2025-06-19,exact_normalized,False,194,Gottigere,194
+Singasandra,9194,2020-02-08,2025-06-19,exact_normalized,False,191,Singasandra,191
+HBR Layout,8284,2020-02-08,2025-06-19,exact_normalized,False,24,HBR Layout,24
+Herohalli,7943,2020-02-08,2025-06-19,exact_normalized,False,72,Herohalli,72
+Byatarayanapura,7617,2020-02-08,2025-06-19,exact_normalized,False,7,Byatarayanapura,7
+Arakere,7139,2020-02-08,2025-06-19,exact_normalized,False,193,Arakere,193
+Basavanapura,6686,2020-02-08,2025-06-19,exact_normalized,False,53,Basavanapura,53
+BTM Layout,6588,2020-02-08,2025-06-19,exact_normalized,False,176,BTM Layout,176
+Kodigehalli,6511,2020-02-08,2025-06-19,exact_normalized,False,8,Kodigehalli,8
+J.P.Nagar,5626,2020-02-08,2025-06-19,exact_normalized,False,177,J P Nagar,177
+Kumaraswamy Layout,5568,2020-02-08,2025-06-19,exact_normalized,False,181,Kumaraswamy Layout,181
+Kengeri,5453,2020-02-09,2025-06-19,exact_normalized,False,159,Kengeri,159
+K.R.Puram,5451,2020-02-08,2025-06-19,exact_normalized,False,52,K R Puram,52
+Hoysala Nagar,5184,2020-02-08,2025-06-19,exact_normalized,False,80,Hoysala Nagar,80
+Kuvempu Nagar,5012,2020-02-09,2025-06-19,exact_normalized,False,11,Kuvempu Nagar,11
+Benniganahalli,4898,2020-02-08,2025-06-19,exact_normalized,False,50,Benniganahalli,50
+Koramangala,4659,2020-02-09,2025-06-19,exact_normalized,False,151,Koramangala,151
+Padmanabha Nagar,4581,2020-02-09,2025-06-19,exact_normalized,False,182,Padmanabha Nagar,182
+Kadugodi,4484,2020-02-08,2025-06-19,exact_normalized,False,83,Kadugodi,83
+Pattabhiram Nagar,4359,2020-02-08,2025-06-19,exact_normalized,False,168,Pattabhiram Nagar,168
+Attiguppe,4239,2020-02-08,2025-06-19,exact_normalized,False,132,Attiguppe,132
+Sarakki,4110,2020-02-08,2025-06-19,exact_normalized,False,178,Sarakki,178
+Mangammanapalya,4077,2020-02-08,2025-06-19,exact_normalized,False,190,Mangammanapalya,190
+Jeevanbhima Nagar,4061,2020-02-08,2025-06-19,exact_normalized,False,88,Jeevanbhima Nagar,88
+Kempegowda Ward,3860,2020-02-09,2025-06-19,exact_normalized,False,1,Kempegowda Ward,1
+Maruthi Seva Nagar,3857,2020-02-09,2025-06-19,exact_normalized,False,59,Maruthi Seva Nagar,59
+Sunkenahalli,3854,2020-02-08,2025-06-19,exact_normalized,False,142,Sunkenahalli,142
+Basavanagudi,3738,2020-02-08,2025-06-19,exact_normalized,False,154,Basavanagudi,154
+Sampangiram Nagar,3683,2020-02-08,2025-06-19,exact_normalized,False,110,Sampangiram Nagar,110
+Shakambari Nagar,3611,2020-02-10,2025-06-19,exact_normalized,False,179,Shakambari Nagar,179
+Puttenahalli,3524,2020-02-08,2025-06-19,exact_normalized,False,187,Puttenahalli,187
+Bommanahalli,3443,2020-02-08,2025-06-19,exact_normalized,False,175,Bommanahalli,175
+Manorayanapalya,3369,2020-02-08,2025-06-19,exact_normalized,False,33,Manorayanapalya,33
+Katriguppe,3203,2020-02-08,2025-06-19,exact_normalized,False,163,Katriguppe,163
+Hampi Nagar,3184,2020-02-10,2025-06-19,exact_normalized,False,133,Hampi Nagar,133
+Nagapura,3179,2020-02-09,2025-06-19,exact_normalized,False,67,Nagapura,67
+C.V.Raman Nagar,3129,2020-02-08,2025-06-19,exact_normalized,False,57,C V Raman Nagar,57
+Chokkasandra,3114,2020-02-09,2025-06-19,exact_normalized,False,39,Chokkasandra,39
+Laggere,3002,2020-02-08,2025-06-19,exact_normalized,False,69,Laggere,69
+Hongasandra,2941,2020-02-09,2025-06-19,exact_normalized,False,189,Hongasandra,189
+Byrasandra,2880,2020-02-09,2025-06-19,exact_normalized,False,169,Byrasandra,169
+Konena Agrahara,2855,2020-02-08,2025-06-19,exact_normalized,False,113,Konena Agrahara,113
+Ejipura,2853,2020-02-08,2025-06-19,exact_normalized,False,148,Ejipura,148
+Nagavara,2844,2020-02-10,2025-06-19,exact_normalized,False,23,Nagavara,23
+Hosakerehalli,2766,2020-02-09,2025-06-19,exact_normalized,False,161,Hosakerehalli,161
+Shanthi Nagar,2660,2020-02-08,2025-06-19,exact_normalized,False,117,Shanthi Nagar,117
+A.Narayanapura,2541,2020-02-08,2025-06-19,exact_normalized,False,56,A Narayanapura,56
+Jayanagar East,2517,2020-02-08,2025-06-18,exact_normalized,False,170,Jayanagar East,170
+Peenya Industrial Area,2501,2020-02-09,2025-06-19,exact_normalized,False,41,Peenya Industrial Area,41
+Nandini Layout,2438,2020-02-14,2025-06-19,exact_normalized,False,43,Nandini Layout,43
+Jogupalya,2363,2020-02-08,2025-06-19,exact_normalized,False,89,Jogupalya,89
+Vannarpet,2344,2020-02-12,2025-06-18,exact_normalized,False,115,Vannarpet,115
+Domlur,2317,2020-02-08,2025-06-19,exact_normalized,False,112,Domlur,112
+Hegganahalli,2286,2020-02-09,2025-06-19,exact_normalized,False,71,Hegganahalli,71
+Hosahalli,2199,2020-02-08,2025-06-19,exact_normalized,False,124,Hosahalli,124
+Kammanahalli,2152,2020-02-08,2025-06-19,exact_normalized,False,28,Kammanahalli,28
+Jayachamarajendra Nagar,2121,2020-02-08,2025-06-19,exact_normalized,False,46,Jayachamarajendra Nagar,46
+Vasanth Nagar,2120,2020-02-09,2025-06-19,exact_normalized,False,93,Vasanth Nagar,93
+J.P.Park,2119,2020-02-08,2025-06-18,exact_normalized,False,17,J P Park,17
+Kadugondanahalli,2051,2020-02-15,2025-06-19,exact_normalized,False,30,Kadugondanahalli,30
+Nagarabhavi,2030,2020-02-08,2025-06-19,exact_normalized,False,128,Nagarabhavi,128
+Ganga Nagar,1931,2020-02-08,2025-06-19,exact_normalized,False,20,Ganga Nagar,20
+Rajaji Nagar,1910,2020-02-08,2025-06-18,exact_normalized,False,99,Rajaji Nagar,99
+Deepanjali Nagar,1855,2020-02-08,2025-06-19,exact_normalized,False,158,Deepanjali Nagar,158
+Sarvagna Nagar,1842,2020-02-08,2025-06-19,exact_normalized,False,79,Sarvagna Nagar,79
+Jalahalli,1758,2020-02-09,2025-06-19,exact_normalized,False,16,Jalahalli,16
+Basaveshwara Nagar,1688,2020-02-17,2025-06-19,exact_normalized,False,100,Basaveshwara Nagar,100
+Subramanya Nagar,1664,2020-02-11,2025-06-18,exact_normalized,False,66,Subramanya Nagar,66
+T-Dasarahalli,1660,2020-02-10,2025-06-19,exact_normalized,False,15,T Dasarahalli,15
+Banashankari Temple Ward,1656,2020-02-16,2025-06-19,exact_normalized,False,180,Banashankari Temple ward,180
+Gurappanapalya,1642,2020-02-12,2025-06-19,exact_normalized,False,171,Gurappanapalya,171
+Bharathi Nagar,1610,2020-02-09,2025-06-18,exact_normalized,False,91,Bharathi Nagar,91
+Bapuji Nagar,1600,2020-02-11,2025-06-19,exact_normalized,False,134,Bapuji Nagar,134
+Jaraganahalli,1545,2020-02-14,2025-06-19,exact_normalized,False,186,Jaraganahalli,186
+Jakkasandra,1544,2020-02-09,2025-06-19,exact_normalized,False,173,Jakkasandra,173
+Mallasandra,1533,2020-02-12,2025-06-19,exact_normalized,False,13,Mallasandra,13
+HAL Airport,1512,2020-02-08,2025-06-19,exact_normalized,False,87,HAL Airport,87
+Marenahalli,1484,2020-02-12,2025-06-18,exact_normalized,False,125,Marenahalli,125
+Devasandra,1464,2020-02-08,2025-06-19,exact_normalized,False,55,Devasandra,55
+Marappana Palya,1429,2020-02-08,2025-06-18,exact_normalized,False,44,Marappana Palya,44
+Kamakshipalya,1413,2020-02-10,2025-06-19,exact_normalized,False,101,Kamakshipalya,101
+Kaveripura,1365,2020-02-08,2025-06-18,exact_normalized,False,103,Kaveripura,103
+Karisandra,1322,2020-02-09,2025-06-19,exact_normalized,False,166,Karisandra,166
+Jayamahal,1299,2020-02-08,2025-06-19,exact_normalized,False,63,Jayamahal,63
+Adugodi,1290,2020-02-08,2025-06-19,exact_normalized,False,147,Adugodi,147
+K.R.Market,1282,2020-02-08,2025-06-19,exact_normalized,False,139,K R Market,139
+Agrahara Dasarahalli,1278,2020-02-08,2025-06-19,exact_normalized,False,105,Agrahara Dasarahalli,105
+Ramaswamy Palya,1252,2020-02-19,2025-06-17,exact_normalized,False,62,Ramaswamy Palya,62
+Agaram,1239,2020-02-11,2025-06-18,exact_normalized,False,114,Agaram,114
+Siddapura,1212,2020-02-17,2025-06-19,exact_normalized,False,144,Siddapura,144
+Shivaji Nagar,1209,2020-02-09,2025-06-19,exact_normalized,False,92,Shivaji Nagar,92
+Gangenahalli,1169,2020-02-13,2025-06-18,exact_normalized,False,34,Gangenahalli,34
+Kushal Nagar,1154,2020-02-08,2025-06-19,exact_normalized,False,31,Kushal Nagar,31
+Azad Nagar,1153,2020-02-14,2025-06-19,exact_normalized,False,141,Azad Nagar,141
+Lakkasandra,1150,2020-02-10,2025-06-19,exact_normalized,False,146,Lakkasandra,146
+S.K.Garden,928,2020-02-10,2025-06-19,exact_normalized,False,61,S K Garden,61
+Kempapura Agrahara,903,2020-02-19,2025-06-18,exact_normalized,False,122,Kempapura Agrahara,122
+Chalavadipalya,839,2020-02-29,2025-06-18,exact_normalized,False,138,Chalavadipalya,138
+Prakash Nagar,817,2020-02-16,2025-06-17,exact_normalized,False,98,Prakash Nagar,98
+Muneshwara Nagar,760,2020-02-20,2025-06-19,exact_normalized,False,48,Muneshwara Nagar,48
+Dayananda Nagar,749,2020-02-11,2025-06-19,exact_normalized,False,97,Dayananda Nagar,97
+Okalipuram,722,2020-02-11,2025-06-19,exact_normalized,False,96,Okalipuram,96
+Rayapuram,663,2020-02-08,2025-06-14,exact_normalized,False,137,Rayapuram,137
+Padarayanapura,465,2020-02-21,2025-06-19,exact_normalized,False,135,Padarayanapura,135
+Subhash Nagar,464,2020-02-09,2025-06-19,exact_normalized,False,95,Subhash Nagar,95
+NON Ward,2,2025-05-15,2025-05-22,excluded_non_ward,False,,,
+Someshwara,11376,2020-02-08,2025-06-19,provisional_alias,True,3,Atturu,
+Subedarapalya,2038,2020-02-08,2025-06-19,provisional_alias,True,65,Kadu Malleshwar Ward,
+Jnanabharathi Ward,18323,2020-02-08,2025-06-19,spelling_variant,False,129,Jnana Bharathi ward,129
+Bellandur,13255,2020-02-08,2025-06-19,spelling_variant,False,150,Bellanduru,150
+Jakkur,12700,2020-02-08,2025-06-19,spelling_variant,False,5,Jakkuru,5
+Hoodi,10628,2020-02-08,2025-06-19,spelling_variant,False,54,Hudi,54
+Dodda Bidarkallu,9760,2020-02-08,2025-06-19,spelling_variant,False,40,Dodda Bidarakallu,40
+Vasanthapura,9584,2020-02-08,2025-06-19,spelling_variant,False,197,Vasanthpura,197
+Banaswadi,9431,2020-02-08,2025-06-19,spelling_variant,False,27,Banasavadi,27
+Doddanekkundi,8967,2020-02-08,2025-06-19,spelling_variant,False,85,Dodda Nekkundi,85
+Kottigepalya,8445,2020-02-08,2025-06-19,spelling_variant,False,73,Kottegepalya,73
+Varthur,7848,2020-02-08,2025-06-19,spelling_variant,False,149,Varthuru,149
+Kavalbyrasandra,7817,2020-02-08,2025-06-19,spelling_variant,False,32,Kaval Bairasandra,32
+Shettyhalli,6848,2020-02-08,2025-06-19,spelling_variant,False,12,Shettihalli,12
+Konanakunte,6409,2020-02-08,2025-06-19,spelling_variant,False,195,Konankunte,195
+Hagadooru,6083,2020-02-08,2025-06-19,spelling_variant,False,84,Hagadur,84
+Giri Nagar,5802,2020-02-08,2025-06-19,spelling_variant,False,162,Girinagar,162
+Vignana Nagar,5699,2020-02-08,2025-06-19,spelling_variant,False,81,Vijnana Nagar,81
+Vishwanathnagenahalli,5631,2020-02-08,2025-06-19,spelling_variant,False,22,Vishwanath Nagenahalli,22
+Bagalagunte,5603,2020-02-08,2025-06-19,spelling_variant,False,14,Bagalakunte,14
+Bilekahalli,5511,2020-02-08,2025-06-19,spelling_variant,False,188,Bilekhalli,188
+Shanthala Nagar,5379,2020-02-09,2025-06-19,spelling_variant,False,111,Shantala Nagar,111
+Chikpete,5309,2020-02-09,2025-06-19,spelling_variant,False,109,Chickpete,109
+Anjanapur,4978,2020-02-11,2025-06-19,spelling_variant,False,196,Anjanapura,196
+Yelachenahalli,4837,2020-02-08,2025-06-19,spelling_variant,False,185,Yelchenahalli,185
+Jayangar,4686,2020-02-08,2025-06-19,spelling_variant,False,153,Jayanagar,153
+Newthippasandra,4586,2020-02-08,2025-06-19,spelling_variant,False,58,New Tippasandara,58
+Yelahanka old Satellite Town,4426,2020-02-08,2025-06-19,spelling_variant,False,4,Yelahanka Satellite Town,4
+Sanjay Nagar,3988,2020-02-08,2025-06-19,spelling_variant,False,19,Sanjaya Nagar,19
+Visvesvarapuram,3800,2020-02-08,2025-06-19,spelling_variant,False,143,Vishveshwara Puram,143
+Radhakrishna Temple,3613,2020-02-08,2025-06-19,spelling_variant,False,18,Radhakrishna Temple Ward,18
+Vidyapeetha,3279,2020-02-09,2025-06-19,spelling_variant,False,164,Vidyapeeta ward,164
+Hebbal,3263,2020-02-09,2025-06-19,spelling_variant,False,21,Hebbala,21
+Gandhi Nagar,3182,2020-02-08,2025-06-19,spelling_variant,False,94,Gandhinagar,94
+Hombegowda Nagar,3168,2020-02-08,2025-06-19,spelling_variant,False,145,Hombegowda Nagara,145
+Dharmarayaswamy Temple Ward,3080,2020-02-08,2025-06-19,spelling_variant,False,119,Dharmaraya Swamy Temple,119
+Ganeshmandira Ward,3075,2020-02-08,2025-06-19,spelling_variant,False,165,Ganesh Mandir ward,165
+Malleshwaram,2869,2020-02-08,2025-06-19,spelling_variant,False,45,Malleswaram,45
+Madiwala,2815,2020-02-09,2025-06-19,spelling_variant,False,172,Madivala,172
+Garudacharpalya,2793,2020-02-08,2025-06-19,spelling_variant,False,82,Garudachar Playa,82
+Vijanapura,2750,2020-02-08,2025-06-19,spelling_variant,False,51,Vijnanapura,51
+Kacharakanahalli,2704,2020-02-11,2025-06-19,spelling_variant,False,29,Kacharkanahalli,29
+Sri Nagar,2662,2020-02-08,2025-06-19,spelling_variant,False,156,Srinagar,156
+Chikkalasandra,2656,2020-02-08,2025-06-19,spelling_variant,False,183,Chikkalsandra,183
+Pulikeshi Nagar,2641,2020-02-09,2025-06-19,spelling_variant,False,78,Pulikeshinagar,78
+Sri Rammandira,2547,2020-02-08,2025-06-19,spelling_variant,False,108,Sriramamandir,108
+Aramane Nagar,2468,2020-02-09,2025-06-19,spelling_variant,False,35,Aramane Nagara,35
+Vijay Nagar,2429,2020-02-10,2025-06-19,spelling_variant,False,123,Vijayanagar,123
+Marathalli,2392,2020-02-08,2025-06-19,spelling_variant,False,86,Marathahalli,86
+Chamrajpet,2374,2020-02-09,2025-06-19,spelling_variant,False,140,Chamrajapet,140
+Rajagopala Nagar,2190,2020-02-13,2025-06-19,spelling_variant,False,70,Rajagopal Nagar,70
+Mahalakshmipuram,2141,2020-02-09,2025-06-19,spelling_variant,False,68,Mahalakshimpuram,68
+Hanumantha Nagar,2119,2020-02-08,2025-06-19,spelling_variant,False,155,Hanumanth Nagar,155
+Sudduguntepalya,2066,2020-02-08,2025-06-19,spelling_variant,False,152,Suddagunte Palya,152
+Doddabommasandra,2054,2020-02-11,2025-06-19,spelling_variant,False,10,Dodda Bommasandra,10
+H.M.T,2019,2020-02-08,2025-06-19,spelling_variant,False,38,HMT Ward,38
+Shankaramata,2016,2020-02-08,2025-06-19,spelling_variant,False,75,Shankar Matt,75
+Ulsoor,1944,2020-02-08,2025-06-19,spelling_variant,False,90,Halsoor,90
+Dattathreya Temple,1924,2020-02-08,2025-06-19,spelling_variant,False,77,Dattatreya Temple,77
+Mathikere,1844,2020-02-11,2025-06-19,spelling_variant,False,36,Mattikere,36
+Sagayapuram,1838,2020-02-10,2025-06-19,spelling_variant,False,60,Sagayarapuram,60
+Sudam Nagar,1836,2020-02-08,2025-06-19,spelling_variant,False,118,Sudham Nagara,118
+Lingarajapuram,1811,2020-02-11,2025-06-19,spelling_variant,False,49,Lingarajapura,49
+Shakthiganapathi Nagar,1710,2020-02-17,2025-06-19,spelling_variant,False,74,Shakthi Ganapathi Nagar,74
+Chowdeshwari Ward,1669,2020-02-11,2025-06-19,spelling_variant,False,2,Chowdeswari Ward,2
+Govindraja Nagara,1652,2020-02-08,2025-06-18,spelling_variant,False,104,Govindaraja Nagar,104
+Yadiyuru,1646,2020-02-08,2025-06-19,spelling_variant,False,167,Yediyur,167
+Rajamahal,1619,2020-02-11,2025-06-19,spelling_variant,False,64,Rajamahal Guttahalli,64
+Shiva Nagar,1609,2020-02-28,2025-06-19,spelling_variant,False,107,Shivanagara,107
+Gayathri Nagar,1543,2020-02-08,2025-06-19,spelling_variant,False,76,Gayithri Nagar,76
+Dr.Rajkumar Ward,1534,2020-02-08,2025-06-19,spelling_variant,False,106,Dr. Raj Kumar Ward,106
+Maruthi Mandira Ward,1520,2020-02-11,2025-06-19,spelling_variant,False,126,Maruthi Mandir ward,126
+Gali Anjaneya Swamy Temple Ward,1519,2020-02-08,2025-06-19,spelling_variant,False,157,Gali Anjenaya Temple ward,157
+Moodalapalya,1381,2020-02-11,2025-06-19,spelling_variant,False,127,Mudalapalya,127
+Yeshwanthpur,1339,2020-02-09,2025-06-18,spelling_variant,False,37,Yeshwanthpura,37
+Cottonpet,1202,2020-02-09,2025-06-19,spelling_variant,False,120,Cottonpete,120
+Nayandanahalli,1162,2020-02-09,2025-06-19,spelling_variant,False,131,Nayandahalli,131
+Jagajeevanram Nagar,993,2020-02-12,2025-06-19,spelling_variant,False,136,Jagajivanaramnagar,136
+Neelasandra,903,2020-02-11,2025-06-19,spelling_variant,False,116,Nilasandra,116
+Binnipet,872,2020-02-11,2025-06-19,spelling_variant,False,121,Binnipete,121
+Vrushabhavati Nagar,831,2020-02-11,2025-06-17,spelling_variant,False,102,Vrisabhavathi Nagar,102
+Devarajeevanahalli,762,2020-02-08,2025-06-19,spelling_variant,False,47,Devara Jeevanahalli,47
+Lakshmidevi Nagar,661,2020-02-11,2025-06-15,spelling_variant,False,42,Lakshmi Devi Nagar,42

@@ -1,0 +1,59 @@
+{
+  "description": "Configuration for the selected historical boundary, provisional ward aliases, and excluded complaint labels. Original raw files and complaint ward labels are never modified.",
+  "selected_boundary": {
+    "path": "data/raw/boundaries/806d6b9c-e8d9-4eb0-a3a3-b2ba68ec3cda.kml",
+    "ward_count": 198,
+    "status": "confirmed_by_project_owner_phase_a",
+    "notes": "Historical 198-ward BBMP boundary. The two 369-ward GBA files are excluded from historical complaint aggregation."
+  },
+  "population": {
+    "primary_path": "data/raw/population/83390055-d933-420f-82b7-608e139336c2.csv",
+    "supplementary_area_road_path": "data/raw/population/3bfa8af5-49dc-479f-8ec2-c7dbde791eef.csv",
+    "excluded_path": "data/raw/population/92ec504c-877e-44bf-a580-5ef8111d799f.csv",
+    "provenance_status": "unverified_census_year",
+    "notes": "83390055 is used provisionally as the 198-ward population table. Its Census 2011 provenance is NOT verified because embedded source metadata is missing. 92ec504c uses a different 198-ward layout and must not be joined by ward number."
+  },
+  "provisional_aliases": [
+    {
+      "complaint_label": "Someshwara",
+      "kml_ward_no": 3,
+      "kml_ward_name": "Atturu",
+      "status": "provisional",
+      "evidence": [
+        "Complaint rows for Someshwara carry Yelahanka-cluster staff handles: SWM AEE Ward 1 to 4/AEE (1,312 rows in 2024) and Yelahanka AEE Electrical/AEE (832 rows in 2024).",
+        "2024 staff-profile overlap: Yelahanka old Satellite Town 0.71, Kempegowda Ward 0.70, Chowdeshwari Ward 0.57.",
+        "The complaint data contains old-scheme Yelahanka wards 1, 2 and 4 but has no label 'Atturu'; Someshwara is the only remaining Yelahanka-cluster complaint label."
+      ],
+      "not_officially_verified": true
+    },
+    {
+      "complaint_label": "Subedarapalya",
+      "kml_ward_no": 65,
+      "kml_ward_name": "Kadu Malleshwar Ward",
+      "status": "provisional",
+      "evidence": [
+        "Complaint rows for Subedarapalya carry West/Malleshwaram-cluster staff handles: Suresh/AEE (240), Rekka/AEE (75), Dr.Suchetha/MOH (42) in 2024.",
+        "2024 staff-profile overlap: Mathikere 0.84, Malleshwaram 0.84, Rajamahal 0.81, Gayathri Nagar 0.79, Aramane Nagar 0.79, Subramanya Nagar 0.74.",
+        "KML Ward 65 Kadu Malleshwar Ward is the only unmatched ward in that cluster; the complaint data has no 'Kadu Malleshwar' label."
+      ],
+      "not_officially_verified": true
+    }
+  ],
+  "excluded_complaint_labels": [
+    {
+      "complaint_label": "NON Ward",
+      "action": "exclude_from_ward_aggregation",
+      "reason": "No ward can be assigned; only 2 records in the 2025 file (E-Khata/Kaveri technical issues). Records are preserved in raw data and reported separately, never assigned to an arbitrary ward."
+    }
+  ],
+  "matching_rules": {
+    "normalization": "Unicode NFKC, non-breaking spaces to spaces, lowercase, '&' to ' and ', non-alphanumerics to single spaces, trim.",
+    "order": [
+      "1. exact normalized name match",
+      "2. provisional aliases from this configuration",
+      "3. greedy one-to-one spelling/transliteration matching by string similarity on the remaining names"
+    ],
+    "minimum_variant_similarity_used": 0.3076923076923077,
+    "notes": "All 198 regular complaint labels map one-to-one onto the 198 KML wards after these steps. The 81 spelling variants are listed with their similarity scores in data/processed/wards_crosswalk.csv for manual review."
+  }
+}

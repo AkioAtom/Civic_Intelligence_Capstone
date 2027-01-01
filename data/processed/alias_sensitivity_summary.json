@@ -1,0 +1,108 @@
+{
+  "scenario_definition": {
+    "alias_applied": "Provisional aliases Someshwara->Atturu (ward 3) and Subedarapalya->Kadu Malleshwar Ward (ward 65) applied; NON Ward excluded.",
+    "alias_withheld": "Only exact-normalized and spelling-variant mappings used; the two provisional alias labels remain unassigned; NON Ward excluded in both scenarios."
+  },
+  "total_complaints_in_raw_files": 766648,
+  "alias_applied": {
+    "total_assigned": 766646,
+    "unassigned_including_non_ward": 2,
+    "wards_with_zero_complaints": 0,
+    "wards_with_positive_complaints": 198,
+    "mean": 3871.949,
+    "median": 2648.5,
+    "std": 3487.982,
+    "min": 464.0,
+    "max": 18323.0,
+    "coefficient_of_variation": 0.90083,
+    "top_10_ward_share": 0.19285
+  },
+  "alias_withheld": {
+    "total_assigned": 753232,
+    "unassigned_including_non_ward": 13416,
+    "wards_with_zero_complaints": 2,
+    "wards_with_positive_complaints": 196,
+    "mean": 3804.202,
+    "median": 2594.0,
+    "std": 3465.645,
+    "min": 0.0,
+    "max": 18323.0,
+    "coefficient_of_variation": 0.911,
+    "top_10_ward_share": 0.19569
+  },
+  "effect_difference_alias_minus_withheld": {
+    "assigned_rows": 13414,
+    "mean": 67.747,
+    "median": 54.5,
+    "std": 22.337,
+    "wards_with_zero_complaints": 2,
+    "top_10_ward_share": -0.00284
+  },
+  "rank_spearman_correlation_between_scenarios": 0.968448,
+  "wards_changing_rank": 189,
+  "geographic_features_effect": "Geographic feature values are computed from the fixed 198-ward boundary and are identical in both scenarios; only the complaint linkage for wards 3 and 65 changes. See alias_sensitivity_wards.csv for their feature values.",
+  "complaint_rate_per_1000_pop_spearman_with_pop_density": {
+    "alias_applied": -0.671709,
+    "alias_withheld": -0.645563
+  },
+  "top_10_ward_share_by_scenario": {
+    "alias_applied": 0.19285,
+    "alias_withheld": 0.19569
+  },
+  "correlations": [
+    {
+      "feature": "pop_total",
+      "spearman_corr_alias_applied": 0.498221,
+      "spearman_corr_alias_withheld": 0.476482,
+      "difference_alias_minus_withheld": 0.021738
+    },
+    {
+      "feature": "pop_density_per_sqkm",
+      "spearman_corr_alias_applied": -0.666264,
+      "spearman_corr_alias_withheld": -0.639921,
+      "difference_alias_minus_withheld": -0.026344
+    },
+    {
+      "feature": "area_sqkm_gis",
+      "spearman_corr_alias_applied": 0.729542,
+      "spearman_corr_alias_withheld": 0.702211,
+      "difference_alias_minus_withheld": 0.027331
+    },
+    {
+      "feature": "osm_road_density_km_per_sqkm",
+      "spearman_corr_alias_applied": -0.356347,
+      "spearman_corr_alias_withheld": -0.338521,
+      "difference_alias_minus_withheld": -0.017826
+    },
+    {
+      "feature": "osm_road_major_density_km_per_sqkm",
+      "spearman_corr_alias_applied": -0.137325,
+      "spearman_corr_alias_withheld": -0.134804,
+      "difference_alias_minus_withheld": -0.002521
+    },
+    {
+      "feature": "osm_amenity_density_per_sqkm",
+      "spearman_corr_alias_applied": -0.025412,
+      "spearman_corr_alias_withheld": -0.026355,
+      "difference_alias_minus_withheld": 0.000943
+    },
+    {
+      "feature": "osm_shop_density_per_sqkm",
+      "spearman_corr_alias_applied": 0.082945,
+      "spearman_corr_alias_withheld": 0.073845,
+      "difference_alias_minus_withheld": 0.0091
+    },
+    {
+      "feature": "osm_landuse_fraction",
+      "spearman_corr_alias_applied": 0.102137,
+      "spearman_corr_alias_withheld": 0.09199,
+      "difference_alias_minus_withheld": 0.010148
+    },
+    {
+      "feature": "osm_water_fraction",
+      "spearman_corr_alias_applied": 0.398695,
+      "spearman_corr_alias_withheld": 0.379527,
+      "difference_alias_minus_withheld": 0.019168
+    }
+  ]
+}

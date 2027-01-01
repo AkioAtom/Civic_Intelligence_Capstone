@@ -1,0 +1,10 @@
+feature,spearman_corr_alias_applied,spearman_corr_alias_withheld,difference_alias_minus_withheld
+pop_total,0.498221,0.476482,0.021738
+pop_density_per_sqkm,-0.666264,-0.639921,-0.026344
+area_sqkm_gis,0.729542,0.702211,0.027331
+osm_road_density_km_per_sqkm,-0.356347,-0.338521,-0.017826
+osm_road_major_density_km_per_sqkm,-0.137325,-0.134804,-0.002521
+osm_amenity_density_per_sqkm,-0.025412,-0.026355,0.000943
+osm_shop_density_per_sqkm,0.082945,0.073845,0.0091
+osm_landuse_fraction,0.102137,0.09199,0.010148
+osm_water_fraction,0.398695,0.379527,0.019168

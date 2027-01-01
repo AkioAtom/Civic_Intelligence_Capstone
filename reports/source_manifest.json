@@ -1,0 +1,1566 @@
+{
+  "manifest_generated_at_utc": "2026-12-31T14:00:57+00:00",
+  "project": "Civic Intelligence Capstone — AI-Based Spatio-Temporal Civic Complaint Demand Forecasting and Capacity-Constrained Resource Allocation",
+  "phases_executed": [
+    "A — audit",
+    "B — OSM extraction/processing",
+    "C — weather",
+    "D — validation tests",
+    "E — documentation"
+  ],
+  "model_trained": false,
+  "raw_files_modified": false,
+  "environment": {
+    "python_version": "3.14.10",
+    "python_implementation": "CPython",
+    "platform": "Linux-7.3.10-arch1-1-x86_64-with-glibc2.44",
+    "virtual_environment": ".venv (isolated; global Python not modified)",
+    "compatibility_note": "Python 3.14.10 was the only local Python available. Binary wheels for pandas 3.1.2, geopandas 1.2.1, shapely 2.2.0, pyogrio 0.13.0, pyproj 3.8.0, osmnx 2.2.0 installed and ran successfully; no Python 3.12/3.13 was installed.",
+    "installed_packages": {
+      "certifi": "2026.11.20",
+      "charset-normalizer": "3.5.3",
+      "geopandas": "1.2.1",
+      "idna": "3.22",
+      "iniconfig": "2.3.1",
+      "networkx": "3.7",
+      "numpy": "2.6.0",
+      "osmnx": "2.2.0",
+      "packaging": "26.4",
+      "pandas": "3.1.2",
+      "pip": "26.3.1",
+      "pluggy": "1.7.0",
+      "Pygments": "2.21.1",
+      "pyogrio": "0.13.0",
+      "pyproj": "3.8.0",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "requests": "2.34.2",
+      "setuptools": "84.2.1",
+      "shapely": "2.2.0",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.1",
+      "wheel": "0.48.0"
+    }
+  },
+  "raw_sources": [
+    {
+      "path": "data/raw/bbmp/413fa9ec-8d06-4ecb-884e-1436c5a0f5dd.csv",
+      "bytes": 13037238,
+      "sha256": "ddb1cf8081dca5ed02ad0390e0cec4c86f96f73c3919c3d6cfed0e0eab49bcd2",
+      "modified_utc": "2026-12-31T11:39:07+00:00",
+      "category": "complaints",
+      "source_url": null,
+      "source_url_status": "unknown_not_embedded_and_not_supplied",
+      "source_note": "BBMP complaint export as provided in the project workspace; no URL embedded in file. Do not treat as an official portal link.",
+      "retrieval_date": "2026-12-31",
+      "retrieval_date_basis": "filesystem modification date (mtime); original download date unknown"
+    },
+    {
+      "path": "data/raw/bbmp/9e7e6892-06b6-4fdc-967a-e4787562f155.csv",
+      "bytes": 14323109,
+      "sha256": "35406ac3fe5d222565dbcb2cbd234db14a227f47e2904ac737bd0cdf60f3700b",
+      "modified_utc": "2026-12-31T11:39:41+00:00",
+      "category": "complaints",
+      "source_url": null,
+      "source_url_status": "unknown_not_embedded_and_not_supplied",
+      "source_note": "BBMP complaint export as provided in the project workspace; no URL embedded in file. Do not treat as an official portal link.",
+      "retrieval_date": "2026-12-31",
+      "retrieval_date_basis": "filesystem modification date (mtime); original download date unknown"
+    },
+    {
+      "path": "data/raw/bbmp/b4dd8dd1-1628-4f35-9247-ef5afaad214d.csv",
+      "bytes": 16082496,
+      "sha256": "cdba2ced038cebc3df2a65406f3c1b007d9be3ecbb95e07ba736a3c6a5d65448",
+      "modified_utc": "2026-12-31T11:39:46+00:00",
+      "category": "complaints",
+      "source_url": null,
+      "source_url_status": "unknown_not_embedded_and_not_supplied",
+      "source_note": "BBMP complaint export as provided in the project workspace; no URL embedded in file. Do not treat as an official portal link.",
+      "retrieval_date": "2026-12-31",
+      "retrieval_date_basis": "filesystem modification date (mtime); original download date unknown"
+    },
+    {
+      "path": "data/raw/bbmp/d4419a76-e2af-44b3-aa25-369c85126f0f.csv",
+      "bytes": 15892656,
+      "sha256": "c942902b429cacc49371695c25c8ce89ca5092868243d0bbb3ef498e6c0120e2",
+      "modified_utc": "2026-12-31T11:39:55+00:00",
+      "category": "complaints",
+      "source_url": null,
+      "source_url_status": "unknown_not_embedded_and_not_supplied",
+      "source_note": "BBMP complaint export as provided in the project workspace; no URL embedded in file. Do not treat as an official portal link.",
+      "retrieval_date": "2026-12-31",
+      "retrieval_date_basis": "filesystem modification date (mtime); original download date unknown"
+    },
+    {
+      "path": "data/raw/bbmp/82f88d50-71c5-4203-92ac-5ccb5cabc7a2.csv",
+      "bytes": 28098048,
+      "sha256": "a627f7d8fc806f3cb8e84723040ea7e3ac10f5c9836c8c9fa3db44001c5bde33",
+      "modified_utc": "2026-12-31T11:40:14+00:00",
+      "category": "complaints",
+      "source_url": null,
+      "source_url_status": "unknown_not_embedded_and_not_supplied",
+      "source_note": "BBMP complaint export as provided in the project workspace; no URL embedded in file. Do not treat as an official portal link.",
+      "retrieval_date": "2026-12-31",
+      "retrieval_date_basis": "filesystem modification date (mtime); original download date unknown"
+    },
+    {
+      "path": "data/raw/bbmp/b0d6e9ff-5eef-48bf-ba86-985dbe8112d1.csv",
+      "bytes": 18272067,
+      "sha256": "56793f672e0bef58bd0dd256245c6fae7047bb3bb1d59426ffed052385121db8",
+      "modified_utc": "2026-12-31T11:40:15+00:00",
+      "category": "complaints",
+      "source_url": null,
+      "source_url_status": "unknown_not_embedded_and_not_supplied",
+      "source_note": "BBMP complaint export as provided in the project workspace; no URL embedded in file. Do not treat as an official portal link.",
+      "retrieval_date": "2026-12-31",
+      "retrieval_date_basis": "filesystem modification date (mtime); original download date unknown"
+    },
+    {
+      "path": "data/raw/boundaries/1c5bbd4e-006c-4130-b278-fd6680fef91b.kml",
+      "bytes": 3745694,
+      "sha256": "83ef157474a60708df41a3b97e3a2b06d8356313485b90a8c7f6bf107833474f",
+      "modified_utc": "2026-12-31T11:59:31+00:00",
+      "category": "boundaries",
+      "source_url": null,
+      "source_url_status": "unknown_not_embedded_and_not_supplied",
+      "source_note": "Boundary KML as provided in the project workspace (project owner stated OpenCity downloads); no URL embedded in file.",
+      "retrieval_date": "2026-12-31",
+      "retrieval_date_basis": "filesystem modification date (mtime); original download date unknown"
+    },
+    {
+      "path": "data/raw/boundaries/806d6b9c-e8d9-4eb0-a3a3-b2ba68ec3cda.kml",
+      "bytes": 1195953,
+      "sha256": "44c721814b0bcf9faab48a09f621cb1a27cf5fc081c49d5dc1ecba0c85bee4cc",
+      "modified_utc": "2026-12-31T11:56:00+00:00",
+      "category": "boundaries",
+      "source_url": null,
+      "source_url_status": "unknown_not_embedded_and_not_supplied",
+      "source_note": "Boundary KML as provided in the project workspace (project owner stated OpenCity downloads); no URL embedded in file.",
+      "retrieval_date": "2026-12-31",
+      "retrieval_date_basis": "filesystem modification date (mtime); original download date unknown"
+    },
+    {
+      "path": "data/raw/boundaries/gba-369-wards-december-2025.kml",
+      "bytes": 4054904,
+      "sha256": "b61575248b0492a65d7fb06773c11a21b0e46539f4dff46f1b3021894c146c28",
+      "modified_utc": "2026-12-31T11:59:26+00:00",
+      "category": "boundaries",
+      "source_url": null,
+      "source_url_status": "unknown_not_embedded_and_not_supplied",
+      "source_note": "Boundary KML as provided in the project workspace (project owner stated OpenCity downloads); no URL embedded in file.",
+      "retrieval_date": "2026-12-31",
+      "retrieval_date_basis": "filesystem modification date (mtime); original download date unknown"
+    },
+    {
+      "path": "data/raw/population/3bfa8af5-49dc-479f-8ec2-c7dbde791eef.csv",
+      "bytes": 6722,
+      "sha256": "92fd5bbc15de3c2ddc3861e19d0be59295fad2fcf111d5e35b29a84853ac2b1f",
+      "modified_utc": "2026-12-31T13:24:30+00:00",
+      "category": "population",
+      "source_url": null,
+      "source_url_status": "unknown_not_embedded_and_not_supplied",
+      "source_note": "Population/area CSV as provided in the project workspace; no URL or census-year metadata embedded in file.",
+      "retrieval_date": "2026-12-31",
+      "retrieval_date_basis": "filesystem modification date (mtime); original download date unknown"
+    },
+    {
+      "path": "data/raw/population/83390055-d933-420f-82b7-608e139336c2.csv",
+      "bytes": 16236,
+      "sha256": "06a1b1d6c4641c79373fa29c812f7e0746e626bd8b7c0249c97dc7ac7b1e0116",
+      "modified_utc": "2026-12-31T13:22:19+00:00",
+      "category": "population",
+      "source_url": null,
+      "source_url_status": "unknown_not_embedded_and_not_supplied",
+      "source_note": "Population/area CSV as provided in the project workspace; no URL or census-year metadata embedded in file.",
+      "retrieval_date": "2026-12-31",
+      "retrieval_date_basis": "filesystem modification date (mtime); original download date unknown"
+    },
+    {
+      "path": "data/raw/population/92ec504c-877e-44bf-a580-5ef8111d799f.csv",
+      "bytes": 17545,
+      "sha256": "742cb96cfb96c0f011775e2bacab0a730a6fb07a6e5c07b4cb64964a6a286c0d",
+      "modified_utc": "2026-12-31T13:24:39+00:00",
+      "category": "population",
+      "source_url": null,
+      "source_url_status": "unknown_not_embedded_and_not_supplied",
+      "source_note": "Population/area CSV as provided in the project workspace; no URL or census-year metadata embedded in file.",
+      "retrieval_date": "2026-12-31",
+      "retrieval_date_basis": "filesystem modification date (mtime); original download date unknown"
+    }
+  ],
+  "processing_parameters": {
+    "study_period": {
+      "start_date": "2020-02-08",
+      "end_date": "2025-06-19",
+      "inclusive_calendar_days": 1959,
+      "source": "actual min/max Grievance Date in the six raw complaint CSVs"
+    },
+    "selected_boundary": {
+      "path": "data/raw/boundaries/806d6b9c-e8d9-4eb0-a3a3-b2ba68ec3cda.kml",
+      "ward_count": 198,
+      "status": "confirmed_by_project_owner_phase_a",
+      "notes": "Historical 198-ward BBMP boundary. The two 369-ward GBA files are excluded from historical complaint aggregation."
+    },
+    "projected_crs_for_measurement": "EPSG:32643 (WGS 84 / UTM zone 43N)",
+    "boundary_preparation_summary": {
+      "boundary_file": "data/raw/boundaries/806d6b9c-e8d9-4eb0-a3a3-b2ba68ec3cda.kml",
+      "crs_source": "EPSG:4326",
+      "crs_projected": "EPSG:32643",
+      "ward_count": 198,
+      "polygon_part_count": 204,
+      "invalid_geometries_repaired": 0,
+      "union_valid": true,
+      "union_area_sqkm_gis": 711.594319,
+      "bbox_lonlat_minx_miny_maxx_maxy": [
+        77.460103,
+        12.834012,
+        77.784051,
+        13.143666
+      ],
+      "representative_point_lonlat": [
+        77.62261029,
+        12.98829098
+      ],
+      "crosswalk_counts": {
+        "exact_normalized": 115,
+        "spelling_variant": 81,
+        "provisional_alias": 2
+      },
+      "provisional_alias_wards": [
+        {
+          "ward_no": 3,
+          "kml_ward_name": "Atturu",
+          "complaint_ward_label": "Someshwara"
+        },
+        {
+          "ward_no": 65,
+          "kml_ward_name": "Kadu Malleshwar Ward",
+          "complaint_ward_label": "Subedarapalya"
+        }
+      ],
+      "total_ward_area_sqkm_gis": 711.594319,
+      "total_perimeter_km_gis": 1890.118,
+      "complaint_labels_excluded": [
+        "NON Ward"
+      ]
+    },
+    "provisional_aliases": [
+      {
+        "complaint_label": "Someshwara",
+        "kml_ward_no": 3,
+        "kml_ward_name": "Atturu",
+        "status": "provisional",
+        "evidence": [
+          "Complaint rows for Someshwara carry Yelahanka-cluster staff handles: SWM AEE Ward 1 to 4/AEE (1,312 rows in 2024) and Yelahanka AEE Electrical/AEE (832 rows in 2024).",
+          "2024 staff-profile overlap: Yelahanka old Satellite Town 0.71, Kempegowda Ward 0.70, Chowdeshwari Ward 0.57.",
+          "The complaint data contains old-scheme Yelahanka wards 1, 2 and 4 but has no label 'Atturu'; Someshwara is the only remaining Yelahanka-cluster complaint label."
+        ],
+        "not_officially_verified": true
+      },
+      {
+        "complaint_label": "Subedarapalya",
+        "kml_ward_no": 65,
+        "kml_ward_name": "Kadu Malleshwar Ward",
+        "status": "provisional",
+        "evidence": [
+          "Complaint rows for Subedarapalya carry West/Malleshwaram-cluster staff handles: Suresh/AEE (240), Rekka/AEE (75), Dr.Suchetha/MOH (42) in 2024.",
+          "2024 staff-profile overlap: Mathikere 0.84, Malleshwaram 0.84, Rajamahal 0.81, Gayathri Nagar 0.79, Aramane Nagar 0.79, Subramanya Nagar 0.74.",
+          "KML Ward 65 Kadu Malleshwar Ward is the only unmatched ward in that cluster; the complaint data has no 'Kadu Malleshwar' label."
+        ],
+        "not_officially_verified": true
+      }
+    ],
+    "excluded_complaint_labels": [
+      {
+        "complaint_label": "NON Ward",
+        "action": "exclude_from_ward_aggregation",
+        "reason": "No ward can be assigned; only 2 records in the 2025 file (E-Khata/Kaveri technical issues). Records are preserved in raw data and reported separately, never assigned to an arbitrary ward."
+      }
+    ],
+    "matching_rules": {
+      "normalization": "Unicode NFKC, non-breaking spaces to spaces, lowercase, '&' to ' and ', non-alphanumerics to single spaces, trim.",
+      "order": [
+        "1. exact normalized name match",
+        "2. provisional aliases from this configuration",
+        "3. greedy one-to-one spelling/transliteration matching by string similarity on the remaining names"
+      ],
+      "minimum_variant_similarity_used": 0.3076923076923077,
+      "notes": "All 198 regular complaint labels map one-to-one onto the 198 KML wards after these steps. The 81 spelling variants are listed with their similarity scores in data/processed/wards_crosswalk.csv for manual review."
+    },
+    "population_policy": {
+      "primary_path": "data/raw/population/83390055-d933-420f-82b7-608e139336c2.csv",
+      "provenance_status": "unverified_census_year",
+      "excluded_path": "data/raw/population/92ec504c-877e-44bf-a580-5ef8111d799f.csv",
+      "supplementary_path": "data/raw/population/3bfa8af5-49dc-479f-8ec2-c7dbde791eef.csv",
+      "alignment_summary": {
+        "primary_population_file": "data/raw/population/83390055-d933-420f-82b7-608e139336c2.csv",
+        "primary_provenance_status": "unverified_census_year",
+        "primary_columns": [
+          "Ward Num",
+          "Ward Name",
+          "Population",
+          "Male",
+          "Female",
+          "SC Population",
+          "SC male",
+          "SC Female",
+          "ST Population",
+          "ST Male",
+          "ST Female",
+          "Assembly constituency"
+        ],
+        "primary_ward_rows": 198,
+        "primary_name_exact_matches_at_same_ward_no": 196,
+        "primary_name_normalized_matches_at_same_ward_no": 197,
+        "primary_name_similarity_min": 0.9388,
+        "primary_name_not_exact_rows": [
+          {
+            "ward_no": 46,
+            "kml_ward_name": "Jayachamarajendra Nagar",
+            "pop_ward_name_raw": "Jayachamarajendra  Nagar",
+            "pop_name_similarity": 1.0
+          },
+          {
+            "ward_no": 119,
+            "kml_ward_name": "Dharmaraya Swamy Temple",
+            "pop_ward_name_raw": "Dharmaraya Swamy Temple wa",
+            "pop_name_similarity": 0.9387755102040817
+          }
+        ],
+        "primary_totals": {
+          "population_total": 8443675,
+          "male_total": 4391723,
+          "female_total": 4051952,
+          "sc_total": 960327,
+          "st_total": 154938,
+          "max_abs_sex_sum_check": 0,
+          "max_abs_sc_components_check": 0,
+          "max_abs_st_components_check": 0
+        },
+        "primary_sex_and_sc_st_checks_all_zero": true,
+        "primary_usable_as_ward_population": true,
+        "primary_census_2011_provenance_verified": false,
+        "excluded_population_file": "data/raw/population/92ec504c-877e-44bf-a580-5ef8111d799f.csv",
+        "excluded_population_rows": 198,
+        "excluded_population_name_exact_matches_at_same_ward_no": 9,
+        "excluded_population_similarity_median": 0.2963,
+        "excluded_population_used_for_joins": false,
+        "excluded_population_total_population": 8443675,
+        "supplementary_file": "data/raw/population/3bfa8af5-49dc-479f-8ec2-c7dbde791eef.csv",
+        "supplementary_columns": [
+          "Ward_No",
+          "Ward Name",
+          "Area (sq km)",
+          "Road length (kms)"
+        ],
+        "supplementary_total_row_raw": {
+          "Ward_No": "Total",
+          "Ward Name": "",
+          "Area (sq km)": "709.49",
+          "Road length (kms)": "13,483"
+        },
+        "supplementary_ward_rows": 198,
+        "supplementary_area_sum_wards_sqkm": 709.1,
+        "supplementary_road_length_sum_wards_km": 13478.0,
+        "supplementary_area_total_row_sqkm": 709.49,
+        "supplementary_road_length_total_row_km": 13483.0,
+        "gis_union_area_sqkm": 711.5943,
+        "gis_road_length_osm_km": 18528.28,
+        "supplementary_name_exact_matches": 147,
+        "supplementary_name_similarity_min": 0.7879,
+        "area_comparison_with_gis": {
+          "csv_ward_sum_sqkm": 709.1,
+          "gis_sum_sqkm": 711.5943,
+          "abs_total_diff_sqkm": -2.4943,
+          "median_abs_rel_diff_pct": 1.994,
+          "mean_abs_rel_diff_pct": 2.799,
+          "max_abs_rel_diff_pct": 18.188,
+          "pearson_correlation": 0.99839,
+          "spearman_correlation": 0.99878
+        },
+        "road_comparison_with_osm": {
+          "csv_ward_sum_km": 13478.0,
+          "osm_sum_km": 18528.28,
+          "csv_to_osm_ratio": 0.7274,
+          "median_abs_rel_diff_pct": 16.929,
+          "mean_abs_rel_diff_pct": 21.422,
+          "max_abs_rel_diff_pct": 78.48,
+          "pearson_correlation": 0.93659,
+          "spearman_correlation": 0.94091,
+          "note": "OSM road length includes all highway ways (residential, service, footways, paths etc.) within the study-area union; the supplementary CSV source/method/year is unknown."
+        },
+        "decision": "83390055 primary table is joined by ward number and used provisionally with provenance unverified. 92ec504c is not used for joins. 3bfa8af5 is retained as supplementary reference only: GIS area from the selected boundary and OSM road length are the primary spatial measures; the supplementary CSV is kept in ward_features.csv with a supp_ prefix and in the comparison file for transparency."
+      }
+    },
+    "osm": {
+      "source": "OpenStreetMap via Overpass API",
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "attribution": "© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+      "license": "Open Database License (ODbL) 1.0",
+      "user_agent": "CivicIntelligenceCapstone/1.0 (academic project; OSM data extraction)",
+      "query_bbox_south_west_north_east": [
+        12.834012,
+        77.460103,
+        13.143666,
+        77.784051
+      ],
+      "query_timeout_seconds": 600,
+      "groups": {
+        "roads": {
+          "query": "[out:json][timeout:600];way[\"highway\"](12.834012,77.460103,13.143666,77.784051);out geom;",
+          "retrieved_at_utc": "2026-12-31T13:50:15+00:00",
+          "overpass_timestamp_osm_base": "2026-12-31T13:47:53Z",
+          "element_count": 193333
+        },
+        "landuse": {
+          "query": "[out:json][timeout:600];(way[\"landuse\"](12.834012,77.460103,13.143666,77.784051);relation[\"landuse\"](12.834012,77.460103,13.143666,77.784051););out geom;",
+          "retrieved_at_utc": "2026-12-31T13:50:30+00:00",
+          "overpass_timestamp_osm_base": "2026-12-31T13:48:58Z",
+          "element_count": 20585
+        },
+        "amenity": {
+          "query": "[out:json][timeout:600];(node[\"amenity\"](12.834012,77.460103,13.143666,77.784051);way[\"amenity\"](12.834012,77.460103,13.143666,77.784051);relation[\"amenity\"](12.834012,77.460103,13.143666,77.784051););out geom;",
+          "retrieved_at_utc": "2026-12-31T13:50:38+00:00",
+          "overpass_timestamp_osm_base": "2026-12-31T13:48:58Z",
+          "element_count": 27652
+        },
+        "shop": {
+          "query": "[out:json][timeout:600];(node[\"shop\"](12.834012,77.460103,13.143666,77.784051);way[\"shop\"](12.834012,77.460103,13.143666,77.784051);relation[\"shop\"](12.834012,77.460103,13.143666,77.784051););out geom;",
+          "retrieved_at_utc": "2026-12-31T13:50:53+00:00",
+          "overpass_timestamp_osm_base": "2026-12-31T13:48:58Z",
+          "element_count": 11791
+        },
+        "leisure": {
+          "query": "[out:json][timeout:600];(node[\"leisure\"](12.834012,77.460103,13.143666,77.784051);way[\"leisure\"](12.834012,77.460103,13.143666,77.784051);relation[\"leisure\"](12.834012,77.460103,13.143666,77.784051););out geom;",
+          "retrieved_at_utc": "2026-12-31T13:51:01+00:00",
+          "overpass_timestamp_osm_base": "2026-12-31T13:48:58Z",
+          "element_count": 7733
+        },
+        "natural_water": {
+          "query": "[out:json][timeout:600];(node[\"natural\"](12.834012,77.460103,13.143666,77.784051);way[\"natural\"](12.834012,77.460103,13.143666,77.784051);relation[\"natural\"](12.834012,77.460103,13.143666,77.784051);way[\"waterway\"](12.834012,77.460103,13.143666,77.784051);relation[\"waterway\"](12.834012,77.460103,13.143666,77.784051);way[\"water\"](12.834012,77.460103,13.143666,77.784051);relation[\"water\"](12.834012,77.460103,13.143666,77.784051););out geom;",
+          "retrieved_at_utc": "2026-12-31T13:51:13+00:00",
+          "overpass_timestamp_osm_base": "2026-12-31T13:48:58Z",
+          "element_count": 18400
+        },
+        "transport": {
+          "query": "[out:json][timeout:600];(node[\"public_transport\"](12.834012,77.460103,13.143666,77.784051);way[\"public_transport\"](12.834012,77.460103,13.143666,77.784051);relation[\"public_transport\"](12.834012,77.460103,13.143666,77.784051);node[\"railway\"](12.834012,77.460103,13.143666,77.784051);way[\"railway\"](12.834012,77.460103,13.143666,77.784051);relation[\"railway\"](12.834012,77.460103,13.143666,77.784051);node[\"highway\"=\"bus_stop\"](12.834012,77.460103,13.143666,77.784051););out geom;",
+          "retrieved_at_utc": "2026-12-31T13:51:21+00:00",
+          "overpass_timestamp_osm_base": "2026-12-31T13:48:58Z",
+          "element_count": 10600
+        }
+      },
+      "retrieval_dates_utc": {
+        "roads": "2026-12-31T13:50:15+00:00",
+        "landuse": "2026-12-31T13:50:30+00:00",
+        "amenity": "2026-12-31T13:50:38+00:00",
+        "shop": "2026-12-31T13:50:53+00:00",
+        "leisure": "2026-12-31T13:51:01+00:00",
+        "natural_water": "2026-12-31T13:51:13+00:00",
+        "transport": "2026-12-31T13:51:21+00:00"
+      },
+      "retrieval_date_utc_range": [
+        "2026-12-31T13:50:15+00:00",
+        "2026-12-31T13:51:21+00:00"
+      ],
+      "building_footprints_included": false,
+      "building_footprints_exclusion_reason": "Overpass count returned 811,072 building ways in the bbox; a full geometry download was judged infeasible for this capstone pipeline.",
+      "processing_summary_highlights": {
+        "groups_processed": [
+          "roads",
+          "landuse",
+          "amenity",
+          "shop",
+          "leisure",
+          "natural_water",
+          "transport"
+        ],
+        "ward_count": 198,
+        "all_groups_present": true,
+        "total_osm_road_length_km": 18528.28,
+        "total_osm_landuse_area_km2": 288.512,
+        "total_osm_water_area_km2": 27.75,
+        "total_osm_waterway_length_km": 675.375,
+        "total_osm_amenity_count": 26012,
+        "total_osm_shop_count": 11499,
+        "total_osm_transport_count": 8299,
+        "total_osm_bus_stop_count": 4726,
+        "building_footprints_included": false,
+        "building_footprints_exclusion_note": "Overpass count returned 811,072 building ways in the bbox; a full geometry download was judged infeasible for this capstone pipeline.",
+        "attribution": "© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+        "osm_retrieval_dates_utc": {
+          "roads": "2026-12-31T13:50:15+00:00",
+          "landuse": "2026-12-31T13:50:30+00:00",
+          "amenity": "2026-12-31T13:50:38+00:00",
+          "shop": "2026-12-31T13:50:53+00:00",
+          "leisure": "2026-12-31T13:51:01+00:00",
+          "natural_water": "2026-12-31T13:51:13+00:00",
+          "transport": "2026-12-31T13:51:21+00:00"
+        },
+        "overpass_timestamps_osm_base": {
+          "roads": "2026-12-31T13:47:53Z",
+          "landuse": "2026-12-31T13:48:58Z",
+          "amenity": "2026-12-31T13:48:58Z",
+          "shop": "2026-12-31T13:48:58Z",
+          "leisure": "2026-12-31T13:48:58Z",
+          "natural_water": "2026-12-31T13:48:58Z",
+          "transport": "2026-12-31T13:48:58Z"
+        },
+        "processing_elapsed_seconds": 31.5
+      },
+      "raw_cache_files": [
+        {
+          "path": "data/raw/osm/osm_roads.json.gz",
+          "bytes": 17851777,
+          "sha256": "e1f8874a544afd7d2c1315f52c4e4dd30289f1bba2131718edc995d27be8e469",
+          "modified_utc": "2026-12-31T13:50:18+00:00",
+          "group": "roads",
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "query": "[out:json][timeout:600];way[\"highway\"](12.834012,77.460103,13.143666,77.784051);out geom;",
+          "retrieved_at_utc": "2026-12-31T13:50:15+00:00",
+          "overpass_timestamp_osm_base": "2026-12-31T13:47:53Z",
+          "overpass_copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+          "element_count": 193333,
+          "raw_json_bytes": 114875170,
+          "sha256_raw_json": "d397c97fccf6aaa330ea116f32c602040b60fbcf0a78bc3035d8b7ee4fdce7a5"
+        },
+        {
+          "path": "data/raw/osm/osm_landuse.json.gz",
+          "bytes": 3287531,
+          "sha256": "b1b87bf29be9ee66933e06434836394ee3b0ef625af486e690d7c26a41594df4",
+          "modified_utc": "2026-12-31T13:50:30+00:00",
+          "group": "landuse",
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "query": "[out:json][timeout:600];(way[\"landuse\"](12.834012,77.460103,13.143666,77.784051);relation[\"landuse\"](12.834012,77.460103,13.143666,77.784051););out geom;",
+          "retrieved_at_utc": "2026-12-31T13:50:30+00:00",
+          "overpass_timestamp_osm_base": "2026-12-31T13:48:58Z",
+          "overpass_copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+          "element_count": 20585,
+          "raw_json_bytes": 18855083,
+          "sha256_raw_json": "c8c1f0c585743a11d47b4724bcae42b6032710708a90e914c31543fe8723972a"
+        },
+        {
+          "path": "data/raw/osm/osm_amenity.json.gz",
+          "bytes": 1986515,
+          "sha256": "4e2dbd62862f8c776ae43c132d714917188af132de984e3f4c7b667c0c02bb9b",
+          "modified_utc": "2026-12-31T13:50:38+00:00",
+          "group": "amenity",
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "query": "[out:json][timeout:600];(node[\"amenity\"](12.834012,77.460103,13.143666,77.784051);way[\"amenity\"](12.834012,77.460103,13.143666,77.784051);relation[\"amenity\"](12.834012,77.460103,13.143666,77.784051););out geom;",
+          "retrieved_at_utc": "2026-12-31T13:50:38+00:00",
+          "overpass_timestamp_osm_base": "2026-12-31T13:48:58Z",
+          "overpass_copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+          "element_count": 27652,
+          "raw_json_bytes": 11322485,
+          "sha256_raw_json": "13927847dca7d86a16a6cefcc6c767036ec22b955d4a96191ecc25e7c0b7d1da"
+        },
+        {
+          "path": "data/raw/osm/osm_shop.json.gz",
+          "bytes": 539652,
+          "sha256": "494ac842e6891cf1a6745838179f8b722c8c3275483d842702dca57d4ce674c6",
+          "modified_utc": "2026-12-31T13:50:53+00:00",
+          "group": "shop",
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "query": "[out:json][timeout:600];(node[\"shop\"](12.834012,77.460103,13.143666,77.784051);way[\"shop\"](12.834012,77.460103,13.143666,77.784051);relation[\"shop\"](12.834012,77.460103,13.143666,77.784051););out geom;",
+          "retrieved_at_utc": "2026-12-31T13:50:53+00:00",
+          "overpass_timestamp_osm_base": "2026-12-31T13:48:58Z",
+          "overpass_copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+          "element_count": 11791,
+          "raw_json_bytes": 2987412,
+          "sha256_raw_json": "e254c047e9aaedac429347a171dbd1e4c24d8fc69b34a71c5cb9a638cd30b86f"
+        },
+        {
+          "path": "data/raw/osm/osm_leisure.json.gz",
+          "bytes": 1000493,
+          "sha256": "718e95af8ab8d84144c33badaae9443d57c6bb242c3eef02904e93335a9728ab",
+          "modified_utc": "2026-12-31T13:51:01+00:00",
+          "group": "leisure",
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "query": "[out:json][timeout:600];(node[\"leisure\"](12.834012,77.460103,13.143666,77.784051);way[\"leisure\"](12.834012,77.460103,13.143666,77.784051);relation[\"leisure\"](12.834012,77.460103,13.143666,77.784051););out geom;",
+          "retrieved_at_utc": "2026-12-31T13:51:01+00:00",
+          "overpass_timestamp_osm_base": "2026-12-31T13:48:58Z",
+          "overpass_copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+          "element_count": 7733,
+          "raw_json_bytes": 6030805,
+          "sha256_raw_json": "6757cf9597ea122be7074566557d506dc937dcc7763b4fc82bd85a0e8da2f6ed"
+        },
+        {
+          "path": "data/raw/osm/osm_natural_water.json.gz",
+          "bytes": 1926851,
+          "sha256": "0ae1111cf03eceb6e801828eab0a8b82774f32a63705088ff95ff09073816f08",
+          "modified_utc": "2026-12-31T13:51:13+00:00",
+          "group": "natural_water",
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "query": "[out:json][timeout:600];(node[\"natural\"](12.834012,77.460103,13.143666,77.784051);way[\"natural\"](12.834012,77.460103,13.143666,77.784051);relation[\"natural\"](12.834012,77.460103,13.143666,77.784051);way[\"waterway\"](12.834012,77.460103,13.143666,77.784051);relation[\"waterway\"](12.834012,77.460103,13.143666,77.784051);way[\"water\"](12.834012,77.460103,13.143666,77.784051);relation[\"water\"](12.834012,77.460103,13.143666,77.784051););out geom;",
+          "retrieved_at_utc": "2026-12-31T13:51:13+00:00",
+          "overpass_timestamp_osm_base": "2026-12-31T13:48:58Z",
+          "overpass_copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+          "element_count": 18400,
+          "raw_json_bytes": 11871747,
+          "sha256_raw_json": "fc1866e6975ef5ff97609653b63446d98acdfd10827cf0a715a3ad5d23dc497c"
+        },
+        {
+          "path": "data/raw/osm/osm_transport.json.gz",
+          "bytes": 869544,
+          "sha256": "c3b2461112e7fd76afc121352834458eee309a6fc675dc2d030ae1a7ef923b3f",
+          "modified_utc": "2026-12-31T13:51:21+00:00",
+          "group": "transport",
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "query": "[out:json][timeout:600];(node[\"public_transport\"](12.834012,77.460103,13.143666,77.784051);way[\"public_transport\"](12.834012,77.460103,13.143666,77.784051);relation[\"public_transport\"](12.834012,77.460103,13.143666,77.784051);node[\"railway\"](12.834012,77.460103,13.143666,77.784051);way[\"railway\"](12.834012,77.460103,13.143666,77.784051);relation[\"railway\"](12.834012,77.460103,13.143666,77.784051);node[\"highway\"=\"bus_stop\"](12.834012,77.460103,13.143666,77.784051););out geom;",
+          "retrieved_at_utc": "2026-12-31T13:51:21+00:00",
+          "overpass_timestamp_osm_base": "2026-12-31T13:48:58Z",
+          "overpass_copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+          "element_count": 10600,
+          "raw_json_bytes": 6839059,
+          "sha256_raw_json": "908dce5fc6a1fb3448240f7fa576097b33060ecb09fdedfa9ee060bc8daf1ab9"
+        }
+      ]
+    },
+    "weather": {
+      "source": "Open-Meteo Historical Weather API",
+      "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+      "attribution": "Weather data from Open-Meteo (https://open-meteo.com/); underlying reanalysis: ERA5-Land and ERA5 (Copernicus Climate Change Service / ECMWF).",
+      "user_agent": "CivicIntelligenceCapstone/1.0 (academic project; weather download)",
+      "requested_start_date": "2020-02-08",
+      "requested_end_date": "2025-06-19",
+      "timezone": "Asia/Kolkata",
+      "units": {
+        "temperature": "degC",
+        "precipitation": "mm",
+        "precipitation_hours": "h",
+        "wind_speed": "km/h",
+        "relative_humidity": "%"
+      },
+      "representative_point_lonlat": [
+        77.62261029,
+        12.98829098
+      ],
+      "representative_point_method": "representative_point() of the union of the 198 selected ward polygons in EPSG:32643, converted to EPSG:4326",
+      "era5_land_hourly_variables": [
+        "temperature_2m",
+        "relative_humidity_2m"
+      ],
+      "era5_daily_fallback_variables": [
+        "precipitation_sum",
+        "rain_sum",
+        "precipitation_hours",
+        "wind_speed_10m_max"
+      ],
+      "era5_land_daily_fallback_note": "Open-Meteo's ERA5-Land archive endpoint returned null precipitation_sum, rain_sum, wind_speed_10m_max, and hourly precipitation/rain/wind_speed_10m for all test dates (2020-02-08, 2024-06, 2025-05). ERA5-Land was used for temperature and relative humidity; ERA5 was used only for precipitation and wind variables. No missing values were replaced with zero.",
+      "spatial_resolution_note": "ERA5-Land native grid is about 0.1 degree (~9-11 km); ERA5 is about 0.25 degree (~28 km). Open-Meteo snaps the requested point to the nearest grid cell; response_latitude/longitude are recorded. This is ONE representative weather series for the whole study area, not ward-specific weather.",
+      "chunking": "Six calendar-year chunks (2020-02-08..2020-12-31, 2021..2024, 2025-01-01..2025-06-19) for each dataset.",
+      "processing_summary": {
+        "date_min": "2020-02-08",
+        "date_max": "2025-06-19",
+        "expected_days": 1959,
+        "actual_days": 1959,
+        "duplicate_dates": 0,
+        "missing_dates": [],
+        "rows_with_any_missing_weather": 0,
+        "variable_summary": {
+          "temperature_2m_mean_c": {
+            "non_null": 1959,
+            "missing": 0,
+            "min": 16.575,
+            "mean": 23.102,
+            "max": 30.954
+          },
+          "temperature_2m_max_c": {
+            "non_null": 1959,
+            "missing": 0,
+            "min": 17.6,
+            "mean": 28.154,
+            "max": 37.9
+          },
+          "temperature_2m_min_c": {
+            "non_null": 1959,
+            "missing": 0,
+            "min": 9.8,
+            "mean": 18.894,
+            "max": 25.0
+          },
+          "relative_humidity_2m_mean_pct": {
+            "non_null": 1959,
+            "missing": 0,
+            "min": 26.792,
+            "mean": 70.588,
+            "max": 97.667
+          },
+          "precipitation_sum_mm": {
+            "non_null": 1959,
+            "missing": 0,
+            "min": 0.0,
+            "mean": 2.975,
+            "max": 57.5
+          },
+          "rain_sum_mm": {
+            "non_null": 1959,
+            "missing": 0,
+            "min": 0.0,
+            "mean": 2.975,
+            "max": 57.5
+          },
+          "precipitation_hours": {
+            "non_null": 1959,
+            "missing": 0,
+            "min": 0.0,
+            "mean": 4.824,
+            "max": 24.0
+          },
+          "wind_speed_10m_max_kmh": {
+            "non_null": 1959,
+            "missing": 0,
+            "min": 5.0,
+            "mean": 15.412,
+            "max": 36.9
+          }
+        },
+        "representative_point_lonlat": [
+          77.62261029,
+          12.98829098
+        ],
+        "spatial_resolution_note": "ERA5-Land native grid is about 0.1 degree (~9-11 km); ERA5 is about 0.25 degree (~28 km). Open-Meteo snaps the requested point to the nearest grid cell; response_latitude/longitude are recorded. This is ONE representative weather series for the whole study area, not ward-specific weather.",
+        "source": "Open-Meteo Historical Weather API",
+        "attribution": "Weather data from Open-Meteo (https://open-meteo.com/); underlying reanalysis: ERA5-Land and ERA5 (Copernicus Climate Change Service / ECMWF).",
+        "timezone": "Asia/Kolkata",
+        "requested_start_date": "2020-02-08",
+        "requested_end_date": "2025-06-19",
+        "weather_models": {
+          "temperature_relative_humidity": "ERA5-Land hourly, locally aggregated to daily",
+          "precipitation_wind": "ERA5 daily fallback (ERA5-Land variables returned null in Open-Meteo at audit time)"
+        },
+        "no_zero_fill_policy": "Missing weather values remain blank/NaN; zeros are never substituted."
+      },
+      "raw_cache_files": [
+        {
+          "path": "data/raw/weather/era5_land_hourly__2020-02-08_2020-12-31.json.gz",
+          "bytes": 35728,
+          "sha256": "c5da286e8ac112cff38b178573e4c16fdaaf04e25bd267dcbd1cce5a520c0ff2",
+          "modified_utc": "2026-12-31T13:52:23+00:00",
+          "chunk_id": "era5_land_hourly__2020-02-08_2020-12-31",
+          "dataset": "era5_land_hourly",
+          "model": "era5_land",
+          "variables": [
+            "temperature_2m",
+            "relative_humidity_2m"
+          ],
+          "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+          "request_params": {
+            "latitude": 12.988291,
+            "longitude": 77.62261,
+            "start_date": "2020-02-08",
+            "end_date": "2020-12-31",
+            "timezone": "Asia/Kolkata",
+            "temperature_unit": "celsius",
+            "precipitation_unit": "mm",
+            "wind_speed_unit": "kmh",
+            "hourly": "temperature_2m,relative_humidity_2m",
+            "models": "era5_land"
+          },
+          "retrieved_at_utc": "2026-12-31T13:52:23+00:00",
+          "response_latitude": 13.0,
+          "response_longitude": 77.600006,
+          "response_elevation_m": 901.0,
+          "n_time_steps": 7872,
+          "null_counts": {
+            "temperature_2m": 0,
+            "relative_humidity_2m": 0
+          },
+          "raw_json_bytes": 212881,
+          "sha256_raw_json": "22b0a007114c50422ed444602b49c6906394f310cc5c36ee640a91ea681c1bec"
+        },
+        {
+          "path": "data/raw/weather/era5_land_hourly__2021-01-01_2021-12-31.json.gz",
+          "bytes": 39473,
+          "sha256": "ae6f8d1d03ed45c7a72f252675ffc7b3dfd1456f74118bace0aaaa90c3e4e896",
+          "modified_utc": "2026-12-31T13:52:28+00:00",
+          "chunk_id": "era5_land_hourly__2021-01-01_2021-12-31",
+          "dataset": "era5_land_hourly",
+          "model": "era5_land",
+          "variables": [
+            "temperature_2m",
+            "relative_humidity_2m"
+          ],
+          "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+          "request_params": {
+            "latitude": 12.988291,
+            "longitude": 77.62261,
+            "start_date": "2021-01-01",
+            "end_date": "2021-12-31",
+            "timezone": "Asia/Kolkata",
+            "temperature_unit": "celsius",
+            "precipitation_unit": "mm",
+            "wind_speed_unit": "kmh",
+            "hourly": "temperature_2m,relative_humidity_2m",
+            "models": "era5_land"
+          },
+          "retrieved_at_utc": "2026-12-31T13:52:28+00:00",
+          "response_latitude": 13.0,
+          "response_longitude": 77.600006,
+          "response_elevation_m": 901.0,
+          "n_time_steps": 8760,
+          "null_counts": {
+            "temperature_2m": 0,
+            "relative_humidity_2m": 0
+          },
+          "raw_json_bytes": 236864,
+          "sha256_raw_json": "408ff783fb6b8bbee78422ef582be6e5fb5fae9b4b846d15867943c30d1b6abb"
+        },
+        {
+          "path": "data/raw/weather/era5_land_hourly__2022-01-01_2022-12-31.json.gz",
+          "bytes": 39486,
+          "sha256": "5efc1122767afbe2dd114cc989075d49057888e73b7327b48d3a80bd7620c22b",
+          "modified_utc": "2026-12-31T13:52:34+00:00",
+          "chunk_id": "era5_land_hourly__2022-01-01_2022-12-31",
+          "dataset": "era5_land_hourly",
+          "model": "era5_land",
+          "variables": [
+            "temperature_2m",
+            "relative_humidity_2m"
+          ],
+          "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+          "request_params": {
+            "latitude": 12.988291,
+            "longitude": 77.62261,
+            "start_date": "2022-01-01",
+            "end_date": "2022-12-31",
+            "timezone": "Asia/Kolkata",
+            "temperature_unit": "celsius",
+            "precipitation_unit": "mm",
+            "wind_speed_unit": "kmh",
+            "hourly": "temperature_2m,relative_humidity_2m",
+            "models": "era5_land"
+          },
+          "retrieved_at_utc": "2026-12-31T13:52:34+00:00",
+          "response_latitude": 13.0,
+          "response_longitude": 77.600006,
+          "response_elevation_m": 901.0,
+          "n_time_steps": 8760,
+          "null_counts": {
+            "temperature_2m": 0,
+            "relative_humidity_2m": 0
+          },
+          "raw_json_bytes": 236865,
+          "sha256_raw_json": "3d75e939af8b6f11564680fb294020fdb9656714f60bebe53ca487cc497cc64c"
+        },
+        {
+          "path": "data/raw/weather/era5_land_hourly__2023-01-01_2023-12-31.json.gz",
+          "bytes": 39919,
+          "sha256": "9313f3247df2649e7ac05ca884239dae6c6faf0cdd65be8ad0bacf441cbc490a",
+          "modified_utc": "2026-12-31T13:52:39+00:00",
+          "chunk_id": "era5_land_hourly__2023-01-01_2023-12-31",
+          "dataset": "era5_land_hourly",
+          "model": "era5_land",
+          "variables": [
+            "temperature_2m",
+            "relative_humidity_2m"
+          ],
+          "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+          "request_params": {
+            "latitude": 12.988291,
+            "longitude": 77.62261,
+            "start_date": "2023-01-01",
+            "end_date": "2023-12-31",
+            "timezone": "Asia/Kolkata",
+            "temperature_unit": "celsius",
+            "precipitation_unit": "mm",
+            "wind_speed_unit": "kmh",
+            "hourly": "temperature_2m,relative_humidity_2m",
+            "models": "era5_land"
+          },
+          "retrieved_at_utc": "2026-12-31T13:52:39+00:00",
+          "response_latitude": 13.0,
+          "response_longitude": 77.600006,
+          "response_elevation_m": 901.0,
+          "n_time_steps": 8760,
+          "null_counts": {
+            "temperature_2m": 0,
+            "relative_humidity_2m": 0
+          },
+          "raw_json_bytes": 236850,
+          "sha256_raw_json": "129b6c430938fecb814b67b4eec0d85a48a4a2490151be33be09a70d63f90fb6"
+        },
+        {
+          "path": "data/raw/weather/era5_land_hourly__2024-01-01_2024-12-31.json.gz",
+          "bytes": 39580,
+          "sha256": "82423c2ecd6b1c4819f7e7205d94eedf2522efdf28c8cb8f42a454c892b44dfb",
+          "modified_utc": "2026-12-31T13:52:45+00:00",
+          "chunk_id": "era5_land_hourly__2024-01-01_2024-12-31",
+          "dataset": "era5_land_hourly",
+          "model": "era5_land",
+          "variables": [
+            "temperature_2m",
+            "relative_humidity_2m"
+          ],
+          "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+          "request_params": {
+            "latitude": 12.988291,
+            "longitude": 77.62261,
+            "start_date": "2024-01-01",
+            "end_date": "2024-12-31",
+            "timezone": "Asia/Kolkata",
+            "temperature_unit": "celsius",
+            "precipitation_unit": "mm",
+            "wind_speed_unit": "kmh",
+            "hourly": "temperature_2m,relative_humidity_2m",
+            "models": "era5_land"
+          },
+          "retrieved_at_utc": "2026-12-31T13:52:45+00:00",
+          "response_latitude": 13.0,
+          "response_longitude": 77.600006,
+          "response_elevation_m": 901.0,
+          "n_time_steps": 8784,
+          "null_counts": {
+            "temperature_2m": 0,
+            "relative_humidity_2m": 0
+          },
+          "raw_json_bytes": 237513,
+          "sha256_raw_json": "55365653a57bb22ad69812341506368691e9e7939b1ae5ad8e4d81786e6d3625"
+        },
+        {
+          "path": "data/raw/weather/era5_land_hourly__2025-01-01_2025-06-19.json.gz",
+          "bytes": 20554,
+          "sha256": "4250d43470bea13b7c195c8420bdc2dd61a3864c12b541d81bb09bb04c74342e",
+          "modified_utc": "2026-12-31T13:52:52+00:00",
+          "chunk_id": "era5_land_hourly__2025-01-01_2025-06-19",
+          "dataset": "era5_land_hourly",
+          "model": "era5_land",
+          "variables": [
+            "temperature_2m",
+            "relative_humidity_2m"
+          ],
+          "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+          "request_params": {
+            "latitude": 12.988291,
+            "longitude": 77.62261,
+            "start_date": "2025-01-01",
+            "end_date": "2025-06-19",
+            "timezone": "Asia/Kolkata",
+            "temperature_unit": "celsius",
+            "precipitation_unit": "mm",
+            "wind_speed_unit": "kmh",
+            "hourly": "temperature_2m,relative_humidity_2m",
+            "models": "era5_land"
+          },
+          "retrieved_at_utc": "2026-12-31T13:52:52+00:00",
+          "response_latitude": 13.0,
+          "response_longitude": 77.600006,
+          "response_elevation_m": 901.0,
+          "n_time_steps": 4080,
+          "null_counts": {
+            "temperature_2m": 0,
+            "relative_humidity_2m": 0
+          },
+          "raw_json_bytes": 110500,
+          "sha256_raw_json": "282c1af399e1cdff72a6a902c18df2747ab89db512276470fb8066b4b963cda4"
+        },
+        {
+          "path": "data/raw/weather/era5_daily__2020-02-08_2020-12-31.json.gz",
+          "bytes": 2311,
+          "sha256": "a5e98662e8f5f6d226449774ee7b35dae19af741dc3e5f80da44d2c307058707",
+          "modified_utc": "2026-12-31T13:52:25+00:00",
+          "chunk_id": "era5_daily__2020-02-08_2020-12-31",
+          "dataset": "era5_daily",
+          "model": "era5",
+          "variables": [
+            "precipitation_sum",
+            "rain_sum",
+            "precipitation_hours",
+            "wind_speed_10m_max"
+          ],
+          "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+          "request_params": {
+            "latitude": 12.988291,
+            "longitude": 77.62261,
+            "start_date": "2020-02-08",
+            "end_date": "2020-12-31",
+            "timezone": "Asia/Kolkata",
+            "temperature_unit": "celsius",
+            "precipitation_unit": "mm",
+            "wind_speed_unit": "kmh",
+            "daily": "precipitation_sum,rain_sum,precipitation_hours,wind_speed_10m_max",
+            "models": "era5"
+          },
+          "retrieved_at_utc": "2026-12-31T13:52:25+00:00",
+          "response_latitude": 13.0,
+          "response_longitude": 77.5,
+          "response_elevation_m": 901.0,
+          "n_time_steps": 328,
+          "null_counts": {
+            "precipitation_sum": 0,
+            "rain_sum": 0,
+            "precipitation_hours": 0,
+            "wind_speed_10m_max": 0
+          },
+          "raw_json_bytes": 10998,
+          "sha256_raw_json": "aa07f97c89feac4b9adc1d70ae6b37cd97a4b15673ccf18979cd026e39e1fe56"
+        },
+        {
+          "path": "data/raw/weather/era5_daily__2021-01-01_2021-12-31.json.gz",
+          "bytes": 2522,
+          "sha256": "dce4e5dbd05fb88bb9b75d92e1949d949e650f53f2b9efb94662d140d93f026c",
+          "modified_utc": "2026-12-31T13:52:31+00:00",
+          "chunk_id": "era5_daily__2021-01-01_2021-12-31",
+          "dataset": "era5_daily",
+          "model": "era5",
+          "variables": [
+            "precipitation_sum",
+            "rain_sum",
+            "precipitation_hours",
+            "wind_speed_10m_max"
+          ],
+          "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+          "request_params": {
+            "latitude": 12.988291,
+            "longitude": 77.62261,
+            "start_date": "2021-01-01",
+            "end_date": "2021-12-31",
+            "timezone": "Asia/Kolkata",
+            "temperature_unit": "celsius",
+            "precipitation_unit": "mm",
+            "wind_speed_unit": "kmh",
+            "daily": "precipitation_sum,rain_sum,precipitation_hours,wind_speed_10m_max",
+            "models": "era5"
+          },
+          "retrieved_at_utc": "2026-12-31T13:52:31+00:00",
+          "response_latitude": 13.0,
+          "response_longitude": 77.5,
+          "response_elevation_m": 901.0,
+          "n_time_steps": 365,
+          "null_counts": {
+            "precipitation_sum": 0,
+            "rain_sum": 0,
+            "precipitation_hours": 0,
+            "wind_speed_10m_max": 0
+          },
+          "raw_json_bytes": 12207,
+          "sha256_raw_json": "5fa2e2d226049c71b9dacfc70c30521ba6d13675257e17e900f2c7f96ec6dae9"
+        },
+        {
+          "path": "data/raw/weather/era5_daily__2022-01-01_2022-12-31.json.gz",
+          "bytes": 2503,
+          "sha256": "48c0d1c46c06916db089a399c7c5c8bd271c1ef55e5baff077b361214f5d30c3",
+          "modified_utc": "2026-12-31T13:52:36+00:00",
+          "chunk_id": "era5_daily__2022-01-01_2022-12-31",
+          "dataset": "era5_daily",
+          "model": "era5",
+          "variables": [
+            "precipitation_sum",
+            "rain_sum",
+            "precipitation_hours",
+            "wind_speed_10m_max"
+          ],
+          "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+          "request_params": {
+            "latitude": 12.988291,
+            "longitude": 77.62261,
+            "start_date": "2022-01-01",
+            "end_date": "2022-12-31",
+            "timezone": "Asia/Kolkata",
+            "temperature_unit": "celsius",
+            "precipitation_unit": "mm",
+            "wind_speed_unit": "kmh",
+            "daily": "precipitation_sum,rain_sum,precipitation_hours,wind_speed_10m_max",
+            "models": "era5"
+          },
+          "retrieved_at_utc": "2026-12-31T13:52:36+00:00",
+          "response_latitude": 13.0,
+          "response_longitude": 77.5,
+          "response_elevation_m": 901.0,
+          "n_time_steps": 365,
+          "null_counts": {
+            "precipitation_sum": 0,
+            "rain_sum": 0,
+            "precipitation_hours": 0,
+            "wind_speed_10m_max": 0
+          },
+          "raw_json_bytes": 12219,
+          "sha256_raw_json": "c5c6bff4ecfe615ffe900077e28e522a5d83bc7213168f76f4603cf63f1e60e2"
+        },
+        {
+          "path": "data/raw/weather/era5_daily__2023-01-01_2023-12-31.json.gz",
+          "bytes": 2446,
+          "sha256": "e4ecad522333d0b515eb78ec17a069a5dd90b1dac1d6bf2f6829b26ac61df52d",
+          "modified_utc": "2026-12-31T13:52:42+00:00",
+          "chunk_id": "era5_daily__2023-01-01_2023-12-31",
+          "dataset": "era5_daily",
+          "model": "era5",
+          "variables": [
+            "precipitation_sum",
+            "rain_sum",
+            "precipitation_hours",
+            "wind_speed_10m_max"
+          ],
+          "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+          "request_params": {
+            "latitude": 12.988291,
+            "longitude": 77.62261,
+            "start_date": "2023-01-01",
+            "end_date": "2023-12-31",
+            "timezone": "Asia/Kolkata",
+            "temperature_unit": "celsius",
+            "precipitation_unit": "mm",
+            "wind_speed_unit": "kmh",
+            "daily": "precipitation_sum,rain_sum,precipitation_hours,wind_speed_10m_max",
+            "models": "era5"
+          },
+          "retrieved_at_utc": "2026-12-31T13:52:42+00:00",
+          "response_latitude": 13.0,
+          "response_longitude": 77.5,
+          "response_elevation_m": 901.0,
+          "n_time_steps": 365,
+          "null_counts": {
+            "precipitation_sum": 0,
+            "rain_sum": 0,
+            "precipitation_hours": 0,
+            "wind_speed_10m_max": 0
+          },
+          "raw_json_bytes": 12153,
+          "sha256_raw_json": "666839ea7b4ef47a61b129e53c3aaa90fcf8aea36c8ec1c25911def5da5f7822"
+        },
+        {
+          "path": "data/raw/weather/era5_daily__2024-01-01_2024-12-31.json.gz",
+          "bytes": 2505,
+          "sha256": "2d0867092a5b1bf5fe561a700241d99c89b5381dc8d08960321ac2084d13204a",
+          "modified_utc": "2026-12-31T13:52:48+00:00",
+          "chunk_id": "era5_daily__2024-01-01_2024-12-31",
+          "dataset": "era5_daily",
+          "model": "era5",
+          "variables": [
+            "precipitation_sum",
+            "rain_sum",
+            "precipitation_hours",
+            "wind_speed_10m_max"
+          ],
+          "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+          "request_params": {
+            "latitude": 12.988291,
+            "longitude": 77.62261,
+            "start_date": "2024-01-01",
+            "end_date": "2024-12-31",
+            "timezone": "Asia/Kolkata",
+            "temperature_unit": "celsius",
+            "precipitation_unit": "mm",
+            "wind_speed_unit": "kmh",
+            "daily": "precipitation_sum,rain_sum,precipitation_hours,wind_speed_10m_max",
+            "models": "era5"
+          },
+          "retrieved_at_utc": "2026-12-31T13:52:48+00:00",
+          "response_latitude": 13.0,
+          "response_longitude": 77.5,
+          "response_elevation_m": 901.0,
+          "n_time_steps": 366,
+          "null_counts": {
+            "precipitation_sum": 0,
+            "rain_sum": 0,
+            "precipitation_hours": 0,
+            "wind_speed_10m_max": 0
+          },
+          "raw_json_bytes": 12251,
+          "sha256_raw_json": "bb1ab0f58db8928a98094eee74b003f6334767d46ee2f16595a611c22b6185a6"
+        },
+        {
+          "path": "data/raw/weather/era5_daily__2025-01-01_2025-06-19.json.gz",
+          "bytes": 1256,
+          "sha256": "7e636e76f8996feb11d8a1075be83589d5dc5b4c7c7c99d0687a60777601ff88",
+          "modified_utc": "2026-12-31T13:52:55+00:00",
+          "chunk_id": "era5_daily__2025-01-01_2025-06-19",
+          "dataset": "era5_daily",
+          "model": "era5",
+          "variables": [
+            "precipitation_sum",
+            "rain_sum",
+            "precipitation_hours",
+            "wind_speed_10m_max"
+          ],
+          "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+          "request_params": {
+            "latitude": 12.988291,
+            "longitude": 77.62261,
+            "start_date": "2025-01-01",
+            "end_date": "2025-06-19",
+            "timezone": "Asia/Kolkata",
+            "temperature_unit": "celsius",
+            "precipitation_unit": "mm",
+            "wind_speed_unit": "kmh",
+            "daily": "precipitation_sum,rain_sum,precipitation_hours,wind_speed_10m_max",
+            "models": "era5"
+          },
+          "retrieved_at_utc": "2026-12-31T13:52:55+00:00",
+          "response_latitude": 13.0,
+          "response_longitude": 77.5,
+          "response_elevation_m": 901.0,
+          "n_time_steps": 170,
+          "null_counts": {
+            "precipitation_sum": 0,
+            "rain_sum": 0,
+            "precipitation_hours": 0,
+            "wind_speed_10m_max": 0
+          },
+          "raw_json_bytes": 5873,
+          "sha256_raw_json": "3a09cb4cd988ddd96c70585321af83ad23a3fb8a81767bd3235b1e4b386b03f3"
+        }
+      ]
+    },
+    "alias_sensitivity": {
+      "scenario_definition": {
+        "alias_applied": "Provisional aliases Someshwara->Atturu (ward 3) and Subedarapalya->Kadu Malleshwar Ward (ward 65) applied; NON Ward excluded.",
+        "alias_withheld": "Only exact-normalized and spelling-variant mappings used; the two provisional alias labels remain unassigned; NON Ward excluded in both scenarios."
+      },
+      "total_complaints_in_raw_files": 766648,
+      "alias_applied": {
+        "total_assigned": 766646,
+        "unassigned_including_non_ward": 2,
+        "wards_with_zero_complaints": 0,
+        "wards_with_positive_complaints": 198,
+        "mean": 3871.949,
+        "median": 2648.5,
+        "std": 3487.982,
+        "min": 464.0,
+        "max": 18323.0,
+        "coefficient_of_variation": 0.90083,
+        "top_10_ward_share": 0.19285
+      },
+      "alias_withheld": {
+        "total_assigned": 753232,
+        "unassigned_including_non_ward": 13416,
+        "wards_with_zero_complaints": 2,
+        "wards_with_positive_complaints": 196,
+        "mean": 3804.202,
+        "median": 2594.0,
+        "std": 3465.645,
+        "min": 0.0,
+        "max": 18323.0,
+        "coefficient_of_variation": 0.911,
+        "top_10_ward_share": 0.19569
+      },
+      "effect_difference_alias_minus_withheld": {
+        "assigned_rows": 13414,
+        "mean": 67.747,
+        "median": 54.5,
+        "std": 22.337,
+        "wards_with_zero_complaints": 2,
+        "top_10_ward_share": -0.00284
+      },
+      "rank_spearman_correlation_between_scenarios": 0.968448,
+      "wards_changing_rank": 189,
+      "geographic_features_effect": "Geographic feature values are computed from the fixed 198-ward boundary and are identical in both scenarios; only the complaint linkage for wards 3 and 65 changes. See alias_sensitivity_wards.csv for their feature values.",
+      "complaint_rate_per_1000_pop_spearman_with_pop_density": {
+        "alias_applied": -0.671709,
+        "alias_withheld": -0.645563
+      },
+      "top_10_ward_share_by_scenario": {
+        "alias_applied": 0.19285,
+        "alias_withheld": 0.19569
+      },
+      "correlations": [
+        {
+          "feature": "pop_total",
+          "spearman_corr_alias_applied": 0.498221,
+          "spearman_corr_alias_withheld": 0.476482,
+          "difference_alias_minus_withheld": 0.021738
+        },
+        {
+          "feature": "pop_density_per_sqkm",
+          "spearman_corr_alias_applied": -0.666264,
+          "spearman_corr_alias_withheld": -0.639921,
+          "difference_alias_minus_withheld": -0.026344
+        },
+        {
+          "feature": "area_sqkm_gis",
+          "spearman_corr_alias_applied": 0.729542,
+          "spearman_corr_alias_withheld": 0.702211,
+          "difference_alias_minus_withheld": 0.027331
+        },
+        {
+          "feature": "osm_road_density_km_per_sqkm",
+          "spearman_corr_alias_applied": -0.356347,
+          "spearman_corr_alias_withheld": -0.338521,
+          "difference_alias_minus_withheld": -0.017826
+        },
+        {
+          "feature": "osm_road_major_density_km_per_sqkm",
+          "spearman_corr_alias_applied": -0.137325,
+          "spearman_corr_alias_withheld": -0.134804,
+          "difference_alias_minus_withheld": -0.002521
+        },
+        {
+          "feature": "osm_amenity_density_per_sqkm",
+          "spearman_corr_alias_applied": -0.025412,
+          "spearman_corr_alias_withheld": -0.026355,
+          "difference_alias_minus_withheld": 0.000943
+        },
+        {
+          "feature": "osm_shop_density_per_sqkm",
+          "spearman_corr_alias_applied": 0.082945,
+          "spearman_corr_alias_withheld": 0.073845,
+          "difference_alias_minus_withheld": 0.0091
+        },
+        {
+          "feature": "osm_landuse_fraction",
+          "spearman_corr_alias_applied": 0.102137,
+          "spearman_corr_alias_withheld": 0.09199,
+          "difference_alias_minus_withheld": 0.010148
+        },
+        {
+          "feature": "osm_water_fraction",
+          "spearman_corr_alias_applied": 0.398695,
+          "spearman_corr_alias_withheld": 0.379527,
+          "difference_alias_minus_withheld": 0.019168
+        }
+      ]
+    },
+    "panel": {
+      "rows": 387882,
+      "wards": 198,
+      "dates": 1959,
+      "date_min": "2020-02-08",
+      "date_max": "2025-06-19",
+      "complaint_count_alias_applied_sum": 766646,
+      "complaint_count_alias_withheld_sum": 753232,
+      "weather_note": "All ward-day rows carry the same daily representative weather series for that date. It is NOT ward-specific weather.",
+      "weather_columns": [
+        "temperature_2m_mean_c",
+        "temperature_2m_max_c",
+        "temperature_2m_min_c",
+        "relative_humidity_2m_mean_pct",
+        "precipitation_sum_mm",
+        "rain_sum_mm",
+        "precipitation_hours",
+        "wind_speed_10m_max_kmh"
+      ],
+      "columns": [
+        "date",
+        "ward_no",
+        "complaint_count_alias_applied",
+        "complaint_count_alias_withheld",
+        "temperature_2m_mean_c",
+        "temperature_2m_max_c",
+        "temperature_2m_min_c",
+        "relative_humidity_2m_mean_pct",
+        "precipitation_sum_mm",
+        "rain_sum_mm",
+        "precipitation_hours",
+        "wind_speed_10m_max_kmh",
+        "area_sqkm_gis",
+        "pop_total",
+        "pop_density_per_sqkm",
+        "osm_road_density_km_per_sqkm",
+        "osm_road_major_density_km_per_sqkm",
+        "osm_amenity_density_per_sqkm",
+        "osm_shop_density_per_sqkm",
+        "osm_landuse_fraction",
+        "osm_water_fraction",
+        "alias_applied",
+        "provisional_alias"
+      ],
+      "zero_complaint_ward_days": 136844
+    }
+  },
+  "osm_attribution": "© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "open_meteo_settings": {
+    "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+    "requested_start_date": "2020-02-08",
+    "requested_end_date": "2025-06-19",
+    "timezone": "Asia/Kolkata",
+    "units": {
+      "temperature": "degC",
+      "precipitation": "mm",
+      "precipitation_hours": "h",
+      "wind_speed": "km/h",
+      "relative_humidity": "%"
+    },
+    "representative_point_lonlat": [
+      77.62261029,
+      12.98829098
+    ],
+    "models": {
+      "temperature_and_humidity_hourly": "era5_land",
+      "precipitation_and_wind_daily_fallback": "era5"
+    },
+    "chunk_count": 12
+  },
+  "generated_outputs": [
+    {
+      "path": "data/processed/alias_sensitivity_by_year.csv",
+      "bytes": 870,
+      "sha256": "fe1b8c7f9cac97118e982d297a46dee3ef39e68d017a62abe2427baad49633aa",
+      "modified_utc": "2026-12-31T13:58:09+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/alias_sensitivity_correlations.csv",
+      "bytes": 552,
+      "sha256": "cb29b3f414dd83d857de263b26ed9b5e8f7bec7324ff14dd44b128e30eabe637",
+      "modified_utc": "2026-12-31T13:58:09+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/alias_sensitivity_summary.json",
+      "bytes": 3731,
+      "sha256": "2c408dfc6dea6adfdefab7872426578098e7186fc2fc849ff4fcd1f4785de1fc",
+      "modified_utc": "2026-12-31T13:58:09+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/alias_sensitivity_wards.csv",
+      "bytes": 817,
+      "sha256": "4b2062e8b258d933c29f46451a8c055011d80f95390964ec4614f26bc75392d1",
+      "modified_utc": "2026-12-31T13:58:09+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/boundary_preparation_summary.json",
+      "bytes": 987,
+      "sha256": "99434de8359d6e805cdb2b62c1f6aabf827e5ef0e80e3ba10836853bc9300e93",
+      "modified_utc": "2026-12-31T13:49:28+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/complaint_daily_ward_counts.csv.gz",
+      "bytes": 738152,
+      "sha256": "995f44c259e74b64b2166a4b4b18d0fe9e5ec331135a313c994e643143004721",
+      "modified_utc": "2026-12-31T13:53:14+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/complaint_processing_summary.json",
+      "bytes": 2477,
+      "sha256": "fe7ca9aca732e34feb92f7847cd9c14845819618a239b857ddb36de1b4050425",
+      "modified_utc": "2026-12-31T13:53:14+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/complaint_ward_label_counts.csv",
+      "bytes": 16915,
+      "sha256": "fe40e48d1b5f68e0ce8eeb07c53a04f2ca6e56ec4328c41850ac9a05bf8013f4",
+      "modified_utc": "2026-12-31T13:53:12+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/non_ward_records.csv",
+      "bytes": 635,
+      "sha256": "2e702df60f081d51f1b45fb2aab00b71e4c80c82a50e66cb09304ec36771e0f4",
+      "modified_utc": "2026-12-31T13:53:12+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/osm_group_coverage.csv",
+      "bytes": 805,
+      "sha256": "788137ed333e4e3603b143466d22487c02d880c5989fd9966d8c04dc8659de10",
+      "modified_utc": "2026-12-31T13:58:09+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/osm_processing_summary.json",
+      "bytes": 5481,
+      "sha256": "7d911d27c03db18bfce78d7a182d1ef3ba6b14cfa690a6996ac74807d968e01c",
+      "modified_utc": "2026-12-31T13:58:09+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/panel_build_summary.json",
+      "bytes": 1294,
+      "sha256": "03bc970d084f3b57450402b84c74d1c3e503db5fc1426437bea2e0aacca516fb",
+      "modified_utc": "2026-12-31T13:58:16+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/panel_ward_day.csv.gz",
+      "bytes": 7678475,
+      "sha256": "3eeeabc950a2e4cbb6f85c0d85f442febd39786fc4487948d222b8d4e7b4021e",
+      "modified_utc": "2026-12-31T13:58:16+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/population_alignment_summary.json",
+      "bytes": 3695,
+      "sha256": "136dd587bef534fe5b487de97fd0d730765cfb74726664f2863e231eec51705a",
+      "modified_utc": "2026-12-31T13:58:09+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/supplementary_area_road_comparison.csv",
+      "bytes": 37999,
+      "sha256": "be0d4b21dfc147e759797b8f45197ea20e76dcedcc3149dc10f4b80a180fc2ab",
+      "modified_utc": "2026-12-31T13:58:09+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/unassigned_complaint_labels.csv",
+      "bytes": 472,
+      "sha256": "4c3819599df7a5ede2f49aeaf540f8043faed8d54b0b2e2ce4373c69b802d0e0",
+      "modified_utc": "2026-12-31T13:53:13+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/ward_complaint_counts.csv",
+      "bytes": 19434,
+      "sha256": "f30dcf702014cd8c90c64108492e4ccd042ca144157244d58676c922786cd053",
+      "modified_utc": "2026-12-31T13:53:13+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/ward_features.csv",
+      "bytes": 185770,
+      "sha256": "ccd6b283f949a00dd4d70fdae82ff96134ed170a728e38417936e659dceb7ef8",
+      "modified_utc": "2026-12-31T13:58:09+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/ward_osm_features.csv",
+      "bytes": 91573,
+      "sha256": "cf702aee5c98d165bdf1975c6a4a0a2cb794338a4f732047f8ed72f69cc53857",
+      "modified_utc": "2026-12-31T13:58:09+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/ward_population_alignment.csv",
+      "bytes": 30664,
+      "sha256": "b6feef80e7bb0b76aa1f71a88552f81247a88a8c5044c90a3f14c2f867d28512",
+      "modified_utc": "2026-12-31T13:58:09+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/wards_boundaries.gpkg",
+      "bytes": 2621440,
+      "sha256": "f56eda72b68d0bc207413acb5f0d8288d71d00836ff2e58c1918527e2683fd6e",
+      "modified_utc": "2026-12-31T13:49:28+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/wards_crosswalk.csv",
+      "bytes": 17557,
+      "sha256": "74dc2460b618a05087b27f5fff47ec6ffd97f7c84585d917622d98e4d53fa15c",
+      "modified_utc": "2026-12-31T13:49:28+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/weather_daily_representative.csv",
+      "bytes": 356525,
+      "sha256": "babaca5219e7a2e9164f3c712825dc6b8ed93f6cc288bdf1d0cd94434fe5a3d8",
+      "modified_utc": "2026-12-31T13:53:38+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "data/processed/weather_processing_summary.json",
+      "bytes": 7401,
+      "sha256": "2f7e557f68254103028e83436fcd5ffcd73db05dcbcd4ba843e23b1dd201fa94",
+      "modified_utc": "2026-12-31T13:53:38+00:00",
+      "category": "processed_data"
+    },
+    {
+      "path": "reports/data_acquisition_inventory.md",
+      "bytes": 45246,
+      "sha256": "402196a68f556bb7f78e140c21993d2c3488aac98f62dc823ecba3a5a63f12b0",
+      "modified_utc": "2026-12-31T13:59:46+00:00",
+      "category": "report"
+    },
+    {
+      "path": "reports/phase_b_to_e_execution_report.md",
+      "bytes": 19575,
+      "sha256": "6be088fc3353398424819c7f9068ece4803c934ea055d9f09a6bf815461a6291",
+      "modified_utc": "2026-12-31T14:00:54+00:00",
+      "category": "report"
+    }
+  ]
+}

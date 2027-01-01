@@ -1,0 +1,640 @@
+{
+  "source": "Open-Meteo Historical Weather API",
+  "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+  "user_agent": "CivicIntelligenceCapstone/1.0 (academic project; weather download)",
+  "attribution": "Weather data from Open-Meteo (https://open-meteo.com/); underlying reanalysis: ERA5-Land and ERA5 (Copernicus Climate Change Service / ECMWF).",
+  "requested_start_date": "2020-02-08",
+  "requested_end_date": "2025-06-19",
+  "timezone": "Asia/Kolkata",
+  "units": {
+    "temperature": "degC",
+    "precipitation": "mm",
+    "precipitation_hours": "h",
+    "wind_speed": "km/h",
+    "relative_humidity": "%"
+  },
+  "representative_point_lonlat": [
+    77.62261029,
+    12.98829098
+  ],
+  "representative_point_method": "representative_point() of the union of the 198 selected ward polygons in EPSG:32643, converted to EPSG:4326",
+  "era5_land_hourly_variables": [
+    "temperature_2m",
+    "relative_humidity_2m"
+  ],
+  "era5_daily_fallback_variables": [
+    "precipitation_sum",
+    "rain_sum",
+    "precipitation_hours",
+    "wind_speed_10m_max"
+  ],
+  "era5_land_daily_fallback_note": "Open-Meteo's ERA5-Land archive endpoint returned null precipitation_sum, rain_sum, wind_speed_10m_max, and hourly precipitation/rain/wind_speed_10m for all test dates (2020-02-08, 2024-06, 2025-05). ERA5-Land was used for temperature and relative humidity; ERA5 was used only for precipitation and wind variables. No missing values were replaced with zero.",
+  "spatial_resolution_note": "ERA5-Land native grid is about 0.1 degree (~9-11 km); ERA5 is about 0.25 degree (~28 km). Open-Meteo snaps the requested point to the nearest grid cell; response_latitude/longitude are recorded. This is ONE representative weather series for the whole study area, not ward-specific weather.",
+  "chunks": {
+    "era5_land_hourly": {
+      "era5_land_hourly__2020-02-08_2020-12-31": {
+        "chunk_id": "era5_land_hourly__2020-02-08_2020-12-31",
+        "dataset": "era5_land_hourly",
+        "model": "era5_land",
+        "variables": [
+          "temperature_2m",
+          "relative_humidity_2m"
+        ],
+        "start_date": "2020-02-08",
+        "end_date": "2020-12-31",
+        "request_url": "https://archive-api.open-meteo.com/v1/archive",
+        "request_params": {
+          "latitude": 12.988291,
+          "longitude": 77.62261,
+          "start_date": "2020-02-08",
+          "end_date": "2020-12-31",
+          "timezone": "Asia/Kolkata",
+          "temperature_unit": "celsius",
+          "precipitation_unit": "mm",
+          "wind_speed_unit": "kmh",
+          "hourly": "temperature_2m,relative_humidity_2m",
+          "models": "era5_land"
+        },
+        "retrieved_at_utc": "2026-12-31T13:52:23+00:00",
+        "elapsed_seconds": 1.13,
+        "raw_cache_file": "data/raw/weather/era5_land_hourly__2020-02-08_2020-12-31.json.gz",
+        "raw_json_bytes": 212881,
+        "raw_gzip_bytes": 35728,
+        "sha256_raw_json": "22b0a007114c50422ed444602b49c6906394f310cc5c36ee640a91ea681c1bec",
+        "response_latitude": 13.0,
+        "response_longitude": 77.600006,
+        "response_elevation_m": 901.0,
+        "timezone": "Asia/Kolkata",
+        "utc_offset_seconds": 19800,
+        "n_time_steps": 7872,
+        "first_time": "2020-02-08T00:00",
+        "last_time": "2020-12-31T23:00",
+        "null_counts": {
+          "temperature_2m": 0,
+          "relative_humidity_2m": 0
+        },
+        "unit_fields": {
+          "time": "iso8601",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%"
+        }
+      },
+      "era5_land_hourly__2021-01-01_2021-12-31": {
+        "chunk_id": "era5_land_hourly__2021-01-01_2021-12-31",
+        "dataset": "era5_land_hourly",
+        "model": "era5_land",
+        "variables": [
+          "temperature_2m",
+          "relative_humidity_2m"
+        ],
+        "start_date": "2021-01-01",
+        "end_date": "2021-12-31",
+        "request_url": "https://archive-api.open-meteo.com/v1/archive",
+        "request_params": {
+          "latitude": 12.988291,
+          "longitude": 77.62261,
+          "start_date": "2021-01-01",
+          "end_date": "2021-12-31",
+          "timezone": "Asia/Kolkata",
+          "temperature_unit": "celsius",
+          "precipitation_unit": "mm",
+          "wind_speed_unit": "kmh",
+          "hourly": "temperature_2m,relative_humidity_2m",
+          "models": "era5_land"
+        },
+        "retrieved_at_utc": "2026-12-31T13:52:28+00:00",
+        "elapsed_seconds": 0.98,
+        "raw_cache_file": "data/raw/weather/era5_land_hourly__2021-01-01_2021-12-31.json.gz",
+        "raw_json_bytes": 236864,
+        "raw_gzip_bytes": 39473,
+        "sha256_raw_json": "408ff783fb6b8bbee78422ef582be6e5fb5fae9b4b846d15867943c30d1b6abb",
+        "response_latitude": 13.0,
+        "response_longitude": 77.600006,
+        "response_elevation_m": 901.0,
+        "timezone": "Asia/Kolkata",
+        "utc_offset_seconds": 19800,
+        "n_time_steps": 8760,
+        "first_time": "2021-01-01T00:00",
+        "last_time": "2021-12-31T23:00",
+        "null_counts": {
+          "temperature_2m": 0,
+          "relative_humidity_2m": 0
+        },
+        "unit_fields": {
+          "time": "iso8601",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%"
+        }
+      },
+      "era5_land_hourly__2022-01-01_2022-12-31": {
+        "chunk_id": "era5_land_hourly__2022-01-01_2022-12-31",
+        "dataset": "era5_land_hourly",
+        "model": "era5_land",
+        "variables": [
+          "temperature_2m",
+          "relative_humidity_2m"
+        ],
+        "start_date": "2022-01-01",
+        "end_date": "2022-12-31",
+        "request_url": "https://archive-api.open-meteo.com/v1/archive",
+        "request_params": {
+          "latitude": 12.988291,
+          "longitude": 77.62261,
+          "start_date": "2022-01-01",
+          "end_date": "2022-12-31",
+          "timezone": "Asia/Kolkata",
+          "temperature_unit": "celsius",
+          "precipitation_unit": "mm",
+          "wind_speed_unit": "kmh",
+          "hourly": "temperature_2m,relative_humidity_2m",
+          "models": "era5_land"
+        },
+        "retrieved_at_utc": "2026-12-31T13:52:34+00:00",
+        "elapsed_seconds": 0.89,
+        "raw_cache_file": "data/raw/weather/era5_land_hourly__2022-01-01_2022-12-31.json.gz",
+        "raw_json_bytes": 236865,
+        "raw_gzip_bytes": 39486,
+        "sha256_raw_json": "3d75e939af8b6f11564680fb294020fdb9656714f60bebe53ca487cc497cc64c",
+        "response_latitude": 13.0,
+        "response_longitude": 77.600006,
+        "response_elevation_m": 901.0,
+        "timezone": "Asia/Kolkata",
+        "utc_offset_seconds": 19800,
+        "n_time_steps": 8760,
+        "first_time": "2022-01-01T00:00",
+        "last_time": "2022-12-31T23:00",
+        "null_counts": {
+          "temperature_2m": 0,
+          "relative_humidity_2m": 0
+        },
+        "unit_fields": {
+          "time": "iso8601",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%"
+        }
+      },
+      "era5_land_hourly__2023-01-01_2023-12-31": {
+        "chunk_id": "era5_land_hourly__2023-01-01_2023-12-31",
+        "dataset": "era5_land_hourly",
+        "model": "era5_land",
+        "variables": [
+          "temperature_2m",
+          "relative_humidity_2m"
+        ],
+        "start_date": "2023-01-01",
+        "end_date": "2023-12-31",
+        "request_url": "https://archive-api.open-meteo.com/v1/archive",
+        "request_params": {
+          "latitude": 12.988291,
+          "longitude": 77.62261,
+          "start_date": "2023-01-01",
+          "end_date": "2023-12-31",
+          "timezone": "Asia/Kolkata",
+          "temperature_unit": "celsius",
+          "precipitation_unit": "mm",
+          "wind_speed_unit": "kmh",
+          "hourly": "temperature_2m,relative_humidity_2m",
+          "models": "era5_land"
+        },
+        "retrieved_at_utc": "2026-12-31T13:52:39+00:00",
+        "elapsed_seconds": 0.91,
+        "raw_cache_file": "data/raw/weather/era5_land_hourly__2023-01-01_2023-12-31.json.gz",
+        "raw_json_bytes": 236850,
+        "raw_gzip_bytes": 39919,
+        "sha256_raw_json": "129b6c430938fecb814b67b4eec0d85a48a4a2490151be33be09a70d63f90fb6",
+        "response_latitude": 13.0,
+        "response_longitude": 77.600006,
+        "response_elevation_m": 901.0,
+        "timezone": "Asia/Kolkata",
+        "utc_offset_seconds": 19800,
+        "n_time_steps": 8760,
+        "first_time": "2023-01-01T00:00",
+        "last_time": "2023-12-31T23:00",
+        "null_counts": {
+          "temperature_2m": 0,
+          "relative_humidity_2m": 0
+        },
+        "unit_fields": {
+          "time": "iso8601",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%"
+        }
+      },
+      "era5_land_hourly__2024-01-01_2024-12-31": {
+        "chunk_id": "era5_land_hourly__2024-01-01_2024-12-31",
+        "dataset": "era5_land_hourly",
+        "model": "era5_land",
+        "variables": [
+          "temperature_2m",
+          "relative_humidity_2m"
+        ],
+        "start_date": "2024-01-01",
+        "end_date": "2024-12-31",
+        "request_url": "https://archive-api.open-meteo.com/v1/archive",
+        "request_params": {
+          "latitude": 12.988291,
+          "longitude": 77.62261,
+          "start_date": "2024-01-01",
+          "end_date": "2024-12-31",
+          "timezone": "Asia/Kolkata",
+          "temperature_unit": "celsius",
+          "precipitation_unit": "mm",
+          "wind_speed_unit": "kmh",
+          "hourly": "temperature_2m,relative_humidity_2m",
+          "models": "era5_land"
+        },
+        "retrieved_at_utc": "2026-12-31T13:52:45+00:00",
+        "elapsed_seconds": 1.44,
+        "raw_cache_file": "data/raw/weather/era5_land_hourly__2024-01-01_2024-12-31.json.gz",
+        "raw_json_bytes": 237513,
+        "raw_gzip_bytes": 39580,
+        "sha256_raw_json": "55365653a57bb22ad69812341506368691e9e7939b1ae5ad8e4d81786e6d3625",
+        "response_latitude": 13.0,
+        "response_longitude": 77.600006,
+        "response_elevation_m": 901.0,
+        "timezone": "Asia/Kolkata",
+        "utc_offset_seconds": 19800,
+        "n_time_steps": 8784,
+        "first_time": "2024-01-01T00:00",
+        "last_time": "2024-12-31T23:00",
+        "null_counts": {
+          "temperature_2m": 0,
+          "relative_humidity_2m": 0
+        },
+        "unit_fields": {
+          "time": "iso8601",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%"
+        }
+      },
+      "era5_land_hourly__2025-01-01_2025-06-19": {
+        "chunk_id": "era5_land_hourly__2025-01-01_2025-06-19",
+        "dataset": "era5_land_hourly",
+        "model": "era5_land",
+        "variables": [
+          "temperature_2m",
+          "relative_humidity_2m"
+        ],
+        "start_date": "2025-01-01",
+        "end_date": "2025-06-19",
+        "request_url": "https://archive-api.open-meteo.com/v1/archive",
+        "request_params": {
+          "latitude": 12.988291,
+          "longitude": 77.62261,
+          "start_date": "2025-01-01",
+          "end_date": "2025-06-19",
+          "timezone": "Asia/Kolkata",
+          "temperature_unit": "celsius",
+          "precipitation_unit": "mm",
+          "wind_speed_unit": "kmh",
+          "hourly": "temperature_2m,relative_humidity_2m",
+          "models": "era5_land"
+        },
+        "retrieved_at_utc": "2026-12-31T13:52:52+00:00",
+        "elapsed_seconds": 1.71,
+        "raw_cache_file": "data/raw/weather/era5_land_hourly__2025-01-01_2025-06-19.json.gz",
+        "raw_json_bytes": 110500,
+        "raw_gzip_bytes": 20554,
+        "sha256_raw_json": "282c1af399e1cdff72a6a902c18df2747ab89db512276470fb8066b4b963cda4",
+        "response_latitude": 13.0,
+        "response_longitude": 77.600006,
+        "response_elevation_m": 901.0,
+        "timezone": "Asia/Kolkata",
+        "utc_offset_seconds": 19800,
+        "n_time_steps": 4080,
+        "first_time": "2025-01-01T00:00",
+        "last_time": "2025-06-19T23:00",
+        "null_counts": {
+          "temperature_2m": 0,
+          "relative_humidity_2m": 0
+        },
+        "unit_fields": {
+          "time": "iso8601",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%"
+        }
+      }
+    },
+    "era5_daily": {
+      "era5_daily__2020-02-08_2020-12-31": {
+        "chunk_id": "era5_daily__2020-02-08_2020-12-31",
+        "dataset": "era5_daily",
+        "model": "era5",
+        "variables": [
+          "precipitation_sum",
+          "rain_sum",
+          "precipitation_hours",
+          "wind_speed_10m_max"
+        ],
+        "start_date": "2020-02-08",
+        "end_date": "2020-12-31",
+        "request_url": "https://archive-api.open-meteo.com/v1/archive",
+        "request_params": {
+          "latitude": 12.988291,
+          "longitude": 77.62261,
+          "start_date": "2020-02-08",
+          "end_date": "2020-12-31",
+          "timezone": "Asia/Kolkata",
+          "temperature_unit": "celsius",
+          "precipitation_unit": "mm",
+          "wind_speed_unit": "kmh",
+          "daily": "precipitation_sum,rain_sum,precipitation_hours,wind_speed_10m_max",
+          "models": "era5"
+        },
+        "retrieved_at_utc": "2026-12-31T13:52:25+00:00",
+        "elapsed_seconds": 0.6,
+        "raw_cache_file": "data/raw/weather/era5_daily__2020-02-08_2020-12-31.json.gz",
+        "raw_json_bytes": 10998,
+        "raw_gzip_bytes": 2311,
+        "sha256_raw_json": "aa07f97c89feac4b9adc1d70ae6b37cd97a4b15673ccf18979cd026e39e1fe56",
+        "response_latitude": 13.0,
+        "response_longitude": 77.5,
+        "response_elevation_m": 901.0,
+        "timezone": "Asia/Kolkata",
+        "utc_offset_seconds": 19800,
+        "n_time_steps": 328,
+        "first_time": "2020-02-08",
+        "last_time": "2020-12-31",
+        "null_counts": {
+          "precipitation_sum": 0,
+          "rain_sum": 0,
+          "precipitation_hours": 0,
+          "wind_speed_10m_max": 0
+        },
+        "unit_fields": {
+          "time": "iso8601",
+          "precipitation_sum": "mm",
+          "rain_sum": "mm",
+          "precipitation_hours": "h",
+          "wind_speed_10m_max": "km/h"
+        }
+      },
+      "era5_daily__2021-01-01_2021-12-31": {
+        "chunk_id": "era5_daily__2021-01-01_2021-12-31",
+        "dataset": "era5_daily",
+        "model": "era5",
+        "variables": [
+          "precipitation_sum",
+          "rain_sum",
+          "precipitation_hours",
+          "wind_speed_10m_max"
+        ],
+        "start_date": "2021-01-01",
+        "end_date": "2021-12-31",
+        "request_url": "https://archive-api.open-meteo.com/v1/archive",
+        "request_params": {
+          "latitude": 12.988291,
+          "longitude": 77.62261,
+          "start_date": "2021-01-01",
+          "end_date": "2021-12-31",
+          "timezone": "Asia/Kolkata",
+          "temperature_unit": "celsius",
+          "precipitation_unit": "mm",
+          "wind_speed_unit": "kmh",
+          "daily": "precipitation_sum,rain_sum,precipitation_hours,wind_speed_10m_max",
+          "models": "era5"
+        },
+        "retrieved_at_utc": "2026-12-31T13:52:31+00:00",
+        "elapsed_seconds": 0.61,
+        "raw_cache_file": "data/raw/weather/era5_daily__2021-01-01_2021-12-31.json.gz",
+        "raw_json_bytes": 12207,
+        "raw_gzip_bytes": 2522,
+        "sha256_raw_json": "5fa2e2d226049c71b9dacfc70c30521ba6d13675257e17e900f2c7f96ec6dae9",
+        "response_latitude": 13.0,
+        "response_longitude": 77.5,
+        "response_elevation_m": 901.0,
+        "timezone": "Asia/Kolkata",
+        "utc_offset_seconds": 19800,
+        "n_time_steps": 365,
+        "first_time": "2021-01-01",
+        "last_time": "2021-12-31",
+        "null_counts": {
+          "precipitation_sum": 0,
+          "rain_sum": 0,
+          "precipitation_hours": 0,
+          "wind_speed_10m_max": 0
+        },
+        "unit_fields": {
+          "time": "iso8601",
+          "precipitation_sum": "mm",
+          "rain_sum": "mm",
+          "precipitation_hours": "h",
+          "wind_speed_10m_max": "km/h"
+        }
+      },
+      "era5_daily__2022-01-01_2022-12-31": {
+        "chunk_id": "era5_daily__2022-01-01_2022-12-31",
+        "dataset": "era5_daily",
+        "model": "era5",
+        "variables": [
+          "precipitation_sum",
+          "rain_sum",
+          "precipitation_hours",
+          "wind_speed_10m_max"
+        ],
+        "start_date": "2022-01-01",
+        "end_date": "2022-12-31",
+        "request_url": "https://archive-api.open-meteo.com/v1/archive",
+        "request_params": {
+          "latitude": 12.988291,
+          "longitude": 77.62261,
+          "start_date": "2022-01-01",
+          "end_date": "2022-12-31",
+          "timezone": "Asia/Kolkata",
+          "temperature_unit": "celsius",
+          "precipitation_unit": "mm",
+          "wind_speed_unit": "kmh",
+          "daily": "precipitation_sum,rain_sum,precipitation_hours,wind_speed_10m_max",
+          "models": "era5"
+        },
+        "retrieved_at_utc": "2026-12-31T13:52:36+00:00",
+        "elapsed_seconds": 0.68,
+        "raw_cache_file": "data/raw/weather/era5_daily__2022-01-01_2022-12-31.json.gz",
+        "raw_json_bytes": 12219,
+        "raw_gzip_bytes": 2503,
+        "sha256_raw_json": "c5c6bff4ecfe615ffe900077e28e522a5d83bc7213168f76f4603cf63f1e60e2",
+        "response_latitude": 13.0,
+        "response_longitude": 77.5,
+        "response_elevation_m": 901.0,
+        "timezone": "Asia/Kolkata",
+        "utc_offset_seconds": 19800,
+        "n_time_steps": 365,
+        "first_time": "2022-01-01",
+        "last_time": "2022-12-31",
+        "null_counts": {
+          "precipitation_sum": 0,
+          "rain_sum": 0,
+          "precipitation_hours": 0,
+          "wind_speed_10m_max": 0
+        },
+        "unit_fields": {
+          "time": "iso8601",
+          "precipitation_sum": "mm",
+          "rain_sum": "mm",
+          "precipitation_hours": "h",
+          "wind_speed_10m_max": "km/h"
+        }
+      },
+      "era5_daily__2023-01-01_2023-12-31": {
+        "chunk_id": "era5_daily__2023-01-01_2023-12-31",
+        "dataset": "era5_daily",
+        "model": "era5",
+        "variables": [
+          "precipitation_sum",
+          "rain_sum",
+          "precipitation_hours",
+          "wind_speed_10m_max"
+        ],
+        "start_date": "2023-01-01",
+        "end_date": "2023-12-31",
+        "request_url": "https://archive-api.open-meteo.com/v1/archive",
+        "request_params": {
+          "latitude": 12.988291,
+          "longitude": 77.62261,
+          "start_date": "2023-01-01",
+          "end_date": "2023-12-31",
+          "timezone": "Asia/Kolkata",
+          "temperature_unit": "celsius",
+          "precipitation_unit": "mm",
+          "wind_speed_unit": "kmh",
+          "daily": "precipitation_sum,rain_sum,precipitation_hours,wind_speed_10m_max",
+          "models": "era5"
+        },
+        "retrieved_at_utc": "2026-12-31T13:52:42+00:00",
+        "elapsed_seconds": 0.61,
+        "raw_cache_file": "data/raw/weather/era5_daily__2023-01-01_2023-12-31.json.gz",
+        "raw_json_bytes": 12153,
+        "raw_gzip_bytes": 2446,
+        "sha256_raw_json": "666839ea7b4ef47a61b129e53c3aaa90fcf8aea36c8ec1c25911def5da5f7822",
+        "response_latitude": 13.0,
+        "response_longitude": 77.5,
+        "response_elevation_m": 901.0,
+        "timezone": "Asia/Kolkata",
+        "utc_offset_seconds": 19800,
+        "n_time_steps": 365,
+        "first_time": "2023-01-01",
+        "last_time": "2023-12-31",
+        "null_counts": {
+          "precipitation_sum": 0,
+          "rain_sum": 0,
+          "precipitation_hours": 0,
+          "wind_speed_10m_max": 0
+        },
+        "unit_fields": {
+          "time": "iso8601",
+          "precipitation_sum": "mm",
+          "rain_sum": "mm",
+          "precipitation_hours": "h",
+          "wind_speed_10m_max": "km/h"
+        }
+      },
+      "era5_daily__2024-01-01_2024-12-31": {
+        "chunk_id": "era5_daily__2024-01-01_2024-12-31",
+        "dataset": "era5_daily",
+        "model": "era5",
+        "variables": [
+          "precipitation_sum",
+          "rain_sum",
+          "precipitation_hours",
+          "wind_speed_10m_max"
+        ],
+        "start_date": "2024-01-01",
+        "end_date": "2024-12-31",
+        "request_url": "https://archive-api.open-meteo.com/v1/archive",
+        "request_params": {
+          "latitude": 12.988291,
+          "longitude": 77.62261,
+          "start_date": "2024-01-01",
+          "end_date": "2024-12-31",
+          "timezone": "Asia/Kolkata",
+          "temperature_unit": "celsius",
+          "precipitation_unit": "mm",
+          "wind_speed_unit": "kmh",
+          "daily": "precipitation_sum,rain_sum,precipitation_hours,wind_speed_10m_max",
+          "models": "era5"
+        },
+        "retrieved_at_utc": "2026-12-31T13:52:48+00:00",
+        "elapsed_seconds": 0.61,
+        "raw_cache_file": "data/raw/weather/era5_daily__2024-01-01_2024-12-31.json.gz",
+        "raw_json_bytes": 12251,
+        "raw_gzip_bytes": 2505,
+        "sha256_raw_json": "bb1ab0f58db8928a98094eee74b003f6334767d46ee2f16595a611c22b6185a6",
+        "response_latitude": 13.0,
+        "response_longitude": 77.5,
+        "response_elevation_m": 901.0,
+        "timezone": "Asia/Kolkata",
+        "utc_offset_seconds": 19800,
+        "n_time_steps": 366,
+        "first_time": "2024-01-01",
+        "last_time": "2024-12-31",
+        "null_counts": {
+          "precipitation_sum": 0,
+          "rain_sum": 0,
+          "precipitation_hours": 0,
+          "wind_speed_10m_max": 0
+        },
+        "unit_fields": {
+          "time": "iso8601",
+          "precipitation_sum": "mm",
+          "rain_sum": "mm",
+          "precipitation_hours": "h",
+          "wind_speed_10m_max": "km/h"
+        }
+      },
+      "era5_daily__2025-01-01_2025-06-19": {
+        "chunk_id": "era5_daily__2025-01-01_2025-06-19",
+        "dataset": "era5_daily",
+        "model": "era5",
+        "variables": [
+          "precipitation_sum",
+          "rain_sum",
+          "precipitation_hours",
+          "wind_speed_10m_max"
+        ],
+        "start_date": "2025-01-01",
+        "end_date": "2025-06-19",
+        "request_url": "https://archive-api.open-meteo.com/v1/archive",
+        "request_params": {
+          "latitude": 12.988291,
+          "longitude": 77.62261,
+          "start_date": "2025-01-01",
+          "end_date": "2025-06-19",
+          "timezone": "Asia/Kolkata",
+          "temperature_unit": "celsius",
+          "precipitation_unit": "mm",
+          "wind_speed_unit": "kmh",
+          "daily": "precipitation_sum,rain_sum,precipitation_hours,wind_speed_10m_max",
+          "models": "era5"
+        },
+        "retrieved_at_utc": "2026-12-31T13:52:55+00:00",
+        "elapsed_seconds": 0.86,
+        "raw_cache_file": "data/raw/weather/era5_daily__2025-01-01_2025-06-19.json.gz",
+        "raw_json_bytes": 5873,
+        "raw_gzip_bytes": 1256,
+        "sha256_raw_json": "3a09cb4cd988ddd96c70585321af83ad23a3fb8a81767bd3235b1e4b386b03f3",
+        "response_latitude": 13.0,
+        "response_longitude": 77.5,
+        "response_elevation_m": 901.0,
+        "timezone": "Asia/Kolkata",
+        "utc_offset_seconds": 19800,
+        "n_time_steps": 170,
+        "first_time": "2025-01-01",
+        "last_time": "2025-06-19",
+        "null_counts": {
+          "precipitation_sum": 0,
+          "rain_sum": 0,
+          "precipitation_hours": 0,
+          "wind_speed_10m_max": 0
+        },
+        "unit_fields": {
+          "time": "iso8601",
+          "precipitation_sum": "mm",
+          "rain_sum": "mm",
+          "precipitation_hours": "h",
+          "wind_speed_10m_max": "km/h"
+        }
+      }
+    }
+  },
+  "latest_retrieved_at_utc": "2026-12-31T13:52:55+00:00"
+}

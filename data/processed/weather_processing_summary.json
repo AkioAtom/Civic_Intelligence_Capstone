@@ -1,0 +1,248 @@
+{
+  "date_min": "2020-02-08",
+  "date_max": "2025-06-19",
+  "expected_days": 1959,
+  "actual_days": 1959,
+  "duplicate_dates": 0,
+  "missing_dates": [],
+  "rows_with_any_missing_weather": 0,
+  "variable_summary": {
+    "temperature_2m_mean_c": {
+      "non_null": 1959,
+      "missing": 0,
+      "min": 16.575,
+      "mean": 23.102,
+      "max": 30.954
+    },
+    "temperature_2m_max_c": {
+      "non_null": 1959,
+      "missing": 0,
+      "min": 17.6,
+      "mean": 28.154,
+      "max": 37.9
+    },
+    "temperature_2m_min_c": {
+      "non_null": 1959,
+      "missing": 0,
+      "min": 9.8,
+      "mean": 18.894,
+      "max": 25.0
+    },
+    "relative_humidity_2m_mean_pct": {
+      "non_null": 1959,
+      "missing": 0,
+      "min": 26.792,
+      "mean": 70.588,
+      "max": 97.667
+    },
+    "precipitation_sum_mm": {
+      "non_null": 1959,
+      "missing": 0,
+      "min": 0.0,
+      "mean": 2.975,
+      "max": 57.5
+    },
+    "rain_sum_mm": {
+      "non_null": 1959,
+      "missing": 0,
+      "min": 0.0,
+      "mean": 2.975,
+      "max": 57.5
+    },
+    "precipitation_hours": {
+      "non_null": 1959,
+      "missing": 0,
+      "min": 0.0,
+      "mean": 4.824,
+      "max": 24.0
+    },
+    "wind_speed_10m_max_kmh": {
+      "non_null": 1959,
+      "missing": 0,
+      "min": 5.0,
+      "mean": 15.412,
+      "max": 36.9
+    }
+  },
+  "representative_point_lonlat": [
+    77.62261029,
+    12.98829098
+  ],
+  "spatial_resolution_note": "ERA5-Land native grid is about 0.1 degree (~9-11 km); ERA5 is about 0.25 degree (~28 km). Open-Meteo snaps the requested point to the nearest grid cell; response_latitude/longitude are recorded. This is ONE representative weather series for the whole study area, not ward-specific weather.",
+  "source": "Open-Meteo Historical Weather API",
+  "attribution": "Weather data from Open-Meteo (https://open-meteo.com/); underlying reanalysis: ERA5-Land and ERA5 (Copernicus Climate Change Service / ECMWF).",
+  "timezone": "Asia/Kolkata",
+  "requested_start_date": "2020-02-08",
+  "requested_end_date": "2025-06-19",
+  "weather_models": {
+    "temperature_relative_humidity": "ERA5-Land hourly, locally aggregated to daily",
+    "precipitation_wind": "ERA5 daily fallback (ERA5-Land variables returned null in Open-Meteo at audit time)"
+  },
+  "no_zero_fill_policy": "Missing weather values remain blank/NaN; zeros are never substituted.",
+  "hourly_chunk_audit": [
+    {
+      "chunk_id": "era5_land_hourly__2020-02-08_2020-12-31",
+      "n_hourly_steps": 7872,
+      "expected_hourly_steps": 7872,
+      "null_counts_raw_hourly": {
+        "temperature_2m": 0,
+        "relative_humidity_2m": 0
+      },
+      "response_latitude": 13.0,
+      "response_longitude": 77.600006,
+      "response_elevation_m": 901.0,
+      "retrieved_at_utc": "2026-12-31T13:52:23+00:00"
+    },
+    {
+      "chunk_id": "era5_land_hourly__2021-01-01_2021-12-31",
+      "n_hourly_steps": 8760,
+      "expected_hourly_steps": 8760,
+      "null_counts_raw_hourly": {
+        "temperature_2m": 0,
+        "relative_humidity_2m": 0
+      },
+      "response_latitude": 13.0,
+      "response_longitude": 77.600006,
+      "response_elevation_m": 901.0,
+      "retrieved_at_utc": "2026-12-31T13:52:28+00:00"
+    },
+    {
+      "chunk_id": "era5_land_hourly__2022-01-01_2022-12-31",
+      "n_hourly_steps": 8760,
+      "expected_hourly_steps": 8760,
+      "null_counts_raw_hourly": {
+        "temperature_2m": 0,
+        "relative_humidity_2m": 0
+      },
+      "response_latitude": 13.0,
+      "response_longitude": 77.600006,
+      "response_elevation_m": 901.0,
+      "retrieved_at_utc": "2026-12-31T13:52:34+00:00"
+    },
+    {
+      "chunk_id": "era5_land_hourly__2023-01-01_2023-12-31",
+      "n_hourly_steps": 8760,
+      "expected_hourly_steps": 8760,
+      "null_counts_raw_hourly": {
+        "temperature_2m": 0,
+        "relative_humidity_2m": 0
+      },
+      "response_latitude": 13.0,
+      "response_longitude": 77.600006,
+      "response_elevation_m": 901.0,
+      "retrieved_at_utc": "2026-12-31T13:52:39+00:00"
+    },
+    {
+      "chunk_id": "era5_land_hourly__2024-01-01_2024-12-31",
+      "n_hourly_steps": 8784,
+      "expected_hourly_steps": 8784,
+      "null_counts_raw_hourly": {
+        "temperature_2m": 0,
+        "relative_humidity_2m": 0
+      },
+      "response_latitude": 13.0,
+      "response_longitude": 77.600006,
+      "response_elevation_m": 901.0,
+      "retrieved_at_utc": "2026-12-31T13:52:45+00:00"
+    },
+    {
+      "chunk_id": "era5_land_hourly__2025-01-01_2025-06-19",
+      "n_hourly_steps": 4080,
+      "expected_hourly_steps": 4080,
+      "null_counts_raw_hourly": {
+        "temperature_2m": 0,
+        "relative_humidity_2m": 0
+      },
+      "response_latitude": 13.0,
+      "response_longitude": 77.600006,
+      "response_elevation_m": 901.0,
+      "retrieved_at_utc": "2026-12-31T13:52:52+00:00"
+    }
+  ],
+  "daily_chunk_audit": [
+    {
+      "chunk_id": "era5_daily__2020-02-08_2020-12-31",
+      "n_daily_steps": 328,
+      "null_counts_raw_daily": {
+        "precipitation_sum": 0,
+        "rain_sum": 0,
+        "precipitation_hours": 0,
+        "wind_speed_10m_max": 0
+      },
+      "response_latitude": 13.0,
+      "response_longitude": 77.5,
+      "response_elevation_m": 901.0,
+      "retrieved_at_utc": "2026-12-31T13:52:25+00:00"
+    },
+    {
+      "chunk_id": "era5_daily__2021-01-01_2021-12-31",
+      "n_daily_steps": 365,
+      "null_counts_raw_daily": {
+        "precipitation_sum": 0,
+        "rain_sum": 0,
+        "precipitation_hours": 0,
+        "wind_speed_10m_max": 0
+      },
+      "response_latitude": 13.0,
+      "response_longitude": 77.5,
+      "response_elevation_m": 901.0,
+      "retrieved_at_utc": "2026-12-31T13:52:31+00:00"
+    },
+    {
+      "chunk_id": "era5_daily__2022-01-01_2022-12-31",
+      "n_daily_steps": 365,
+      "null_counts_raw_daily": {
+        "precipitation_sum": 0,
+        "rain_sum": 0,
+        "precipitation_hours": 0,
+        "wind_speed_10m_max": 0
+      },
+      "response_latitude": 13.0,
+      "response_longitude": 77.5,
+      "response_elevation_m": 901.0,
+      "retrieved_at_utc": "2026-12-31T13:52:36+00:00"
+    },
+    {
+      "chunk_id": "era5_daily__2023-01-01_2023-12-31",
+      "n_daily_steps": 365,
+      "null_counts_raw_daily": {
+        "precipitation_sum": 0,
+        "rain_sum": 0,
+        "precipitation_hours": 0,
+        "wind_speed_10m_max": 0
+      },
+      "response_latitude": 13.0,
+      "response_longitude": 77.5,
+      "response_elevation_m": 901.0,
+      "retrieved_at_utc": "2026-12-31T13:52:42+00:00"
+    },
+    {
+      "chunk_id": "era5_daily__2024-01-01_2024-12-31",
+      "n_daily_steps": 366,
+      "null_counts_raw_daily": {
+        "precipitation_sum": 0,
+        "rain_sum": 0,
+        "precipitation_hours": 0,
+        "wind_speed_10m_max": 0
+      },
+      "response_latitude": 13.0,
+      "response_longitude": 77.5,
+      "response_elevation_m": 901.0,
+      "retrieved_at_utc": "2026-12-31T13:52:48+00:00"
+    },
+    {
+      "chunk_id": "era5_daily__2025-01-01_2025-06-19",
+      "n_daily_steps": 170,
+      "null_counts_raw_daily": {
+        "precipitation_sum": 0,
+        "rain_sum": 0,
+        "precipitation_hours": 0,
+        "wind_speed_10m_max": 0
+      },
+      "response_latitude": 13.0,
+      "response_longitude": 77.5,
+      "response_elevation_m": 901.0,
+      "retrieved_at_utc": "2026-12-31T13:52:55+00:00"
+    }
+  ]
+}

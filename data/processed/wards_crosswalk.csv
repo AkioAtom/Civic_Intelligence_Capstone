@@ -1,0 +1,199 @@
+ward_no,kml_ward_name,complaint_ward_label,match_basis,similarity,alias_applied,provisional_alias,strict_complaint_ward_label,complaint_rows_total
+1,Kempegowda Ward,Kempegowda Ward,exact_normalized,1.0,False,False,Kempegowda Ward,3860
+2,Chowdeswari Ward,Chowdeshwari Ward,spelling_variant,0.9696969696969697,False,False,Chowdeshwari Ward,1669
+3,Atturu,Someshwara,provisional_alias,,True,True,,11376
+4,Yelahanka Satellite Town,Yelahanka old Satellite Town,spelling_variant,0.9230769230769231,False,False,Yelahanka old Satellite Town,4426
+5,Jakkuru,Jakkur,spelling_variant,0.9230769230769231,False,False,Jakkur,12700
+6,Thanisandra,Thanisandra,exact_normalized,1.0,False,False,Thanisandra,14846
+7,Byatarayanapura,Byatarayanapura,exact_normalized,1.0,False,False,Byatarayanapura,7617
+8,Kodigehalli,Kodigehalli,exact_normalized,1.0,False,False,Kodigehalli,6511
+9,Vidyaranyapura,Vidyaranyapura,exact_normalized,1.0,False,False,Vidyaranyapura,9949
+10,Dodda Bommasandra,Doddabommasandra,spelling_variant,0.9696969696969697,False,False,Doddabommasandra,2054
+11,Kuvempu Nagar,Kuvempu Nagar,exact_normalized,1.0,False,False,Kuvempu Nagar,5012
+12,Shettihalli,Shettyhalli,spelling_variant,0.9090909090909091,False,False,Shettyhalli,6848
+13,Mallasandra,Mallasandra,exact_normalized,1.0,False,False,Mallasandra,1533
+14,Bagalakunte,Bagalagunte,spelling_variant,0.9090909090909091,False,False,Bagalagunte,5603
+15,T Dasarahalli,T-Dasarahalli,exact_normalized,1.0,False,False,T-Dasarahalli,1660
+16,Jalahalli,Jalahalli,exact_normalized,1.0,False,False,Jalahalli,1758
+17,J P Park,J.P.Park,exact_normalized,1.0,False,False,J.P.Park,2119
+18,Radhakrishna Temple Ward,Radhakrishna Temple,spelling_variant,0.8837209302325582,False,False,Radhakrishna Temple,3613
+19,Sanjaya Nagar,Sanjay Nagar,spelling_variant,0.96,False,False,Sanjay Nagar,3988
+20,Ganga Nagar,Ganga Nagar,exact_normalized,1.0,False,False,Ganga Nagar,1931
+21,Hebbala,Hebbal,spelling_variant,0.9230769230769231,False,False,Hebbal,3263
+22,Vishwanath Nagenahalli,Vishwanathnagenahalli,spelling_variant,0.9767441860465116,False,False,Vishwanathnagenahalli,5631
+23,Nagavara,Nagavara,exact_normalized,1.0,False,False,Nagavara,2844
+24,HBR Layout,HBR Layout,exact_normalized,1.0,False,False,HBR Layout,8284
+25,Horamavu,Horamavu,exact_normalized,1.0,False,False,Horamavu,17437
+26,Ramamurthy Nagar,Ramamurthy Nagar,exact_normalized,1.0,False,False,Ramamurthy Nagar,10929
+27,Banasavadi,Banaswadi,spelling_variant,0.8421052631578947,False,False,Banaswadi,9431
+28,Kammanahalli,Kammanahalli,exact_normalized,1.0,False,False,Kammanahalli,2152
+29,Kacharkanahalli,Kacharakanahalli,spelling_variant,0.967741935483871,False,False,Kacharakanahalli,2704
+30,Kadugondanahalli,Kadugondanahalli,exact_normalized,1.0,False,False,Kadugondanahalli,2051
+31,Kushal Nagar,Kushal Nagar,exact_normalized,1.0,False,False,Kushal Nagar,1154
+32,Kaval Bairasandra,Kavalbyrasandra,spelling_variant,0.875,False,False,Kavalbyrasandra,7817
+33,Manorayanapalya,Manorayanapalya,exact_normalized,1.0,False,False,Manorayanapalya,3369
+34,Gangenahalli,Gangenahalli,exact_normalized,1.0,False,False,Gangenahalli,1169
+35,Aramane Nagara,Aramane Nagar,spelling_variant,0.9629629629629629,False,False,Aramane Nagar,2468
+36,Mattikere,Mathikere,spelling_variant,0.8888888888888888,False,False,Mathikere,1844
+37,Yeshwanthpura,Yeshwanthpur,spelling_variant,0.96,False,False,Yeshwanthpur,1339
+38,HMT Ward,H.M.T,spelling_variant,0.3076923076923077,False,False,H.M.T,2019
+39,Chokkasandra,Chokkasandra,exact_normalized,1.0,False,False,Chokkasandra,3114
+40,Dodda Bidarakallu,Dodda Bidarkallu,spelling_variant,0.9696969696969697,False,False,Dodda Bidarkallu,9760
+41,Peenya Industrial Area,Peenya Industrial Area,exact_normalized,1.0,False,False,Peenya Industrial Area,2501
+42,Lakshmi Devi Nagar,Lakshmidevi Nagar,spelling_variant,0.9714285714285714,False,False,Lakshmidevi Nagar,661
+43,Nandini Layout,Nandini Layout,exact_normalized,1.0,False,False,Nandini Layout,2438
+44,Marappana Palya,Marappana Palya,exact_normalized,1.0,False,False,Marappana Palya,1429
+45,Malleswaram,Malleshwaram,spelling_variant,0.9565217391304348,False,False,Malleshwaram,2869
+46,Jayachamarajendra Nagar,Jayachamarajendra Nagar,exact_normalized,1.0,False,False,Jayachamarajendra Nagar,2121
+47,Devara Jeevanahalli,Devarajeevanahalli,spelling_variant,0.972972972972973,False,False,Devarajeevanahalli,762
+48,Muneshwara Nagar,Muneshwara Nagar,exact_normalized,1.0,False,False,Muneshwara Nagar,760
+49,Lingarajapura,Lingarajapuram,spelling_variant,0.9629629629629629,False,False,Lingarajapuram,1811
+50,Benniganahalli,Benniganahalli,exact_normalized,1.0,False,False,Benniganahalli,4898
+51,Vijnanapura,Vijanapura,spelling_variant,0.9523809523809523,False,False,Vijanapura,2750
+52,K R Puram,K.R.Puram,exact_normalized,1.0,False,False,K.R.Puram,5451
+53,Basavanapura,Basavanapura,exact_normalized,1.0,False,False,Basavanapura,6686
+54,Hudi,Hoodi,spelling_variant,0.6666666666666666,False,False,Hoodi,10628
+55,Devasandra,Devasandra,exact_normalized,1.0,False,False,Devasandra,1464
+56,A Narayanapura,A.Narayanapura,exact_normalized,1.0,False,False,A.Narayanapura,2541
+57,C V Raman Nagar,C.V.Raman Nagar,exact_normalized,1.0,False,False,C.V.Raman Nagar,3129
+58,New Tippasandara,Newthippasandra,spelling_variant,0.9032258064516129,False,False,Newthippasandra,4586
+59,Maruthi Seva Nagar,Maruthi Seva Nagar,exact_normalized,1.0,False,False,Maruthi Seva Nagar,3857
+60,Sagayarapuram,Sagayapuram,spelling_variant,0.9166666666666666,False,False,Sagayapuram,1838
+61,S K Garden,S.K.Garden,exact_normalized,1.0,False,False,S.K.Garden,928
+62,Ramaswamy Palya,Ramaswamy Palya,exact_normalized,1.0,False,False,Ramaswamy Palya,1252
+63,Jayamahal,Jayamahal,exact_normalized,1.0,False,False,Jayamahal,1299
+64,Rajamahal Guttahalli,Rajamahal,spelling_variant,0.6206896551724138,False,False,Rajamahal,1619
+65,Kadu Malleshwar Ward,Subedarapalya,provisional_alias,,True,True,,2038
+66,Subramanya Nagar,Subramanya Nagar,exact_normalized,1.0,False,False,Subramanya Nagar,1664
+67,Nagapura,Nagapura,exact_normalized,1.0,False,False,Nagapura,3179
+68,Mahalakshimpuram,Mahalakshmipuram,spelling_variant,0.9375,False,False,Mahalakshmipuram,2141
+69,Laggere,Laggere,exact_normalized,1.0,False,False,Laggere,3002
+70,Rajagopal Nagar,Rajagopala Nagar,spelling_variant,0.967741935483871,False,False,Rajagopala Nagar,2190
+71,Hegganahalli,Hegganahalli,exact_normalized,1.0,False,False,Hegganahalli,2286
+72,Herohalli,Herohalli,exact_normalized,1.0,False,False,Herohalli,7943
+73,Kottegepalya,Kottigepalya,spelling_variant,0.9166666666666666,False,False,Kottigepalya,8445
+74,Shakthi Ganapathi Nagar,Shakthiganapathi Nagar,spelling_variant,0.9777777777777777,False,False,Shakthiganapathi Nagar,1710
+75,Shankar Matt,Shankaramata,spelling_variant,0.8333333333333334,False,False,Shankaramata,2016
+76,Gayithri Nagar,Gayathri Nagar,spelling_variant,0.9285714285714286,False,False,Gayathri Nagar,1543
+77,Dattatreya Temple,Dattathreya Temple,spelling_variant,0.9714285714285714,False,False,Dattathreya Temple,1924
+78,Pulikeshinagar,Pulikeshi Nagar,spelling_variant,0.9655172413793104,False,False,Pulikeshi Nagar,2641
+79,Sarvagna Nagar,Sarvagna Nagar,exact_normalized,1.0,False,False,Sarvagna Nagar,1842
+80,Hoysala Nagar,Hoysala Nagar,exact_normalized,1.0,False,False,Hoysala Nagar,5184
+81,Vijnana Nagar,Vignana Nagar,spelling_variant,0.9230769230769231,False,False,Vignana Nagar,5699
+82,Garudachar Playa,Garudacharpalya,spelling_variant,0.9032258064516129,False,False,Garudacharpalya,2793
+83,Kadugodi,Kadugodi,exact_normalized,1.0,False,False,Kadugodi,4484
+84,Hagadur,Hagadooru,spelling_variant,0.75,False,False,Hagadooru,6083
+85,Dodda Nekkundi,Doddanekkundi,spelling_variant,0.9629629629629629,False,False,Doddanekkundi,8967
+86,Marathahalli,Marathalli,spelling_variant,0.9090909090909091,False,False,Marathalli,2392
+87,HAL Airport,HAL Airport,exact_normalized,1.0,False,False,HAL Airport,1512
+88,Jeevanbhima Nagar,Jeevanbhima Nagar,exact_normalized,1.0,False,False,Jeevanbhima Nagar,4061
+89,Jogupalya,Jogupalya,exact_normalized,1.0,False,False,Jogupalya,2363
+90,Halsoor,Ulsoor,spelling_variant,0.7692307692307693,False,False,Ulsoor,1944
+91,Bharathi Nagar,Bharathi Nagar,exact_normalized,1.0,False,False,Bharathi Nagar,1610
+92,Shivaji Nagar,Shivaji Nagar,exact_normalized,1.0,False,False,Shivaji Nagar,1209
+93,Vasanth Nagar,Vasanth Nagar,exact_normalized,1.0,False,False,Vasanth Nagar,2120
+94,Gandhinagar,Gandhi Nagar,spelling_variant,0.9565217391304348,False,False,Gandhi Nagar,3182
+95,Subhash Nagar,Subhash Nagar,exact_normalized,1.0,False,False,Subhash Nagar,464
+96,Okalipuram,Okalipuram,exact_normalized,1.0,False,False,Okalipuram,722
+97,Dayananda Nagar,Dayananda Nagar,exact_normalized,1.0,False,False,Dayananda Nagar,749
+98,Prakash Nagar,Prakash Nagar,exact_normalized,1.0,False,False,Prakash Nagar,817
+99,Rajaji Nagar,Rajaji Nagar,exact_normalized,1.0,False,False,Rajaji Nagar,1910
+100,Basaveshwara Nagar,Basaveshwara Nagar,exact_normalized,1.0,False,False,Basaveshwara Nagar,1688
+101,Kamakshipalya,Kamakshipalya,exact_normalized,1.0,False,False,Kamakshipalya,1413
+102,Vrisabhavathi Nagar,Vrushabhavati Nagar,spelling_variant,0.8947368421052632,False,False,Vrushabhavati Nagar,831
+103,Kaveripura,Kaveripura,exact_normalized,1.0,False,False,Kaveripura,1365
+104,Govindaraja Nagar,Govindraja Nagara,spelling_variant,0.9411764705882353,False,False,Govindraja Nagara,1652
+105,Agrahara Dasarahalli,Agrahara Dasarahalli,exact_normalized,1.0,False,False,Agrahara Dasarahalli,1278
+106,Dr. Raj Kumar Ward,Dr.Rajkumar Ward,spelling_variant,0.9696969696969697,False,False,Dr.Rajkumar Ward,1534
+107,Shivanagara,Shiva Nagar,spelling_variant,0.9090909090909091,False,False,Shiva Nagar,1609
+108,Sriramamandir,Sri Rammandira,spelling_variant,0.8888888888888888,False,False,Sri Rammandira,2547
+109,Chickpete,Chikpete,spelling_variant,0.9411764705882353,False,False,Chikpete,5309
+110,Sampangiram Nagar,Sampangiram Nagar,exact_normalized,1.0,False,False,Sampangiram Nagar,3683
+111,Shantala Nagar,Shanthala Nagar,spelling_variant,0.9655172413793104,False,False,Shanthala Nagar,5379
+112,Domlur,Domlur,exact_normalized,1.0,False,False,Domlur,2317
+113,Konena Agrahara,Konena Agrahara,exact_normalized,1.0,False,False,Konena Agrahara,2855
+114,Agaram,Agaram,exact_normalized,1.0,False,False,Agaram,1239
+115,Vannarpet,Vannarpet,exact_normalized,1.0,False,False,Vannarpet,2344
+116,Nilasandra,Neelasandra,spelling_variant,0.8571428571428571,False,False,Neelasandra,903
+117,Shanthi Nagar,Shanthi Nagar,exact_normalized,1.0,False,False,Shanthi Nagar,2660
+118,Sudham Nagara,Sudam Nagar,spelling_variant,0.9166666666666666,False,False,Sudam Nagar,1836
+119,Dharmaraya Swamy Temple,Dharmarayaswamy Temple Ward,spelling_variant,0.88,False,False,Dharmarayaswamy Temple Ward,3080
+120,Cottonpete,Cottonpet,spelling_variant,0.9473684210526315,False,False,Cottonpet,1202
+121,Binnipete,Binnipet,spelling_variant,0.9411764705882353,False,False,Binnipet,872
+122,Kempapura Agrahara,Kempapura Agrahara,exact_normalized,1.0,False,False,Kempapura Agrahara,903
+123,Vijayanagar,Vijay Nagar,spelling_variant,0.9090909090909091,False,False,Vijay Nagar,2429
+124,Hosahalli,Hosahalli,exact_normalized,1.0,False,False,Hosahalli,2199
+125,Marenahalli,Marenahalli,exact_normalized,1.0,False,False,Marenahalli,1484
+126,Maruthi Mandir ward,Maruthi Mandira Ward,spelling_variant,0.9743589743589743,False,False,Maruthi Mandira Ward,1520
+127,Mudalapalya,Moodalapalya,spelling_variant,0.8695652173913043,False,False,Moodalapalya,1381
+128,Nagarabhavi,Nagarabhavi,exact_normalized,1.0,False,False,Nagarabhavi,2030
+129,Jnana Bharathi ward,Jnanabharathi Ward,spelling_variant,0.972972972972973,False,False,Jnanabharathi Ward,18323
+130,Ullalu,Ullalu,exact_normalized,1.0,False,False,Ullalu,10821
+131,Nayandahalli,Nayandanahalli,spelling_variant,0.9230769230769231,False,False,Nayandanahalli,1162
+132,Attiguppe,Attiguppe,exact_normalized,1.0,False,False,Attiguppe,4239
+133,Hampi Nagar,Hampi Nagar,exact_normalized,1.0,False,False,Hampi Nagar,3184
+134,Bapuji Nagar,Bapuji Nagar,exact_normalized,1.0,False,False,Bapuji Nagar,1600
+135,Padarayanapura,Padarayanapura,exact_normalized,1.0,False,False,Padarayanapura,465
+136,Jagajivanaramnagar,Jagajeevanram Nagar,spelling_variant,0.8648648648648649,False,False,Jagajeevanram Nagar,993
+137,Rayapuram,Rayapuram,exact_normalized,1.0,False,False,Rayapuram,663
+138,Chalavadipalya,Chalavadipalya,exact_normalized,1.0,False,False,Chalavadipalya,839
+139,K R Market,K.R.Market,exact_normalized,1.0,False,False,K.R.Market,1282
+140,Chamrajapet,Chamrajpet,spelling_variant,0.9523809523809523,False,False,Chamrajpet,2374
+141,Azad Nagar,Azad Nagar,exact_normalized,1.0,False,False,Azad Nagar,1153
+142,Sunkenahalli,Sunkenahalli,exact_normalized,1.0,False,False,Sunkenahalli,3854
+143,Vishveshwara Puram,Visvesvarapuram,spelling_variant,0.8484848484848485,False,False,Visvesvarapuram,3800
+144,Siddapura,Siddapura,exact_normalized,1.0,False,False,Siddapura,1212
+145,Hombegowda Nagara,Hombegowda Nagar,spelling_variant,0.9696969696969697,False,False,Hombegowda Nagar,3168
+146,Lakkasandra,Lakkasandra,exact_normalized,1.0,False,False,Lakkasandra,1150
+147,Adugodi,Adugodi,exact_normalized,1.0,False,False,Adugodi,1290
+148,Ejipura,Ejipura,exact_normalized,1.0,False,False,Ejipura,2853
+149,Varthuru,Varthur,spelling_variant,0.9333333333333333,False,False,Varthur,7848
+150,Bellanduru,Bellandur,spelling_variant,0.9473684210526315,False,False,Bellandur,13255
+151,Koramangala,Koramangala,exact_normalized,1.0,False,False,Koramangala,4659
+152,Suddagunte Palya,Sudduguntepalya,spelling_variant,0.9032258064516129,False,False,Sudduguntepalya,2066
+153,Jayanagar,Jayangar,spelling_variant,0.9411764705882353,False,False,Jayangar,4686
+154,Basavanagudi,Basavanagudi,exact_normalized,1.0,False,False,Basavanagudi,3738
+155,Hanumanth Nagar,Hanumantha Nagar,spelling_variant,0.967741935483871,False,False,Hanumantha Nagar,2119
+156,Srinagar,Sri Nagar,spelling_variant,0.9411764705882353,False,False,Sri Nagar,2662
+157,Gali Anjenaya Temple ward,Gali Anjaneya Swamy Temple Ward,spelling_variant,0.8214285714285714,False,False,Gali Anjaneya Swamy Temple Ward,1519
+158,Deepanjali Nagar,Deepanjali Nagar,exact_normalized,1.0,False,False,Deepanjali Nagar,1855
+159,Kengeri,Kengeri,exact_normalized,1.0,False,False,Kengeri,5453
+160,Rajarajeshwari Nagar,Rajarajeshwari Nagar,exact_normalized,1.0,False,False,Rajarajeshwari Nagar,17047
+161,Hosakerehalli,Hosakerehalli,exact_normalized,1.0,False,False,Hosakerehalli,2766
+162,Girinagar,Giri Nagar,spelling_variant,0.9473684210526315,False,False,Giri Nagar,5802
+163,Katriguppe,Katriguppe,exact_normalized,1.0,False,False,Katriguppe,3203
+164,Vidyapeeta ward,Vidyapeetha,spelling_variant,0.7692307692307693,False,False,Vidyapeetha,3279
+165,Ganesh Mandir ward,Ganeshmandira Ward,spelling_variant,0.9444444444444444,False,False,Ganeshmandira Ward,3075
+166,Karisandra,Karisandra,exact_normalized,1.0,False,False,Karisandra,1322
+167,Yediyur,Yadiyuru,spelling_variant,0.8,False,False,Yadiyuru,1646
+168,Pattabhiram Nagar,Pattabhiram Nagar,exact_normalized,1.0,False,False,Pattabhiram Nagar,4359
+169,Byrasandra,Byrasandra,exact_normalized,1.0,False,False,Byrasandra,2880
+170,Jayanagar East,Jayanagar East,exact_normalized,1.0,False,False,Jayanagar East,2517
+171,Gurappanapalya,Gurappanapalya,exact_normalized,1.0,False,False,Gurappanapalya,1642
+172,Madivala,Madiwala,spelling_variant,0.875,False,False,Madiwala,2815
+173,Jakkasandra,Jakkasandra,exact_normalized,1.0,False,False,Jakkasandra,1544
+174,HSR Layout,HSR Layout,exact_normalized,1.0,False,False,HSR Layout,10050
+175,Bommanahalli,Bommanahalli,exact_normalized,1.0,False,False,Bommanahalli,3443
+176,BTM Layout,BTM Layout,exact_normalized,1.0,False,False,BTM Layout,6588
+177,J P Nagar,J.P.Nagar,exact_normalized,1.0,False,False,J.P.Nagar,5626
+178,Sarakki,Sarakki,exact_normalized,1.0,False,False,Sarakki,4110
+179,Shakambari Nagar,Shakambari Nagar,exact_normalized,1.0,False,False,Shakambari Nagar,3611
+180,Banashankari Temple ward,Banashankari Temple Ward,exact_normalized,1.0,False,False,Banashankari Temple Ward,1656
+181,Kumaraswamy Layout,Kumaraswamy Layout,exact_normalized,1.0,False,False,Kumaraswamy Layout,5568
+182,Padmanabha Nagar,Padmanabha Nagar,exact_normalized,1.0,False,False,Padmanabha Nagar,4581
+183,Chikkalsandra,Chikkalasandra,spelling_variant,0.9629629629629629,False,False,Chikkalasandra,2656
+184,Uttarahalli,Uttarahalli,exact_normalized,1.0,False,False,Uttarahalli,12114
+185,Yelchenahalli,Yelachenahalli,spelling_variant,0.9629629629629629,False,False,Yelachenahalli,4837
+186,Jaraganahalli,Jaraganahalli,exact_normalized,1.0,False,False,Jaraganahalli,1545
+187,Puttenahalli,Puttenahalli,exact_normalized,1.0,False,False,Puttenahalli,3524
+188,Bilekhalli,Bilekahalli,spelling_variant,0.9523809523809523,False,False,Bilekahalli,5511
+189,Hongasandra,Hongasandra,exact_normalized,1.0,False,False,Hongasandra,2941
+190,Mangammanapalya,Mangammanapalya,exact_normalized,1.0,False,False,Mangammanapalya,4077
+191,Singasandra,Singasandra,exact_normalized,1.0,False,False,Singasandra,9194
+192,Begur,Begur,exact_normalized,1.0,False,False,Begur,16353
+193,Arakere,Arakere,exact_normalized,1.0,False,False,Arakere,7139
+194,Gottigere,Gottigere,exact_normalized,1.0,False,False,Gottigere,9472
+195,Konankunte,Konanakunte,spelling_variant,0.9523809523809523,False,False,Konanakunte,6409
+196,Anjanapura,Anjanapur,spelling_variant,0.9473684210526315,False,False,Anjanapur,4978
+197,Vasanthpura,Vasanthapura,spelling_variant,0.9565217391304348,False,False,Vasanthapura,9584
+198,Hemmigepura,Hemmigepura,exact_normalized,1.0,False,False,Hemmigepura,14396

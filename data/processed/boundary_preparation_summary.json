@@ -1,0 +1,42 @@
+{
+  "boundary_file": "data/raw/boundaries/806d6b9c-e8d9-4eb0-a3a3-b2ba68ec3cda.kml",
+  "crs_source": "EPSG:4326",
+  "crs_projected": "EPSG:32643",
+  "ward_count": 198,
+  "polygon_part_count": 204,
+  "invalid_geometries_repaired": 0,
+  "union_valid": true,
+  "union_area_sqkm_gis": 711.594319,
+  "bbox_lonlat_minx_miny_maxx_maxy": [
+    77.460103,
+    12.834012,
+    77.784051,
+    13.143666
+  ],
+  "representative_point_lonlat": [
+    77.62261029,
+    12.98829098
+  ],
+  "crosswalk_counts": {
+    "exact_normalized": 115,
+    "spelling_variant": 81,
+    "provisional_alias": 2
+  },
+  "provisional_alias_wards": [
+    {
+      "ward_no": 3,
+      "kml_ward_name": "Atturu",
+      "complaint_ward_label": "Someshwara"
+    },
+    {
+      "ward_no": 65,
+      "kml_ward_name": "Kadu Malleshwar Ward",
+      "complaint_ward_label": "Subedarapalya"
+    }
+  ],
+  "total_ward_area_sqkm_gis": 711.594319,
+  "total_perimeter_km_gis": 1890.118,
+  "complaint_labels_excluded": [
+    "NON Ward"
+  ]
+}

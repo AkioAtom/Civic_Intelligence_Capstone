@@ -1,0 +1,187 @@
+{
+  "groups_processed": [
+    "roads",
+    "landuse",
+    "amenity",
+    "shop",
+    "leisure",
+    "natural_water",
+    "transport"
+  ],
+  "ward_count": 198,
+  "all_groups_present": true,
+  "total_osm_road_length_km": 18528.28,
+  "total_osm_landuse_area_km2": 288.512,
+  "total_osm_water_area_km2": 27.75,
+  "total_osm_waterway_length_km": 675.375,
+  "total_osm_amenity_count": 26012,
+  "total_osm_shop_count": 11499,
+  "total_osm_transport_count": 8299,
+  "total_osm_bus_stop_count": 4726,
+  "building_footprints_included": false,
+  "building_footprints_exclusion_note": "Overpass count returned 811,072 building ways in the bbox; a full geometry download was judged infeasible for this capstone pipeline.",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "osm_retrieval_dates_utc": {
+    "roads": "2026-12-31T13:50:15+00:00",
+    "landuse": "2026-12-31T13:50:30+00:00",
+    "amenity": "2026-12-31T13:50:38+00:00",
+    "shop": "2026-12-31T13:50:53+00:00",
+    "leisure": "2026-12-31T13:51:01+00:00",
+    "natural_water": "2026-12-31T13:51:13+00:00",
+    "transport": "2026-12-31T13:51:21+00:00"
+  },
+  "overpass_timestamps_osm_base": {
+    "roads": "2026-12-31T13:47:53Z",
+    "landuse": "2026-12-31T13:48:58Z",
+    "amenity": "2026-12-31T13:48:58Z",
+    "shop": "2026-12-31T13:48:58Z",
+    "leisure": "2026-12-31T13:48:58Z",
+    "natural_water": "2026-12-31T13:48:58Z",
+    "transport": "2026-12-31T13:48:58Z"
+  },
+  "notes_by_group": {
+    "roads": {
+      "skipped": {},
+      "measure": "intersection length (km)",
+      "used_features": 154276,
+      "clipped_total_length_km": 18528.2804,
+      "highway_value_counts_top": {
+        "residential": 94810,
+        "service": 24453,
+        "footway": 14002,
+        "tertiary": 5627,
+        "secondary": 3236,
+        "living_street": 2299,
+        "primary": 2288,
+        "path": 1170,
+        "construction": 1158,
+        "steps": 1129,
+        "trunk": 982,
+        "track": 833,
+        "unclassified": 628,
+        "primary_link": 355,
+        "trunk_link": 287
+      }
+    },
+    "landuse": {
+      "skipped": {},
+      "measure": "intersection area (sq km) + unique-ward representative counts",
+      "used_polygon_features": 16212,
+      "clipped_landuse_area_km2": 288.512,
+      "assigned_counts": 16213,
+      "nearest_ward_fallbacks": 0,
+      "landuse_value_counts_top": {
+        "residential": 8171,
+        "commercial": 2445,
+        "construction": 1218,
+        "industrial": 760,
+        "grass": 543,
+        "religious": 520,
+        "recreation_ground": 447,
+        "orchard": 444,
+        "retail": 421,
+        "farmland": 375,
+        "cemetery": 276,
+        "education": 175
+      }
+    },
+    "amenity": {
+      "skipped": {},
+      "measure": "unique-ward representative counts",
+      "assigned_counts": 26012,
+      "nearest_ward_fallbacks": 0,
+      "amenity_value_counts_top": {
+        "restaurant": 3226,
+        "place_of_worship": 2134,
+        "bench": 1828,
+        "fast_food": 1759,
+        "school": 1481,
+        "bank": 1431,
+        "parking": 1278,
+        "cafe": 1151,
+        "atm": 1110,
+        "hospital": 1081,
+        "clinic": 1017,
+        "pharmacy": 993,
+        "parking_entrance": 745,
+        "fuel": 584,
+        "college": 515
+      }
+    },
+    "shop": {
+      "skipped": {},
+      "measure": "unique-ward representative counts",
+      "assigned_counts": 11499,
+      "nearest_ward_fallbacks": 0
+    },
+    "leisure": {
+      "skipped": {},
+      "measure": "unique-ward counts + green polygon intersection area (sq km)",
+      "used_polygon_features": 6024,
+      "clipped_green_area_km2": 19.7673,
+      "assigned_counts": 6714,
+      "nearest_ward_fallbacks": 0,
+      "leisure_value_counts_top": {
+        "park": 1838,
+        "pitch": 1353,
+        "swimming_pool": 1215,
+        "garden": 727,
+        "playground": 583,
+        "sports_centre": 423,
+        "fitness_centre": 255,
+        "fitness_station": 83,
+        "track": 40,
+        "picnic_table": 37,
+        "common": 25,
+        "stadium": 16
+      }
+    },
+    "natural_water": {
+      "skipped": {
+        "skipped_relation_no_buildable_polygon": 6
+      },
+      "measure": "water polygon area, waterway line length, unique-ward feature counts",
+      "used_water_polygon_features": 4601,
+      "used_waterway_features": 2479,
+      "clipped_water_area_km2": 27.7495,
+      "clipped_natural_green_area_km2": 62.8681,
+      "clipped_waterway_length_km": 675.375,
+      "assigned_water_features": 3613,
+      "assigned_counts": 3613,
+      "nearest_ward_fallbacks": 5,
+      "waterway_value_counts_top": {
+        "": 13290,
+        "drain": 2169,
+        "stream": 139,
+        "ditch": 40,
+        "river": 28,
+        "weir": 21,
+        "dam": 2,
+        "lock_gate": 1
+      }
+    },
+    "transport": {
+      "skipped": {
+        "skipped_relation_no_buildable_polygon": 1564
+      },
+      "measure": "unique-ward representative counts",
+      "assigned_counts": 8299,
+      "assigned_bus_stops": 4726,
+      "assigned_railway_features": 467,
+      "nearest_ward_fallbacks": 1,
+      "railway_value_counts_top": {
+        "": 4720,
+        "switch": 785,
+        "rail": 763,
+        "subway": 559,
+        "construction": 328,
+        "level_crossing": 231,
+        "subway_entrance": 220,
+        "stop": 200,
+        "buffer_stop": 152,
+        "platform": 142
+      }
+    }
+  },
+  "processing_elapsed_seconds": 31.5
+}

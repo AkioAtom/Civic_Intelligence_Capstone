@@ -1,0 +1,498 @@
+{
+  "phase": "F1",
+  "phase_name": "Historical-only forecasting baselines",
+  "generated_at_utc": "2026-12-31T14:16:42+00:00",
+  "python_version": "3.14.10",
+  "platform": "Linux-7.3.10-arch1-1-x86_64-with-glibc2.44",
+  "sklearn_version": "1.10.0",
+  "numpy_version": "2.6.0",
+  "pandas_version": "3.1.2",
+  "uses_osm_or_weather": false,
+  "random_state_hgb": 42,
+  "split": {
+    "train": [
+      "2020-02-08",
+      "2023-12-31"
+    ],
+    "validation": [
+      "2024-01-01",
+      "2024-12-31"
+    ],
+    "test": [
+      "2025-01-01",
+      "2025-06-19"
+    ],
+    "shuffle": false,
+    "test_used_for_training_or_selection": false
+  },
+  "feature_columns": [
+    "lag_1",
+    "lag_7",
+    "lag_14",
+    "lag_28",
+    "roll_mean_7",
+    "roll_mean_14",
+    "roll_mean_28",
+    "roll_max_7",
+    "day_of_week",
+    "month",
+    "is_weekend"
+  ],
+  "forbidden_features_never_used": [
+    "other-scenario target",
+    "complaint totals/full-period aggregates from ward_features",
+    "alias_applied / provisional_alias flags",
+    "OSM features",
+    "weather features (incl. same-day weather)"
+  ],
+  "baselines": {
+    "naive_lag1": "prediction = lag_1",
+    "naive_lag7": "prediction = lag_7",
+    "naive_mean28": "prediction = roll_mean_28",
+    "weekday_mean_train": "mean target by (ward_no, day_of_week) over training dates only"
+  },
+  "poisson_glm": {
+    "implementation": "sklearn.linear_model.PoissonRegressor",
+    "history_transform": "log1p then StandardScaler on the 8 historical features",
+    "calendar": "one-hot day_of_week and month (drop first); is_weekend passthrough",
+    "alpha_candidates": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "selection_metric": "validation mean Poisson deviance",
+    "max_iter": 1000,
+    "tol": 1e-06,
+    "scenarios": {
+      "alias_applied": {
+        "target_column": "complaint_count_alias_applied",
+        "selected_alpha": 0.01,
+        "selection_metric": "validation mean Poisson deviance",
+        "candidate_results": [
+          {
+            "alpha": 0.01,
+            "validation_MAE": 1.624854,
+            "validation_RMSE": 2.774249,
+            "validation_WAPE": 0.568796,
+            "validation_poisson_deviance": 1.780206,
+            "validation_bias_mean": 0.007985,
+            "fit_seconds": 3.08,
+            "n_iter": 63
+          },
+          {
+            "alpha": 0.1,
+            "validation_MAE": 1.619741,
+            "validation_RMSE": 2.753691,
+            "validation_WAPE": 0.567006,
+            "validation_poisson_deviance": 1.78197,
+            "validation_bias_mean": -0.018716,
+            "fit_seconds": 2.19,
+            "n_iter": 46
+          },
+          {
+            "alpha": 1.0,
+            "validation_MAE": 1.598614,
+            "validation_RMSE": 2.695204,
+            "validation_WAPE": 0.559611,
+            "validation_poisson_deviance": 1.794614,
+            "validation_bias_mean": -0.160335,
+            "fit_seconds": 0.95,
+            "n_iter": 22
+          },
+          {
+            "alpha": 10.0,
+            "validation_MAE": 1.798978,
+            "validation_RMSE": 3.172918,
+            "validation_WAPE": 0.62975,
+            "validation_poisson_deviance": 2.300301,
+            "validation_bias_mean": -0.751845,
+            "fit_seconds": 0.64,
+            "n_iter": 12
+          }
+        ],
+        "artifact": "models/baseline/poisson_alias_applied.joblib"
+      },
+      "alias_withheld": {
+        "target_column": "complaint_count_alias_withheld",
+        "selected_alpha": 0.01,
+        "selection_metric": "validation mean Poisson deviance",
+        "candidate_results": [
+          {
+            "alpha": 0.01,
+            "validation_MAE": 1.608458,
+            "validation_RMSE": 2.76092,
+            "validation_WAPE": 0.572414,
+            "validation_poisson_deviance": 1.7699,
+            "validation_bias_mean": 0.012514,
+            "fit_seconds": 3.49,
+            "n_iter": 71
+          },
+          {
+            "alpha": 0.1,
+            "validation_MAE": 1.602983,
+            "validation_RMSE": 2.73874,
+            "validation_WAPE": 0.570465,
+            "validation_poisson_deviance": 1.771236,
+            "validation_bias_mean": -0.014186,
+            "fit_seconds": 2.05,
+            "n_iter": 45
+          },
+          {
+            "alpha": 1.0,
+            "validation_MAE": 1.580391,
+            "validation_RMSE": 2.674242,
+            "validation_WAPE": 0.562425,
+            "validation_poisson_deviance": 1.782678,
+            "validation_bias_mean": -0.156028,
+            "fit_seconds": 0.78,
+            "n_iter": 20
+          },
+          {
+            "alpha": 10.0,
+            "validation_MAE": 1.782556,
+            "validation_RMSE": 3.1544,
+            "validation_WAPE": 0.634371,
+            "validation_poisson_deviance": 2.29642,
+            "validation_bias_mean": -0.745924,
+            "fit_seconds": 0.56,
+            "n_iter": 12
+          }
+        ],
+        "artifact": "models/baseline/poisson_alias_withheld.joblib"
+      }
+    }
+  },
+  "hgb_poisson": {
+    "implementation": "sklearn.ensemble.HistGradientBoostingRegressor",
+    "loss": "poisson",
+    "categorical_features": [
+      "day_of_week",
+      "month"
+    ],
+    "early_stopping": false,
+    "candidates": [
+      {
+        "name": "base",
+        "learning_rate": 0.05,
+        "max_iter": 300,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 50,
+        "l2_regularization": 1.0
+      },
+      {
+        "name": "lr03_it500",
+        "learning_rate": 0.03,
+        "max_iter": 500,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 50,
+        "l2_regularization": 1.0
+      },
+      {
+        "name": "lr08_it250",
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 50,
+        "l2_regularization": 1.0
+      },
+      {
+        "name": "leaves63",
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 50,
+        "l2_regularization": 1.0
+      },
+      {
+        "name": "leaf100_l2_5",
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 100,
+        "l2_regularization": 5.0
+      },
+      {
+        "name": "leaf20",
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "l2_regularization": 1.0
+      }
+    ],
+    "selection_metric": "validation mean Poisson deviance",
+    "scenarios": {
+      "alias_applied": {
+        "target_column": "complaint_count_alias_applied",
+        "selected_candidate": "lr03_it500",
+        "selected_params": {
+          "learning_rate": 0.03,
+          "max_iter": 500,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 50,
+          "l2_regularization": 1.0
+        },
+        "selection_metric": "validation mean Poisson deviance",
+        "candidate_results": [
+          {
+            "name": "base",
+            "learning_rate": 0.05,
+            "max_iter": 300,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0,
+            "validation_MAE": 1.583402,
+            "validation_RMSE": 2.698441,
+            "validation_WAPE": 0.554286,
+            "validation_poisson_deviance": 1.760721,
+            "validation_bias_mean": -0.162788,
+            "fit_seconds": 1.6,
+            "n_iter_": 300
+          },
+          {
+            "name": "lr03_it500",
+            "learning_rate": 0.03,
+            "max_iter": 500,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0,
+            "validation_MAE": 1.581702,
+            "validation_RMSE": 2.694971,
+            "validation_WAPE": 0.55369,
+            "validation_poisson_deviance": 1.759054,
+            "validation_bias_mean": -0.162508,
+            "fit_seconds": 2.46,
+            "n_iter_": 500
+          },
+          {
+            "name": "lr08_it250",
+            "learning_rate": 0.08,
+            "max_iter": 250,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0,
+            "validation_MAE": 1.587362,
+            "validation_RMSE": 2.707932,
+            "validation_WAPE": 0.555672,
+            "validation_poisson_deviance": 1.768465,
+            "validation_bias_mean": -0.162247,
+            "fit_seconds": 1.21,
+            "n_iter_": 250
+          },
+          {
+            "name": "leaves63",
+            "learning_rate": 0.05,
+            "max_iter": 400,
+            "max_leaf_nodes": 63,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0,
+            "validation_MAE": 1.594736,
+            "validation_RMSE": 2.722558,
+            "validation_WAPE": 0.558253,
+            "validation_poisson_deviance": 1.778419,
+            "validation_bias_mean": -0.169713,
+            "fit_seconds": 2.2,
+            "n_iter_": 400
+          },
+          {
+            "name": "leaf100_l2_5",
+            "learning_rate": 0.05,
+            "max_iter": 400,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 100,
+            "l2_regularization": 5.0,
+            "validation_MAE": 1.585024,
+            "validation_RMSE": 2.702756,
+            "validation_WAPE": 0.554853,
+            "validation_poisson_deviance": 1.763912,
+            "validation_bias_mean": -0.165382,
+            "fit_seconds": 1.64,
+            "n_iter_": 400
+          },
+          {
+            "name": "leaf20",
+            "learning_rate": 0.05,
+            "max_iter": 400,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 20,
+            "l2_regularization": 1.0,
+            "validation_MAE": 1.585023,
+            "validation_RMSE": 2.704207,
+            "validation_WAPE": 0.554853,
+            "validation_poisson_deviance": 1.764006,
+            "validation_bias_mean": -0.167188,
+            "fit_seconds": 1.5,
+            "n_iter_": 400
+          }
+        ],
+        "artifact": "models/baseline/hgb_alias_applied.joblib"
+      },
+      "alias_withheld": {
+        "target_column": "complaint_count_alias_withheld",
+        "selected_candidate": "lr03_it500",
+        "selected_params": {
+          "learning_rate": 0.03,
+          "max_iter": 500,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 50,
+          "l2_regularization": 1.0
+        },
+        "selection_metric": "validation mean Poisson deviance",
+        "candidate_results": [
+          {
+            "name": "base",
+            "learning_rate": 0.05,
+            "max_iter": 300,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0,
+            "validation_MAE": 1.561726,
+            "validation_RMSE": 2.675914,
+            "validation_WAPE": 0.555783,
+            "validation_poisson_deviance": 1.741352,
+            "validation_bias_mean": -0.165195,
+            "fit_seconds": 1.53,
+            "n_iter_": 300
+          },
+          {
+            "name": "lr03_it500",
+            "learning_rate": 0.03,
+            "max_iter": 500,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0,
+            "validation_MAE": 1.559553,
+            "validation_RMSE": 2.669808,
+            "validation_WAPE": 0.55501,
+            "validation_poisson_deviance": 1.737988,
+            "validation_bias_mean": -0.163099,
+            "fit_seconds": 2.43,
+            "n_iter_": 500
+          },
+          {
+            "name": "lr08_it250",
+            "learning_rate": 0.08,
+            "max_iter": 250,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0,
+            "validation_MAE": 1.566214,
+            "validation_RMSE": 2.686925,
+            "validation_WAPE": 0.55738,
+            "validation_poisson_deviance": 1.749351,
+            "validation_bias_mean": -0.166527,
+            "fit_seconds": 1.11,
+            "n_iter_": 250
+          },
+          {
+            "name": "leaves63",
+            "learning_rate": 0.05,
+            "max_iter": 400,
+            "max_leaf_nodes": 63,
+            "min_samples_leaf": 50,
+            "l2_regularization": 1.0,
+            "validation_MAE": 1.569005,
+            "validation_RMSE": 2.68891,
+            "validation_WAPE": 0.558373,
+            "validation_poisson_deviance": 1.752171,
+            "validation_bias_mean": -0.16022,
+            "fit_seconds": 2.33,
+            "n_iter_": 400
+          },
+          {
+            "name": "leaf100_l2_5",
+            "learning_rate": 0.05,
+            "max_iter": 400,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 100,
+            "l2_regularization": 5.0,
+            "validation_MAE": 1.563952,
+            "validation_RMSE": 2.677909,
+            "validation_WAPE": 0.556575,
+            "validation_poisson_deviance": 1.74284,
+            "validation_bias_mean": -0.159096,
+            "fit_seconds": 1.54,
+            "n_iter_": 400
+          },
+          {
+            "name": "leaf20",
+            "learning_rate": 0.05,
+            "max_iter": 400,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 20,
+            "l2_regularization": 1.0,
+            "validation_MAE": 1.56373,
+            "validation_RMSE": 2.681195,
+            "validation_WAPE": 0.556496,
+            "validation_poisson_deviance": 1.745485,
+            "validation_bias_mean": -0.166527,
+            "fit_seconds": 1.43,
+            "n_iter_": 400
+          }
+        ],
+        "artifact": "models/baseline/hgb_alias_withheld.joblib"
+      }
+    }
+  },
+  "weekday_baseline": {
+    "scenarios": {
+      "alias_applied": {
+        "rows": 1386,
+        "computed_from": "training split 2020-02-08..2023-12-31 only",
+        "global_train_mean": 1.5355877822497639,
+        "ward_3_train_mean": 4.475052705551652,
+        "ward_65_train_mean": 0.8383696416022488
+      },
+      "alias_withheld": {
+        "rows": 1386,
+        "computed_from": "training split 2020-02-08..2023-12-31 only",
+        "global_train_mean": 1.508752315849997,
+        "ward_3_train_mean": 0.0,
+        "ward_65_train_mean": 0.0
+      }
+    }
+  },
+  "rows": {
+    "alias_applied": {
+      "target_column": "complaint_count_alias_applied",
+      "train_dates_rows_raw": 281754,
+      "train_rows_usable": 276210,
+      "train_rows_dropped_missing_28d_history": 5544,
+      "validation_rows": 72468,
+      "test_rows_not_touched_in_training": 33660,
+      "train_target_sum": 432658.0,
+      "validation_target_sum": 207016.0
+    },
+    "alias_withheld": {
+      "target_column": "complaint_count_alias_withheld",
+      "train_dates_rows_raw": 281754,
+      "train_rows_usable": 276210,
+      "train_rows_dropped_missing_28d_history": 5544,
+      "validation_rows": 72468,
+      "test_rows_not_touched_in_training": 33660,
+      "train_target_sum": 425097.0,
+      "validation_target_sum": 203632.0
+    }
+  },
+  "all_models": [
+    "naive_lag1",
+    "naive_lag7",
+    "naive_mean28",
+    "weekday_mean_train",
+    "poisson_glm",
+    "hgb_poisson"
+  ],
+  "artifacts": [
+    "feature_schema.json",
+    "feature_summary.json",
+    "features_alias_applied.csv.gz",
+    "features_alias_withheld.csv.gz",
+    "hgb_alias_applied.joblib",
+    "hgb_alias_withheld.joblib",
+    "poisson_alias_applied.joblib",
+    "poisson_alias_withheld.joblib",
+    "weekday_averages_alias_applied.csv",
+    "weekday_averages_alias_withheld.csv"
+  ]
+}

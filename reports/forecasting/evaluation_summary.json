@@ -1,0 +1,103 @@
+{
+  "generated_at_utc": "2026-12-31T14:23:13+00:00",
+  "phase": "F1",
+  "targets": {
+    "alias_applied": "complaint_count_alias_applied",
+    "alias_withheld": "complaint_count_alias_withheld"
+  },
+  "splits": {
+    "train": [
+      "2020-02-08",
+      "2023-12-31"
+    ],
+    "validation": [
+      "2024-01-01",
+      "2024-12-31"
+    ],
+    "test": [
+      "2025-01-01",
+      "2025-06-19"
+    ],
+    "shuffle": false,
+    "test_used_for_training_or_selection": false
+  },
+  "evaluation_rows_per_scenario": 636768,
+  "evaluation_rows_total": 1273536,
+  "thresholds": {
+    "high_demand_ward_day_ge": 10,
+    "city_high_demand_ge_train_p95": {
+      "alias_applied": 455.7999999999997,
+      "alias_withheld": 448.0
+    },
+    "zero_actual_city_dates_in_eval": {
+      "alias_applied": {
+        "validation": [
+          "2024-08-30",
+          "2024-08-31",
+          "2024-09-01",
+          "2024-09-02"
+        ],
+        "test": []
+      },
+      "alias_withheld": {
+        "validation": [
+          "2024-08-30",
+          "2024-08-31",
+          "2024-09-01",
+          "2024-09-02"
+        ],
+        "test": []
+      }
+    },
+    "zero_actual_city_dates_all": [
+      "2023-02-20",
+      "2024-08-30",
+      "2024-08-31",
+      "2024-09-01",
+      "2024-09-02"
+    ]
+  },
+  "selected_models": {
+    "poisson_glm": {
+      "alias_applied": 0.01,
+      "alias_withheld": 0.01
+    },
+    "hgb_poisson": {
+      "alias_applied": "lr03_it500",
+      "alias_withheld": "lr03_it500"
+    }
+  },
+  "model_descriptions": {
+    "naive_lag1": "Previous-day naive baseline (lag 1)",
+    "naive_lag7": "Previous-week same-day baseline (lag 7)",
+    "naive_mean28": "Previous-28-day average baseline",
+    "weekday_mean_train": "Historical weekday average from training data only",
+    "poisson_glm": "Poisson GLM (scikit-learn PoissonRegressor, one-hot day-of-week/month)",
+    "hgb_poisson": "HistGradientBoostingRegressor with Poisson loss"
+  },
+  "outputs": {
+    "predictions": [
+      "models/baseline/predictions_alias_applied.csv.gz",
+      "models/baseline/predictions_alias_withheld.csv.gz"
+    ],
+    "metrics_overall": "reports/forecasting/metrics_overall.csv",
+    "ward_performance": "reports/forecasting/ward_performance.csv",
+    "monthly_citywide_series": "reports/forecasting/monthly_citywide_series.csv",
+    "slice_metrics": "reports/forecasting/slice_metrics.csv",
+    "city_zero_days_analysis": "reports/forecasting/city_zero_days_analysis.csv",
+    "alias_sensitivity_overall": "reports/forecasting/alias_sensitivity_overall.csv",
+    "alias_sensitivity_wards_3_65": "reports/forecasting/alias_sensitivity_wards_3_65.csv",
+    "alias_city_sensitivity": "reports/forecasting/alias_city_sensitivity.csv"
+  },
+  "plot_files": [
+    "reports/forecasting/figures/fig_city_daily_actual_vs_pred_alias_applied.png",
+    "reports/forecasting/figures/fig_city_daily_actual_vs_pred_alias_withheld.png",
+    "reports/forecasting/figures/fig_monthly_citywide_actual_vs_pred_alias_applied.png",
+    "reports/forecasting/figures/fig_monthly_citywide_actual_vs_pred_alias_withheld.png",
+    "reports/forecasting/figures/fig_ward_totals_actual_vs_pred_alias_applied.png",
+    "reports/forecasting/figures/fig_residual_diagnostics_alias_applied.png",
+    "reports/forecasting/figures/fig_alias_impact_wards_3_65.png",
+    "reports/forecasting/figures/fig_error_by_actual_bin_alias_applied.png"
+  ],
+  "runtime_seconds": 15.82
+}

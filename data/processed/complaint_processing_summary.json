@@ -1,0 +1,79 @@
+{
+  "total_rows": 766648,
+  "unique_complaint_ids": 766648,
+  "duplicate_complaint_ids": 0,
+  "overall_min_datetime": "2020-02-08 01:01:00",
+  "overall_max_datetime": "2025-06-19 12:59:00",
+  "unique_ward_labels": 199,
+  "regular_ward_labels": 198,
+  "excluded_non_ward_rows": 2,
+  "excluded_non_ward_dates": [
+    "2025-05-15",
+    "2025-05-22"
+  ],
+  "excluded_non_ward_complaint_ids": [
+    "20741953",
+    "20735198"
+  ],
+  "alias_applied_rows_assigned_to_wards": 766646,
+  "alias_applied_rows_unassigned": 2,
+  "alias_withheld_rows_assigned_to_wards": 753232,
+  "alias_withheld_rows_unassigned": 13416,
+  "provisional_alias_labels": [
+    "Someshwara",
+    "Subedarapalya"
+  ],
+  "provisional_alias_rows_withheld": 13414,
+  "counts_identical_for_all_non_alias_wards": true,
+  "daily_nonzero_date_ward_rows": 251038,
+  "file_audit": [
+    {
+      "source_file": "data/raw/bbmp/413fa9ec-8d06-4ecb-884e-1436c5a0f5dd.csv",
+      "rows": 91620,
+      "min_datetime": "2020-02-08 01:01:00",
+      "max_datetime": "2020-12-31 12:57:00",
+      "unique_ward_labels": 198,
+      "n_null_grievance_status": 3
+    },
+    {
+      "source_file": "data/raw/bbmp/9e7e6892-06b6-4fdc-967a-e4787562f155.csv",
+      "rows": 103504,
+      "min_datetime": "2021-01-01 01:04:00",
+      "max_datetime": "2021-12-31 12:58:00",
+      "unique_ward_labels": 198,
+      "n_null_grievance_status": 17
+    },
+    {
+      "source_file": "data/raw/bbmp/b4dd8dd1-1628-4f35-9247-ef5afaad214d.csv",
+      "rows": 118394,
+      "min_datetime": "2022-01-01 01:07:00",
+      "max_datetime": "2022-12-31 12:59:00",
+      "unique_ward_labels": 198,
+      "n_null_grievance_status": 0
+    },
+    {
+      "source_file": "data/raw/bbmp/d4419a76-e2af-44b3-aa25-369c85126f0f.csv",
+      "rows": 119140,
+      "min_datetime": "2023-01-01 01:18:00",
+      "max_datetime": "2023-12-31 12:03:00",
+      "unique_ward_labels": 198,
+      "n_null_grievance_status": 0
+    },
+    {
+      "source_file": "data/raw/bbmp/82f88d50-71c5-4203-92ac-5ccb5cabc7a2.csv",
+      "rows": 207016,
+      "min_datetime": "2024-01-01 01:00:00",
+      "max_datetime": "2024-12-31 12:59:00",
+      "unique_ward_labels": 198,
+      "n_null_grievance_status": 0
+    },
+    {
+      "source_file": "data/raw/bbmp/b0d6e9ff-5eef-48bf-ba86-985dbe8112d1.csv",
+      "rows": 126974,
+      "min_datetime": "2025-01-01 01:00:00",
+      "max_datetime": "2025-06-19 12:59:00",
+      "unique_ward_labels": 199,
+      "n_null_grievance_status": 54
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+exclusion_reason,Complaint ID,Category,Sub Category,Grievance Date (original string),Ward Name,Grievance Status,Staff Name,source_file
+No ward assignable; label is NON Ward; excluded from ward aggregation per Phase A decision,20741953,E khata / Khata services,Technical Issue In Ekhata,2025-05-22 11:23:00.000000000,NON Ward,Closed,Santhosh/RI,b0d6e9ff-5eef-48bf-ba86-985dbe8112d1.csv
+No ward assignable; label is NON Ward; excluded from ward aggregation per Phase A decision,20735198,E khata / Khata services,Technical Issue In Ekhata,2025-05-15 05:47:00.000000000,NON Ward,Closed,Santhosh/RI,b0d6e9ff-5eef-48bf-ba86-985dbe8112d1.csv

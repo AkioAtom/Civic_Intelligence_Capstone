@@ -1,0 +1,59 @@
+{
+  "feature_columns": [
+    "lag_1",
+    "lag_7",
+    "lag_14",
+    "lag_28",
+    "roll_mean_7",
+    "roll_mean_14",
+    "roll_mean_28",
+    "roll_max_7",
+    "day_of_week",
+    "month",
+    "is_weekend"
+  ],
+  "history_features": [
+    "lag_1",
+    "lag_7",
+    "lag_14",
+    "lag_28",
+    "roll_mean_7",
+    "roll_mean_14",
+    "roll_mean_28",
+    "roll_max_7"
+  ],
+  "categorical_model_features": [
+    "day_of_week",
+    "month"
+  ],
+  "models": {
+    "baselines": [
+      "naive_lag1",
+      "naive_lag7",
+      "naive_mean28",
+      "weekday_mean_train"
+    ],
+    "machine_learning": [
+      "poisson_glm",
+      "hgb_poisson"
+    ],
+    "all": [
+      "naive_lag1",
+      "naive_lag7",
+      "naive_mean28",
+      "weekday_mean_train",
+      "poisson_glm",
+      "hgb_poisson"
+    ]
+  },
+  "targets": {
+    "alias_applied": "complaint_count_alias_applied",
+    "alias_withheld": "complaint_count_alias_withheld"
+  },
+  "not_used": [
+    "OSM",
+    "weather",
+    "alias flags",
+    "full-period complaint aggregates"
+  ]
+}

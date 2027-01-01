@@ -1,0 +1,199 @@
+ward_no,kml_ward_name,pop_ward_name_raw,pop_total,pop_male,pop_female,pop_sc,pop_sc_male,pop_sc_female,pop_st,pop_st_male,pop_st_female,pop_assembly_constituency,pop_sex_sum_check,pop_sc_components_check,pop_st_components_check,supp_ward_name_raw,supp_area_sqkm_csv,supp_road_length_km_csv,pop_name_exact,pop_name_norm_match,pop_name_similarity,supp_name_exact,supp_name_norm_match,supp_name_similarity
+1,Kempegowda Ward,Kempegowda Ward,34783,18197,16586,2816,1430,1386,1097,549,548,150-YELAHANKA,0,0,0,Kempegowda Ward,10.9,86,True,True,1.0,True,True,1.0
+2,Chowdeswari Ward,Chowdeswari Ward,36602,19060,17542,3941,1998,1943,810,404,406,150-YELAHANKA,0,0,0,Chowdeswari Ward,6.5,72,True,True,1.0,True,True,1.0
+3,Atturu,Atturu,58129,30799,27330,6480,3359,3121,1859,963,896,150-YELAHANKA,0,0,0,Atturu,8.8,169,True,True,1.0,True,True,1.0
+4,Yelahanka Satellite Town,Yelahanka Satellite Town,41986,21799,20187,6319,3199,3120,1065,549,516,150-YELAHANKA,0,0,0,Yelahanka Satellite Town,4.6,86,True,True,1.0,True,True,1.0
+5,Jakkuru,Jakkuru,52025,27269,24756,6423,3216,3207,973,490,483,152-BYATARAYANAPURA,0,0,0,Jakkuru,23.5,349,True,True,1.0,True,True,1.0
+6,Thanisandra,Thanisandra,71855,37680,34175,6894,3483,3411,1540,820,720,152-BYATARAYANAPURA,0,0,0,Thanisandra,10.0,235,True,True,1.0,True,True,1.0
+7,Byatarayanapura,Byatarayanapura,72154,37923,34231,6152,3141,3011,2959,1562,1397,152-BYATARAYANAPURA,0,0,0,Byatarayanapura,10.0,144,True,True,1.0,True,True,1.0
+8,Kodigehalli,Kodigehalli,47546,24954,22592,4789,2467,2322,1026,535,491,152-BYATARAYANAPURA,0,0,0,Kodigehalli,3.8,84,True,True,1.0,True,True,1.0
+9,Vidyaranyapura,Vidyaranyapura,57195,29382,27813,4913,2507,2406,1143,592,551,152-BYATARAYANAPURA,0,0,0,Vidyaranyapura,9.9,130,True,True,1.0,True,True,1.0
+10,Dodda Bommasandra,Dodda Bommasandra,36396,20076,16320,3669,1877,1792,660,328,332,152-BYATARAYANAPURA,0,0,0,Dodda Bommasandra,4.2,51,True,True,1.0,True,True,1.0
+11,Kuvempu Nagar,Kuvempu Nagar,37128,18962,18166,10314,5132,5182,1099,559,540,152-BYATARAYANAPURA,0,0,0,Kuvempu Nagar,7.1,95,True,True,1.0,True,True,1.0
+12,Shettihalli,Shettihalli,61071,32175,28896,10377,5290,5087,1624,842,782,155-DASARAHALLI,0,0,0,Shettihalli,8.1,144,True,True,1.0,True,True,1.0
+13,Mallasandra,Mallasandra,41482,21976,19506,4441,2281,2160,917,488,429,155-DASARAHALLI,0,0,0,Mallasandra,1.3,40,True,True,1.0,True,True,1.0
+14,Bagalakunte,Bagalakunte,65113,34008,31105,3708,1903,1805,1971,994,977,155-DASARAHALLI,0,0,0,Bagalakunte,4.3,123,True,True,1.0,True,True,1.0
+15,T Dasarahalli,T Dasarahalli,33042,17783,15259,2365,1238,1127,650,347,303,155-DASARAHALLI,0,0,0,T Dasarahalli,0.9,29,True,True,1.0,True,True,1.0
+16,Jalahalli,Jalahalli,37959,20285,17674,9010,4482,4528,1416,730,686,154-RAJARAJESHWARI NAGAR,0,0,0,Jalahalli,5.2,36,True,True,1.0,True,True,1.0
+17,J P Park,J P Park,49610,25404,24206,4515,2373,2142,1286,659,627,154-RAJARAJESHWARI NAGAR,0,0,0,J P Park,2.0,52,True,True,1.0,True,True,1.0
+18,Radhakrishna Temple Ward,Radhakrishna Temple Ward,35122,18075,17047,3883,1985,1898,741,389,352,158-HEBBAL,0,0,0,Radhakrishna Temple Ward,1.9,54,True,True,1.0,True,True,1.0
+19,Sanjaya Nagar,Sanjaya Nagar,32491,16697,15794,1754,886,868,477,250,227,158-HEBBAL,0,0,0,Sanjaya Nagar,1.5,44,True,True,1.0,True,True,1.0
+20,Ganga Nagar,Ganga Nagar,27361,13973,13388,3773,1868,1905,501,258,243,158-HEBBAL,0,0,0,Ganga Nagar,2.3,31,True,True,1.0,True,True,1.0
+21,Hebbala,Hebbala,32516,16791,15725,4294,2214,2080,765,395,370,158-HEBBAL,0,0,0,Hebbala,1.2,36,True,True,1.0,True,True,1.0
+22,Vishwanath Nagenahalli,Vishwanath Nagenahalli,51592,26928,24664,4145,2119,2026,667,346,321,158-HEBBAL,0,0,0,Vishwanath Nagenahalli,1.5,51,True,True,1.0,True,True,1.0
+23,Nagavara,Nagavara,60483,30930,29553,6567,3268,3299,574,299,275,160-SARVARGNA NAGAR,0,0,0,Nagavara,2.1,65,True,True,1.0,True,True,1.0
+24,HBR Layout,HBR Layout,58967,30219,28748,7435,3774,3661,1313,683,630,160-SARVARGNA NAGAR,0,0,0,HBR Layout,4.6,119,True,True,1.0,True,True,1.0
+25,Horamavu,Horamavu,95368,49512,45856,12171,6180,5991,1699,918,781,151-K.R.PURA,0,0,0,Horamavu,17.5,341,True,True,1.0,True,True,1.0
+26,Ramamurthy Nagar,Ramamurthy Nagar,47358,24328,23030,6691,3355,3336,1033,526,507,151-K.R.PURA,0,0,0,Ramamurthy Nagar,7.3,144,True,True,1.0,True,True,1.0
+27,Banasavadi,Banasavadi,51268,25932,25336,6116,3133,2983,907,468,439,160-SARVARGNA NAGAR,0,0,0,Banasavadi,3.4,101,True,True,1.0,True,True,1.0
+28,Kammanahalli,Kammanahalli,47074,23710,23364,7287,3680,3607,926,473,453,160-SARVARGNA NAGAR,0,0,0,Kammanahalli,1.0,43,True,True,1.0,True,True,1.0
+29,Kacharkanahalli,Kacharkanahalli,33588,16820,16768,3100,1615,1485,429,209,220,160-SARVARGNA NAGAR,0,0,0,Kacharkanahalli,1.7,55,True,True,1.0,True,True,1.0
+30,Kadugondanahalli,Kadugondanahalli,45748,23145,22603,5410,2683,2727,1418,720,698,160-SARVARGNA NAGAR,0,0,0,Kadugondanahalli,0.7,32,True,True,1.0,True,True,1.0
+31,Kushal Nagar,Kushal Nagar,41936,21320,20616,5327,2664,2663,582,299,283,159-PULAKESHI NAGAR (SC),0,0,0,Kushal Nagar,0.6,28,True,True,1.0,True,True,1.0
+32,Kaval Bairasandra,Kaval Bairasandra,39334,19877,19457,4621,2330,2291,709,358,351,159-PULAKESHI NAGAR (SC),0,0,0,Kaval Bairasandra,1.6,50,True,True,1.0,True,True,1.0
+33,Manorayanapalya,Manorayanapalya,47926,24755,23171,1932,990,942,546,281,265,158-HEBBAL,0,0,0,Manorayana Palya,0.8,33,True,True,1.0,False,False,0.967741935483871
+34,Gangenahalli,Gangenahalli,24308,12417,11891,2988,1509,1479,339,170,169,158-HEBBAL,0,0,0,Gangenahalli,1.1,20,True,True,1.0,True,True,1.0
+35,Aramane Nagara,Aramane Nagara,36738,19369,17369,3429,1779,1650,657,338,319,157-MALLESWARAM,0,0,0,Aramane Nagara,7.5,57,True,True,1.0,True,True,1.0
+36,Mattikere,Mattikere,37036,19134,17902,4769,2389,2380,763,392,371,157-MALLESWARAM,0,0,0,Mattikere,0.9,32,True,True,1.0,True,True,1.0
+37,Yeshwanthpura,Yeshwanthpura,41107,21293,19814,4031,2014,2017,577,294,283,154-RAJARAJESHWARI NAGAR,0,0,0,Yeshwanthpura,0.8,25,True,True,1.0,True,True,1.0
+38,HMT Ward,HMT Ward,36879,19332,17547,6281,3200,3081,1447,752,695,154-RAJARAJESHWARI NAGAR,0,0,0,HMT Ward,5.2,74,True,True,1.0,True,True,1.0
+39,Chokkasandra,Chokkasandra,59289,32904,26385,4132,2211,1921,1830,1021,809,155-DASARAHALLI,0,0,0,Chokkasandra,3.8,75,True,True,1.0,True,True,1.0
+40,Dodda Bidarakallu,Dodda Bidarakallu,72794,38471,34323,6241,3210,3031,3556,1837,1719,153-YESHVANTHAPURA,0,0,0,Dodda Bidarakallu,12.9,282,True,True,1.0,True,True,1.0
+41,Peenya Industrial Area,Peenya Industrial Area,57814,31652,26162,3715,1958,1757,1601,888,713,155-DASARAHALLI,0,0,0,Peenya Industrial Area,5.5,90,True,True,1.0,True,True,1.0
+42,Lakshmi Devi Nagar,Lakshmi Devi Nagar,41352,21707,19645,8353,4218,4135,1203,650,553,154-RAJARAJESHWARI NAGAR,0,0,0,Lakshmi Devi Nagar,1.5,36,True,True,1.0,True,True,1.0
+43,Nandini Layout,Nandini Layout,51200,26617,24583,5856,2965,2891,993,516,477,156-MAHALAXMI LAYOUT,0,0,0,Nandini Layout,1.4,49,True,True,1.0,True,True,1.0
+44,Marappana Palya,Marappana Palya,40212,20754,19458,6767,3431,3336,653,328,325,156-MAHALAXMI LAYOUT,0,0,0,Marappana Palya,2.0,52,True,True,1.0,True,True,1.0
+45,Malleswaram,Malleswaram,34196,17527,16669,2907,1465,1442,612,308,304,157-MALLESWARAM,0,0,0,Malleshwaram,1.8,34,True,True,1.0,False,False,0.9565217391304348
+46,Jayachamarajendra Nagar,Jayachamarajendra  Nagar,31449,16046,15403,2633,1334,1299,284,143,141,158-HEBBAL,0,0,0,Jayachamarajendra Nagar,0.9,29,False,True,1.0,True,True,1.0
+47,Devara Jeevanahalli,Devara Jeevanahalli,42135,21936,20199,7645,3859,3786,418,212,206,159-PULAKESHI NAGAR (SC),0,0,0,Devara Jeevanahalli,1.4,28,True,True,1.0,True,True,1.0
+48,Muneshwara Nagar,Muneshwara Nagar,35814,18235,17579,7118,3605,3513,425,219,206,159-PULAKESHI NAGAR (SC),0,0,0,Muneshwara Nagar,0.5,21,True,True,1.0,True,True,1.0
+49,Lingarajapura,Lingarajapura,37955,19056,18899,6579,3301,3278,1419,719,700,160-SARVARGNA NAGAR,0,0,0,Lingarajapura,0.9,36,True,True,1.0,True,True,1.0
+50,Benniganahalli,Benniganahalli,49094,26406,22688,10790,5471,5319,1225,674,551,161-C.V. RAMAN NAGAR (SC),0,0,0,Benniganahalli,4.9,64,True,True,1.0,True,True,1.0
+51,Vijnanapura,Vijnanapura,46159,23667,22492,10819,5491,5328,755,379,376,151-K.R.PURA,0,0,0,Vijnanapura,2.1,55,True,True,1.0,True,True,1.0
+52,K R Puram,K R Puram,35168,18081,17087,3563,1792,1771,933,499,434,151-K.R.PURA,0,0,0,KR Puram,4.8,83,True,True,1.0,False,False,0.9411764705882353
+53,Basavanapura,Basavanapura,48585,25140,23445,7476,3778,3698,1008,537,471,151-K.R.PURA,0,0,0,Basavanapura,6.3,126,True,True,1.0,True,True,1.0
+54,Hudi,Hudi,50191,28201,21990,6964,3610,3354,1132,639,493,174-MAHADEVAPURA (SC),0,0,0,Hudi,15.0,197,True,True,1.0,True,True,1.0
+55,Devasandra,Devasandra,33946,18302,15644,4851,2513,2338,771,434,337,151-K.R.PURA,0,0,0,Devasandra,3.5,45,True,True,1.0,True,True,1.0
+56,A Narayanapura,A Narayanapura,43443,22637,20806,8354,4233,4121,622,315,307,151-K.R.PURA,0,0,0,A Narayanapura,2.1,52,True,True,1.0,True,True,1.0
+57,C V Raman Nagar,C V Raman Nagar,58815,30553,28262,4516,2306,2210,943,483,460,161-C.V. RAMAN NAGAR (SC),0,0,0,C.V. Raman Nagar,3.6,67,True,True,1.0,False,True,1.0
+58,New Tippasandara,New Tippasandara,43983,22819,21164,4473,2291,2182,794,411,383,161-C.V. RAMAN NAGAR (SC),0,0,0,New Tippa Sandra,3.4,68,True,True,1.0,False,False,0.9375
+59,Maruthi Seva Nagar,Maruthi Seva Nagar,40362,19936,20426,10088,5081,5007,353,187,166,160-SARVARGNA NAGAR,0,0,0,Maruthi Seva Nagar,2.4,45,True,True,1.0,True,True,1.0
+60,Sagayarapuram,Sagayarapuram,35334,17533,17801,9985,4907,5078,336,162,174,159-PULAKESHI NAGAR (SC),0,0,0,Sagayara Puram,0.8,26,True,True,1.0,False,False,0.9629629629629629
+61,S K Garden,S K Garden,38050,19413,18637,6497,3276,3221,541,271,270,159-PULAKESHI NAGAR (SC),0,0,0,SK Garden,1.3,26,True,True,1.0,False,False,0.9473684210526315
+62,Ramaswamy Palya,Ramaswamy Palya,34394,17305,17089,8666,4319,4347,268,148,120,162-SHIVAJI NAGAR,0,0,0,Ramaswamy Palya,0.8,24,True,True,1.0,True,True,1.0
+63,Jayamahal,Jayamahal,21728,10720,11008,3297,1601,1696,225,117,108,162-SHIVAJI NAGAR,0,0,0,Jaya Mahal,1.4,34,True,True,1.0,False,False,0.9473684210526315
+64,Rajamahal Guttahalli,Rajamahal Guttahalli,31118,15502,15616,3604,1759,1845,402,212,190,157-MALLESWARAM,0,0,0,Raj Mahal Guttahalli,0.7,24,True,True,1.0,False,False,0.95
+65,Kadu Malleshwar Ward,Kadu Malleshwar Ward,35609,17558,18051,1066,552,514,222,121,101,157-MALLESWARAM,0,0,0,Kadu Malleshwar Ward,1.4,32,True,True,1.0,True,True,1.0
+66,Subramanya Nagar,Subramanya Nagar,35709,17893,17816,1179,573,606,410,210,200,157-MALLESWARAM,0,0,0,Subramanya Nagar,0.9,28,True,True,1.0,True,True,1.0
+67,Nagapura,Nagapura,34574,17397,17177,2388,1190,1198,592,292,300,156-MAHALAXMI LAYOUT,0,0,0,Nagapura,1.8,47,True,True,1.0,True,True,1.0
+68,Mahalakshimpuram,Mahalakshimpuram,44615,23091,21524,2093,1063,1030,545,268,277,156-MAHALAXMI LAYOUT,0,0,0,Mahalakshmipuram,0.9,33,True,True,1.0,False,False,0.9375
+69,Laggere,Laggere,57077,29828,27249,3847,1968,1879,1240,646,594,154-RAJARAJESHWARI NAGAR,0,0,0,Laggere,1.6,55,True,True,1.0,True,True,1.0
+70,Rajagopal Nagar,Rajagopal Nagar,61479,33139,28340,4847,2506,2341,1426,740,686,155-DASARAHALLI,0,0,0,Rajagopal Nagar,2.2,67,True,True,1.0,True,True,1.0
+71,Hegganahalli,Hegganahalli,66314,35787,30527,4305,2332,1973,1515,834,681,155-DASARAHALLI,0,0,0,Hegganahalli,1.8,56,True,True,1.0,True,True,1.0
+72,Herohalli,Herohalli,62272,33066,29206,4160,2092,2068,1509,792,717,153-YESHVANTHAPURA,0,0,0,Herohalli,7.8,184,True,True,1.0,True,True,1.0
+73,Kottegepalya,Kottegepalya,68922,36138,32784,5409,2928,2481,1499,787,712,154-RAJARAJESHWARI NAGAR,0,0,0,Kottegepalya,5.8,139,True,True,1.0,True,True,1.0
+74,Shakthi Ganapathi Nagar,Shakthi Ganapathi Nagar,43844,22480,21364,7710,3966,3744,543,277,266,156-MAHALAXMI LAYOUT,0,0,0,Shakthi Ganapathi Nagar,0.7,28,True,True,1.0,True,True,1.0
+75,Shankar Matt,Shankar Matt,48734,25246,23488,1933,978,955,553,280,273,156-MAHALAXMI LAYOUT,0,0,0,Shankar Matt,1.1,40,True,True,1.0,True,True,1.0
+76,Gayithri Nagar,Gayithri Nagar,33236,16934,16302,1022,532,490,325,176,149,157-MALLESWARAM,0,0,0,Gayithri Nagar,0.6,28,True,True,1.0,True,True,1.0
+77,Dattatreya Temple,Dattatreya Temple,33388,17100,16288,3453,1722,1731,463,232,231,164-GANDHI NAGAR,0,0,0,Dattatreya Temple Ward,0.7,25,True,True,1.0,False,False,0.8717948717948718
+78,Pulikeshinagar,Pulikeshinagar,28835,14431,14404,2262,1141,1121,429,214,215,159-PULAKESHI NAGAR (SC),0,0,0,Pulakeshi Nagar,1.7,41,True,True,1.0,False,False,0.896551724137931
+79,Sarvagna Nagar,Sarvagna Nagar,37291,18906,18385,13506,6809,6697,442,226,216,161-C.V. RAMAN NAGAR (SC),0,0,0,Sarvagna Nagar,3.6,52,True,True,1.0,True,True,1.0
+80,Hoysala Nagar,Hoysala Nagar,35228,17474,17754,11220,5551,5669,398,202,196,161-C.V. RAMAN NAGAR (SC),0,0,0,Hoysala Nagar,2.1,51,True,True,1.0,True,True,1.0
+81,Vijnana Nagar,Vijnana Nagar,57062,29816,27246,6055,3021,3034,761,392,369,151-K.R.PURA,0,0,0,Vijnana Nagar,5.7,106,True,True,1.0,True,True,1.0
+82,Garudachar Playa,Garudachar Playa,49631,27919,21712,6566,3449,3117,1293,768,525,174-MAHADEVAPURA (SC),0,0,0,Garudachar palya,6.8,70,True,True,1.0,False,False,0.9375
+83,Kadugodi,Kadugodi,43942,23604,20338,8138,4104,4034,784,428,356,174-MAHADEVAPURA (SC),0,0,0,Kadugodi,11.2,101,True,True,1.0,True,True,1.0
+84,Hagadur,Hagadur,50556,26388,24168,5614,2854,2760,901,458,443,174-MAHADEVAPURA (SC),0,0,0,Hagadur,12.6,154,True,True,1.0,True,True,1.0
+85,Dodda Nekkundi,Dodda Nekkundi,63083,32888,30195,5430,2788,2642,1078,552,526,174-MAHADEVAPURA (SC),0,0,0,Dodda Nekkundi,12.0,155,True,True,1.0,True,True,1.0
+86,Marathahalli,Marathahalli,39768,22555,17213,5390,2751,2639,712,369,343,174-MAHADEVAPURA (SC),0,0,0,Marathahalli,3.1,53,True,True,1.0,True,True,1.0
+87,HAL Airport,HAL Airport,39926,20925,19001,6793,3406,3387,1113,585,528,151-K.R.PURA,0,0,0,HAL Airport,6.8,41,True,True,1.0,True,True,1.0
+88,Jeevanbhima Nagar,Jeevanbhima Nagar,38251,19425,18826,9311,4654,4657,678,338,340,161-C.V. RAMAN NAGAR (SC),0,0,0,Jeevanbhima Nagar,1.9,47,True,True,1.0,True,True,1.0
+89,Jogupalya,Jogupalya,33793,16989,16804,3861,1888,1973,659,322,337,163-SHANTI NAGAR,0,0,0,Jogupalya,0.9,30,True,True,1.0,True,True,1.0
+90,Halsoor,Halsoor,35090,19627,15463,8566,4335,4231,369,246,123,162-SHIVAJI NAGAR,0,0,0,Halsoor,1.7,34,True,True,1.0,True,True,1.0
+91,Bharathi Nagar,Bharathi Nagar,32689,16493,16196,2007,979,1028,157,82,75,162-SHIVAJI NAGAR,0,0,0,Bharathi Nagar,0.8,30,True,True,1.0,True,True,1.0
+92,Shivaji Nagar,Shivaji Nagar,37506,19324,18182,2379,1154,1225,152,82,70,162-SHIVAJI NAGAR,0,0,0,Shivaji Nagar,0.4,22,True,True,1.0,True,True,1.0
+93,Vasanth Nagar,Vasanth Nagar,22815,11039,11776,2757,1342,1415,243,115,128,162-SHIVAJI NAGAR,0,0,0,Vasanth Nagar,3.1,47,True,True,1.0,True,True,1.0
+94,Gandhinagar,Gandhinagar,31208,17306,13902,6377,3212,3165,263,153,110,164-GANDHI NAGAR,0,0,0,Gandhi Nagar,1.9,38,True,True,1.0,False,False,0.9565217391304348
+95,Subhash Nagar,Subhash Nagar,37693,19313,18380,16365,8266,8099,607,329,278,164-GANDHI NAGAR,0,0,0,Subhash Nagar,1.3,27,True,True,1.0,True,True,1.0
+96,Okalipuram,Okalipuram,38110,19481,18629,6637,3300,3337,357,168,189,164-GANDHI NAGAR,0,0,0,Okalipuram,0.8,21,True,True,1.0,True,True,1.0
+97,Dayananda Nagar,Dayananda Nagar,35721,18163,17558,11005,5502,5503,245,125,120,165-RAJAJI NAGAR,0,0,0,Dayananda Nagar,0.4,20,True,True,1.0,True,True,1.0
+98,Prakash Nagar,Prakash Nagar,32913,16837,16076,1979,989,990,184,96,88,165-RAJAJI NAGAR,0,0,0,Prakash Nagar,0.6,20,True,True,1.0,True,True,1.0
+99,Rajaji Nagar,Rajaji Nagar,33084,16969,16115,2322,1158,1164,361,201,160,165-RAJAJI NAGAR,0,0,0,Rajaji Nagar,0.9,27,True,True,1.0,True,True,1.0
+100,Basaveshwara Nagar,Basaveshwara Nagar,30333,15465,14868,1820,937,883,529,259,270,165-RAJAJI NAGAR,0,0,0,Basaveshwara Nagar,0.8,26,True,True,1.0,True,True,1.0
+101,Kamakshipalya,Kamakshipalya,30051,15700,14351,2538,1303,1235,456,235,221,165-RAJAJI NAGAR,0,0,0,Kamakshipalya,0.9,28,True,True,1.0,True,True,1.0
+102,Vrisabhavathi Nagar,Vrisabhavathi Nagar,50893,27129,23764,2041,1071,970,831,452,379,156-MAHALAXMI LAYOUT,0,0,0,Vrisahbhavathi Nagar,1.0,40,True,True,1.0,False,False,0.9743589743589743
+103,Kaveripura,Kaveripura,53532,28684,24848,1959,1021,938,1138,591,547,166-GOVINDRAJA NAGAR,0,0,0,Kaveripura,1.7,48,True,True,1.0,True,True,1.0
+104,Govindaraja Nagar,Govindaraja Nagar,26873,13862,13011,2723,1361,1362,467,244,223,166-GOVINDRAJA NAGAR,0,0,0,Govindaraja Nagar,0.8,26,True,True,1.0,True,True,1.0
+105,Agrahara Dasarahalli,Agrahara Dasarahalli,28355,14614,13741,3225,1650,1575,599,307,292,166-GOVINDRAJA NAGAR,0,0,0,Agrahara Dasarahalli,0.8,28,True,True,1.0,True,True,1.0
+106,Dr. Raj Kumar Ward,Dr. Raj Kumar Ward,24181,12517,11664,2158,1119,1039,678,353,325,166-GOVINDRAJA NAGAR,0,0,0,Dr.Raj Kumar Ward,1.0,30,True,True,1.0,False,True,1.0
+107,Shivanagara,Shivanagara,36461,19071,17390,1197,630,567,510,269,241,165-RAJAJI NAGAR,0,0,0,Shiva Nagar,0.8,28,True,True,1.0,False,False,0.9090909090909091
+108,Sriramamandir,Sriramamandir,33866,17274,16592,1577,798,779,301,157,144,165-RAJAJI NAGAR,0,0,0,Sri Rama Mandir Ward,1.1,33,True,True,1.0,False,False,0.7878787878787878
+109,Chickpete,Chickpete,33292,17629,15663,277,135,142,185,100,85,164-GANDHI NAGAR,0,0,0,Chickpete,0.7,38,True,True,1.0,True,True,1.0
+110,Sampangiram Nagar,Sampangiram Nagar,27504,13999,13505,1890,967,923,155,78,77,162-SHIVAJI NAGAR,0,0,0,Sampangiram Nagar,4.4,58,True,True,1.0,True,True,1.0
+111,Shantala Nagar,Shantala Nagar,22995,11518,11477,3178,1512,1666,291,124,167,163-SHANTI NAGAR,0,0,0,Shantala Nagar,4.0,61,True,True,1.0,True,True,1.0
+112,Domlur,Domlur,30638,15497,15141,6055,3002,3053,762,385,377,163-SHANTI NAGAR,0,0,0,Domlur,1.7,51,True,True,1.0,True,True,1.0
+113,Konena Agrahara,Konena Agrahara,38108,19995,18113,4576,2296,2280,306,156,150,161-C.V. RAMAN NAGAR (SC),0,0,0,Konena Agrahara,2.1,47,True,True,1.0,True,True,1.0
+114,Agaram,Agaram,36916,21259,15657,11469,5730,5739,270,173,97,163-SHANTI NAGAR,0,0,0,Agaram,11.0,35,True,True,1.0,True,True,1.0
+115,Vannarpet,Vannarpet,37060,18685,18375,10668,5297,5371,1274,641,633,163-SHANTI NAGAR,0,0,0,Vannar Pet,0.8,30,True,True,1.0,False,False,0.9473684210526315
+116,Nilasandra,Nilasandra,48534,25323,23211,8950,4477,4473,643,310,333,163-SHANTI NAGAR,0,0,0,Nilasandra,0.5,30,True,True,1.0,True,True,1.0
+117,Shanthi Nagar,Shanthi Nagar,42095,22237,19858,6246,3098,3148,649,338,311,163-SHANTI NAGAR,0,0,0,Shanthi Nagar,2.7,43,True,True,1.0,True,True,1.0
+118,Sudham Nagara,Sudham Nagara,28784,14447,14337,10840,5288,5552,297,133,164,169-CHICKPET,0,0,0,Sudham Nagar,1.0,30,True,True,1.0,False,False,0.96
+119,Dharmaraya Swamy Temple,Dharmaraya Swamy Temple wa,27076,14156,12920,1990,1014,976,150,81,69,169-CHICKPET,0,0,0,Dharmaraya Swamy Temple,1.1,41,False,False,0.9387755102040817,True,True,1.0
+120,Cottonpete,Cottonpete,37344,19213,18131,5438,2764,2674,446,236,210,164-GANDHI NAGAR,0,0,0,Cottonpete,0.8,26,True,True,1.0,True,True,1.0
+121,Binnipete,Binnipete,37354,19156,18198,4561,2310,2251,981,491,490,164-GANDHI NAGAR,0,0,0,Binni Pete,0.8,27,True,True,1.0,False,False,0.9473684210526315
+122,Kempapura Agrahara,Kempapura Agrahara,40032,20374,19658,1073,540,533,2395,1229,1166,167-VIJAYA NAGAR,0,0,0,Kempapura Agrahara,0.4,16,True,True,1.0,True,True,1.0
+123,Vijayanagar,Vijayanagar,40331,20905,19426,1897,985,912,606,316,290,167-VIJAYA NAGAR,0,0,0,Vijaya Nagar,0.7,27,True,True,1.0,False,False,0.9565217391304348
+124,Hosahalli,Hosahalli,37347,18944,18403,4817,2431,2386,851,447,404,167-VIJAYA NAGAR,0,0,0,Hosahalli,0.9,33,True,True,1.0,True,True,1.0
+125,Marenahalli,Marenahalli,21171,10838,10333,748,386,362,215,105,110,166-GOVINDRAJA NAGAR,0,0,0,Marenahalli,0.7,23,True,True,1.0,True,True,1.0
+126,Maruthi Mandir ward,Maruthi Mandir ward,29319,15225,14094,1468,758,710,356,182,174,166-GOVINDRAJA NAGAR,0,0,0,Maruthi Mandir Ward,0.8,26,True,True,1.0,False,True,1.0
+127,Mudalapalya,Mudalapalya,43729,22625,21104,2362,1205,1157,797,412,385,166-GOVINDRAJA NAGAR,0,0,0,Mudalapalya,1.0,37,True,True,1.0,True,True,1.0
+128,Nagarabhavi,Nagarabhavi,35780,18239,17541,3020,1510,1510,490,238,252,166-GOVINDRAJA NAGAR,0,0,0,Nagarabhavi,1.6,45,True,True,1.0,True,True,1.0
+129,Jnana Bharathi ward,Jnana Bharathi ward,68132,35366,32766,7659,3874,3785,1819,970,849,154-RAJARAJESHWARI NAGAR,0,0,0,Jnana Bharathi Ward,11.9,233,True,True,1.0,False,True,1.0
+130,Ullalu,Ullalu,58199,30069,28130,7461,3819,3642,1365,699,666,153-YESHVANTHAPURA,0,0,0,Ullalu,8.7,235,True,True,1.0,True,True,1.0
+131,Nayandahalli,Nayandahalli,42785,22051,20734,5309,2671,2638,704,371,333,166-GOVINDRAJA NAGAR,0,0,0,Nayandahalli,2.1,40,True,True,1.0,True,True,1.0
+132,Attiguppe,Attiguppe,41487,21447,20040,2268,1171,1097,424,210,214,167-VIJAYA NAGAR,0,0,0,Attiguppe,1.4,46,True,True,1.0,True,True,1.0
+133,Hampi Nagar,Hampi Nagar,35113,17900,17213,4082,2116,1966,807,420,387,167-VIJAYA NAGAR,0,0,0,Hampi Nagar,1.1,38,True,True,1.0,True,True,1.0
+134,Bapuji Nagar,Bapuji Nagar,49484,25763,23721,2456,1230,1226,632,335,297,167-VIJAYA NAGAR,0,0,0,Bapuji Nagar,0.7,23,True,True,1.0,True,True,1.0
+135,Padarayanapura,Padarayanapura,37599,19364,18235,163,88,75,89,53,36,168-CHAMARAJPET,0,0,0,Padarayanapura,0.3,13,True,True,1.0,True,True,1.0
+136,Jagajivanaramnagar,Jagajivanaramnagar,38639,19773,18866,6221,3099,3122,333,170,163,168-CHAMARAJPET,0,0,0,Jagajivanaram Nagar,0.6,20,True,True,1.0,False,False,0.972972972972973
+137,Rayapuram,Rayapuram,36039,18319,17720,13639,6858,6781,458,236,222,168-CHAMARAJPET,0,0,0,Rayapuram,0.4,16,True,True,1.0,True,True,1.0
+138,Chalavadipalya,Chalavadipalya,24801,12533,12268,13039,6417,6622,187,95,92,168-CHAMARAJPET,0,0,0,Chelavadi Palya,0.4,14,True,True,1.0,False,False,0.896551724137931
+139,K R Market,K R Market,29344,15128,14216,10480,5227,5253,349,169,180,168-CHAMARAJPET,0,0,0,KR Market,0.8,26,True,True,1.0,False,False,0.9473684210526315
+140,Chamrajapet,Chamrajapet,32213,16436,15777,1214,658,556,525,290,235,168-CHAMARAJPET,0,0,0,Chamraja Pet,1.0,34,True,True,1.0,False,False,0.9565217391304348
+141,Azad Nagar,Azad Nagar,38825,19790,19035,2118,1048,1070,1480,729,751,168-CHAMARAJPET,0,0,0,Azad Nagar,0.7,26,True,True,1.0,True,True,1.0
+142,Sunkenahalli,Sunkenahalli,34666,17687,16979,1366,689,677,327,160,167,169-CHICKPET,0,0,0,Sunkenahalli,1.5,50,True,True,1.0,True,True,1.0
+143,Vishveshwara Puram,Vishveshwara Puram,32462,16316,16146,1766,870,896,346,179,167,169-CHICKPET,0,0,0,Vishveshwara Puram,2.5,52,True,True,1.0,True,True,1.0
+144,Siddapura,Siddapura,34879,17622,17257,6803,3393,3410,751,378,373,169-CHICKPET,0,0,0,Siddapura,0.7,15,True,True,1.0,True,True,1.0
+145,Hombegowda Nagara,Hombegowda Nagara,38309,19813,18496,3482,1730,1752,408,205,203,169-CHICKPET,0,0,0,Hombegowda Nagar,1.4,36,True,True,1.0,False,False,0.9696969696969697
+146,Lakkasandra,Lakkasandra,30667,15786,14881,5425,2752,2673,510,252,258,172-B.T.M. LAYOUT,0,0,0,Lakkasandra,1.3,29,True,True,1.0,True,True,1.0
+147,Adugodi,Adugodi,34299,17717,16582,9039,4579,4460,1082,575,507,172-B.T.M. LAYOUT,0,0,0,Adugodi,1.6,31,True,True,1.0,True,True,1.0
+148,Ejipura,Ejipura,47004,24717,22287,7231,3660,3571,953,494,459,172-B.T.M. LAYOUT,0,0,0,Ejipura,1.9,48,True,True,1.0,True,True,1.0
+149,Varthuru,Varthuru,54625,28959,25666,8734,4464,4270,782,423,359,174-MAHADEVAPURA (SC),0,0,0,Varthur,28.3,202,True,True,1.0,False,False,0.9333333333333333
+150,Bellanduru,Bellanduru,80180,44031,36149,9060,4626,4434,1844,1002,842,174-MAHADEVAPURA (SC),0,0,0,Bellanduru,26.4,249,True,True,1.0,True,True,1.0
+151,Koramangala,Koramangala,38316,19397,18919,4943,2564,2379,864,396,468,172-B.T.M. LAYOUT,0,0,0,Koramangala,3.7,71,True,True,1.0,True,True,1.0
+152,Suddagunte Palya,Suddagunte Palya,39997,21788,18209,3402,1766,1636,463,254,209,172-B.T.M. LAYOUT,0,0,0,Suddagunte Palya,1.7,38,True,True,1.0,True,True,1.0
+153,Jayanagar,Jayanagar,38151,19276,18875,4619,2363,2256,1082,535,547,169-CHICKPET,0,0,0,Jaya Nagar,2.5,47,True,True,1.0,False,False,0.9473684210526315
+154,Basavanagudi,Basavanagudi,32640,16222,16418,1022,503,519,415,191,224,170-BASAVANAGUDI,0,0,0,Basavanagudi,1.2,38,True,True,1.0,True,True,1.0
+155,Hanumanth Nagar,Hanumanth Nagar,36982,18870,18112,1522,791,731,573,282,291,170-BASAVANAGUDI,0,0,0,Hanumanth Nagar,1.0,30,True,True,1.0,True,True,1.0
+156,Srinagar,Srinagar,41379,21222,20157,748,372,376,886,438,448,170-BASAVANAGUDI,0,0,0,Sri Nagar,0.8,29,True,True,1.0,False,False,0.9411764705882353
+157,Gali Anjenaya Temple ward,Gali Anjenaya Temple ward,34653,17967,16686,3161,1603,1558,672,331,341,167-VIJAYA NAGAR,0,0,0,Gali Anjenaya Temple Ward,1.1,34,True,True,1.0,False,True,1.0
+158,Deepanjali Nagar,Deepanjali Nagar,45928,24007,21921,4267,2244,2023,781,414,367,167-VIJAYA NAGAR,0,0,0,Deepanjali Nagar,2.1,50,True,True,1.0,True,True,1.0
+159,Kengeri,Kengeri,40771,21051,19720,3554,1786,1768,751,399,352,153-YESHVANTHAPURA,0,0,0,Kengeri,5.1,99,True,True,1.0,True,True,1.0
+160,Rajarajeshwari Nagar,Rajarajeshwari Nagar,56897,29439,27458,3853,1968,1885,1535,798,737,154-RAJARAJESHWARI NAGAR,0,0,0,Raja Rajeshawari Nagar,11.1,223,True,True,1.0,False,False,0.9523809523809523
+161,Hosakerehalli,Hosakerehalli,46805,25173,21632,1889,994,895,530,269,261,171-PADMANABA NAGAR,0,0,0,Hosakerehalli,1.3,46,True,True,1.0,True,True,1.0
+162,Girinagar,Girinagar,43195,21843,21352,863,444,419,483,245,238,170-BASAVANAGUDI,0,0,0,Giri Nagar,1.8,55,True,True,1.0,False,False,0.9473684210526315
+163,Katriguppe,Katriguppe,45572,23340,22232,827,423,404,618,321,297,170-BASAVANAGUDI,0,0,0,Katriguppe,1.1,38,True,True,1.0,True,True,1.0
+164,Vidyapeeta ward,Vidyapeeta ward,43483,22546,20937,2300,1182,1118,745,377,368,170-BASAVANAGUDI,0,0,0,Vidya Peeta Ward,1.2,42,True,True,1.0,False,False,0.967741935483871
+165,Ganesh Mandir ward,Ganesh Mandir ward,25998,12983,13015,809,412,397,247,127,120,171-PADMANABA NAGAR,0,0,0,Ganesh Mandir Ward,1.6,45,True,True,1.0,False,True,1.0
+166,Karisandra,Karisandra,27040,13619,13421,2117,1055,1062,444,223,221,171-PADMANABA NAGAR,0,0,0,Kari Sandra,1.1,31,True,True,1.0,False,False,0.9523809523809523
+167,Yediyur,Yediyur,32756,16532,16224,1344,674,670,556,272,284,171-PADMANABA NAGAR,0,0,0,Yediyur,1.2,41,True,True,1.0,True,True,1.0
+168,Pattabhiram Nagar,Pattabhiram Nagar,28353,14172,14181,1754,872,882,299,151,148,173-JAYANAGAR,0,0,0,Pattabhi Ram Nagar,1.7,43,True,True,1.0,False,False,0.9714285714285714
+169,Byrasandra,Byrasandra,32066,16296,15770,4886,2420,2466,274,134,140,173-JAYANAGAR,0,0,0,Byra Sandra,0.9,26,True,True,1.0,False,False,0.9523809523809523
+170,Jayanagar East,Jayanagar East,33927,17282,16645,5997,2960,3037,382,197,185,173-JAYANAGAR,0,0,0,Jaya Nagar East,1.0,29,True,True,1.0,False,False,0.9655172413793104
+171,Gurappanapalya,Gurappanapalya,48991,25325,23666,1470,773,697,1008,503,505,173-JAYANAGAR,0,0,0,Gurappana Palya,0.7,24,True,True,1.0,False,False,0.9655172413793104
+172,Madivala,Madivala,42624,23282,19342,3197,1659,1538,745,388,357,172-B.T.M. LAYOUT,0,0,0,Madivala,1.2,41,True,True,1.0,True,True,1.0
+173,Jakkasandra,Jakkasandra,33521,18009,15512,3641,1913,1728,942,492,450,172-B.T.M. LAYOUT,0,0,0,Jakka Sandra,1.5,34,True,True,1.0,False,False,0.9565217391304348
+174,HSR Layout,HSR Layout,63033,32656,30377,5681,2898,2783,925,472,453,175-BOMMANAHALLI,0,0,0,HSR Layout,7.1,141,True,True,1.0,True,True,1.0
+175,Bommanahalli,Bommanahalli,43585,23005,20580,4241,2168,2073,557,286,271,175-BOMMANAHALLI,0,0,0,Bommanahalli,1.8,49,True,True,1.0,True,True,1.0
+176,BTM Layout,BTM Layout,52250,27937,24313,3897,1955,1942,644,323,321,172-B.T.M. LAYOUT,0,0,0,BTM Layout,2.1,64,True,True,1.0,True,True,1.0
+177,J P Nagar,J P Nagar,28846,14679,14167,3399,1685,1714,415,198,217,173-JAYANAGAR,0,0,0,JP Nagar,1.8,48,True,True,1.0,False,False,0.9411764705882353
+178,Sarakki,Sarakki,31034,15864,15170,1945,952,993,394,217,177,173-JAYANAGAR,0,0,0,Sarakki,1.3,39,True,True,1.0,True,True,1.0
+179,Shakambari Nagar,Shakambari Nagar,25871,13179,12692,500,263,237,302,139,163,173-JAYANAGAR,0,0,0,Shakambari Narar,1.9,41,True,True,1.0,False,False,0.9375
+180,Banashankari Temple ward,Banashankari Temple ward,42171,21525,20646,3271,1709,1562,1487,756,731,171-PADMANABA NAGAR,0,0,0,Banashankari Temple Ward,0.7,28,True,True,1.0,False,True,1.0
+181,Kumaraswamy Layout,Kumaraswamy Layout,47182,24414,22768,2274,1148,1126,567,274,293,171-PADMANABA NAGAR,0,0,0,Kumara Swamy Layout,1.8,60,True,True,1.0,False,False,0.972972972972973
+182,Padmanabha Nagar,Padmanabha Nagar,41037,20855,20182,1875,972,903,281,144,137,171-PADMANABA NAGAR,0,0,0,Padmanabha Nagar,1.7,53,True,True,1.0,True,True,1.0
+183,Chikkalsandra,Chikkalsandra,43364,22206,21158,745,391,354,410,225,185,171-PADMANABA NAGAR,0,0,0,Chikkala Sandra,1.1,39,True,True,1.0,False,False,0.9285714285714286
+184,Uttarahalli,Uttarahalli,57209,29935,27274,6344,3181,3163,1200,640,560,176-BANGALORE SOUTH,0,0,0,Uttarahalli,9.9,215,True,True,1.0,True,True,1.0
+185,Yelchenahalli,Yelchenahalli,46943,24623,22320,2873,1481,1392,437,229,208,176-BANGALORE SOUTH,0,0,0,Yelchenahalli,1.6,51,True,True,1.0,True,True,1.0
+186,Jaraganahalli,Jaraganahalli,38294,20044,18250,1487,780,707,733,361,372,175-BOMMANAHALLI,0,0,0,Jaraganahalli,1.3,37,True,True,1.0,True,True,1.0
+187,Puttenahalli,Puttenahalli,49207,25666,23541,2041,1020,1021,666,347,319,175-BOMMANAHALLI,0,0,0,Puttenahalli,2.9,65,True,True,1.0,True,True,1.0
+188,Bilekhalli,Bilekhalli,49884,26149,23735,4301,2162,2139,523,265,258,175-BOMMANAHALLI,0,0,0,Bilekhalli,4.3,72,True,True,1.0,True,True,1.0
+189,Hongasandra,Hongasandra,68554,36812,31742,3639,1911,1728,1280,694,586,175-BOMMANAHALLI,0,0,0,Honga Sandra,2.1,61,True,True,1.0,False,False,0.9565217391304348
+190,Mangammanapalya,Mangammanapalya,65890,35202,30688,5464,2799,2665,1527,826,701,175-BOMMANAHALLI,0,0,0,Mangammana Palya,3.5,83,True,True,1.0,False,False,0.967741935483871
+191,Singasandra,Singasandra,71004,40347,30657,9644,5302,4342,1714,1017,697,177-ANEKAL (SC),0,0,0,Singa Sandra,9.7,179,True,True,1.0,False,False,0.9565217391304348
+192,Begur,Begur,80037,42157,37880,7262,3639,3623,1375,707,668,176-BANGALORE SOUTH,0,0,0,Begur,19.0,280,True,True,1.0,True,True,1.0
+193,Arakere,Arakere,58355,30522,27833,5190,2682,2508,1094,558,536,175-BOMMANAHALLI,0,0,0,Arakere,6.6,155,True,True,1.0,True,True,1.0
+194,Gottigere,Gottigere,51911,26838,25073,7276,3618,3658,779,393,386,176-BANGALORE SOUTH,0,0,0,Gottigere,7.4,176,True,True,1.0,True,True,1.0
+195,Konankunte,Konankunte,57335,29504,27831,2219,1130,1089,537,267,270,176-BANGALORE SOUTH,0,0,0,Konankunte,3.4,94,True,True,1.0,True,True,1.0
+196,Anjanapura,Anjanapura,45608,23474,22134,4091,2093,1998,549,282,267,176-BANGALORE SOUTH,0,0,0,Anjanapura,11.4,234,True,True,1.0,True,True,1.0
+197,Vasanthpura,Vasanthpura,62057,32212,29845,5280,2757,2523,1117,581,536,176-BANGALORE SOUTH,0,0,0,Vasanthpura,5.7,143,True,True,1.0,True,True,1.0
+198,Hemmigepura,Hemmigepura,50440,26172,24268,6456,3247,3209,832,447,385,153-YESHVANTHAPURA,0,0,0,Hemmigepura,30.5,453,True,True,1.0,True,True,1.0

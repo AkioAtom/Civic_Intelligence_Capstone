@@ -1,0 +1,99 @@
+{
+  "primary_population_file": "data/raw/population/83390055-d933-420f-82b7-608e139336c2.csv",
+  "primary_provenance_status": "unverified_census_year",
+  "primary_columns": [
+    "Ward Num",
+    "Ward Name",
+    "Population",
+    "Male",
+    "Female",
+    "SC Population",
+    "SC male",
+    "SC Female",
+    "ST Population",
+    "ST Male",
+    "ST Female",
+    "Assembly constituency"
+  ],
+  "primary_ward_rows": 198,
+  "primary_name_exact_matches_at_same_ward_no": 196,
+  "primary_name_normalized_matches_at_same_ward_no": 197,
+  "primary_name_similarity_min": 0.9388,
+  "primary_name_not_exact_rows": [
+    {
+      "ward_no": 46,
+      "kml_ward_name": "Jayachamarajendra Nagar",
+      "pop_ward_name_raw": "Jayachamarajendra  Nagar",
+      "pop_name_similarity": 1.0
+    },
+    {
+      "ward_no": 119,
+      "kml_ward_name": "Dharmaraya Swamy Temple",
+      "pop_ward_name_raw": "Dharmaraya Swamy Temple wa",
+      "pop_name_similarity": 0.9387755102040817
+    }
+  ],
+  "primary_totals": {
+    "population_total": 8443675,
+    "male_total": 4391723,
+    "female_total": 4051952,
+    "sc_total": 960327,
+    "st_total": 154938,
+    "max_abs_sex_sum_check": 0,
+    "max_abs_sc_components_check": 0,
+    "max_abs_st_components_check": 0
+  },
+  "primary_sex_and_sc_st_checks_all_zero": true,
+  "primary_usable_as_ward_population": true,
+  "primary_census_2011_provenance_verified": false,
+  "excluded_population_file": "data/raw/population/92ec504c-877e-44bf-a580-5ef8111d799f.csv",
+  "excluded_population_rows": 198,
+  "excluded_population_name_exact_matches_at_same_ward_no": 9,
+  "excluded_population_similarity_median": 0.2963,
+  "excluded_population_used_for_joins": false,
+  "excluded_population_total_population": 8443675,
+  "supplementary_file": "data/raw/population/3bfa8af5-49dc-479f-8ec2-c7dbde791eef.csv",
+  "supplementary_columns": [
+    "Ward_No",
+    "Ward Name",
+    "Area (sq km)",
+    "Road length (kms)"
+  ],
+  "supplementary_total_row_raw": {
+    "Ward_No": "Total",
+    "Ward Name": "",
+    "Area (sq km)": "709.49",
+    "Road length (kms)": "13,483"
+  },
+  "supplementary_ward_rows": 198,
+  "supplementary_area_sum_wards_sqkm": 709.1,
+  "supplementary_road_length_sum_wards_km": 13478.0,
+  "supplementary_area_total_row_sqkm": 709.49,
+  "supplementary_road_length_total_row_km": 13483.0,
+  "gis_union_area_sqkm": 711.5943,
+  "gis_road_length_osm_km": 18528.28,
+  "supplementary_name_exact_matches": 147,
+  "supplementary_name_similarity_min": 0.7879,
+  "area_comparison_with_gis": {
+    "csv_ward_sum_sqkm": 709.1,
+    "gis_sum_sqkm": 711.5943,
+    "abs_total_diff_sqkm": -2.4943,
+    "median_abs_rel_diff_pct": 1.994,
+    "mean_abs_rel_diff_pct": 2.799,
+    "max_abs_rel_diff_pct": 18.188,
+    "pearson_correlation": 0.99839,
+    "spearman_correlation": 0.99878
+  },
+  "road_comparison_with_osm": {
+    "csv_ward_sum_km": 13478.0,
+    "osm_sum_km": 18528.28,
+    "csv_to_osm_ratio": 0.7274,
+    "median_abs_rel_diff_pct": 16.929,
+    "mean_abs_rel_diff_pct": 21.422,
+    "max_abs_rel_diff_pct": 78.48,
+    "pearson_correlation": 0.93659,
+    "spearman_correlation": 0.94091,
+    "note": "OSM road length includes all highway ways (residential, service, footways, paths etc.) within the study-area union; the supplementary CSV source/method/year is unknown."
+  },
+  "decision": "83390055 primary table is joined by ward number and used provisionally with provenance unverified. 92ec504c is not used for joins. 3bfa8af5 is retained as supplementary reference only: GIS area from the selected boundary and OSM road length are the primary spatial measures; the supplementary CSV is kept in ward_features.csv with a supp_ prefix and in the comparison file for transparency."
+}

@@ -1,0 +1,4 @@
+complaint_ward_label,rows,min_date,max_date,assigned_ward_no_if_alias_applied,assigned_ward_no_if_alias_withheld,reason
+NON Ward,2,2025-05-15,2025-05-22,,,excluded from all ward aggregation (no ward assignable)
+Someshwara,11376,2020-02-08,2025-06-19,3,,unassigned when provisional alias is withheld; assigned only in alias-applied scenario
+Subedarapalya,2038,2020-02-08,2025-06-19,65,,unassigned when provisional alias is withheld; assigned only in alias-applied scenario
